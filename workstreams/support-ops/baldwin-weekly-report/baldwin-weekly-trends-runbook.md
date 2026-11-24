@@ -63,6 +63,12 @@ Every non-test conversation goes into exactly one theme. Use these names so the 
 | Social sharing and syndication | Facebook, Zillow, virtual tours, open houses on other sites |
 | Other | Anything else; never a headline theme |
 
+## Notes for the next run
+
+One-off context from Kevin for a specific week. Use it in that week's report, then delete the note once that week's run has finished.
+
+- **Week starting Nov 23, 2026 (Thanksgiving):** Thanksgiving is Thursday, November 26, and members may be off from then through the weekend. If volume is low, name the holiday as the main reason in the opening line and the volume macro-trend, rather than reading it as a trend, and compare only the Monday to Wednesday days with earlier weeks. (Kevin, November 24, 2026)
+
 ## Weekly run
 
 1. Work out the window: `start` = the `end` of the last week in `history.json` (Unix seconds), `end` = now. `label` = the first and last calendar day of the window in Eastern time, like `Oct 31 to Nov 6`. The staging date is today's date. Use Python's `zoneinfo` (`America/New_York`) for any conversion.
