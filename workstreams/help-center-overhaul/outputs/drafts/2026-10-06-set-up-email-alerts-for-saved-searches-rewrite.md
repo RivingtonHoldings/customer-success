@@ -84,7 +84,7 @@ Select an option from the Frequency dropdown to choose how often saved search al
 - Weekly: Select a day from the Day dropdown, then Morning or Evening from Time of day. Alerts send once a week on that day.
 - Monthly: Select a day from 1 to 31 in the Day of Month dropdown, then Morning or Evening from Time of day. Alerts send once a month on that day, or on the last day of a shorter month.
 
-Morning alerts send around 8:00 AM and Evening alerts around 8:00 PM in your MLS time zone.
+Morning alerts send around 8:00 AM and Evening alerts around 6:00 PM in your MLS time zone.
 
 > Screenshot placeholder: the Edit Search window with Frequency set to Weekly, showing the Day and Time of day dropdowns below it | Alt text: The Edit Search window with Frequency set to Weekly, Day set to Monday, and Time of day set to Morning.
 

@@ -1,6 +1,6 @@
 # CRMLS help center mirror
 
-Read-only mirror of the live Intercom help center (help center ID 4767477). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-11-24T13:52:45Z. Articles: 82 (80 published, 2 draft).
+Read-only mirror of the live Intercom help center (help center ID 4767477). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-11-30T04:55:08Z. Articles: 82 (80 published, 2 draft).
 
 Each file carries frontmatter with the Intercom article ID, the content ID Fin cites, title, public URL, collections, state, author ID, timestamps, and labels. Image links point at Intercom's CDN without the expiring signature, so they may need an Intercom login to open.
 
@@ -146,7 +146,7 @@ Collection ID 16866865. 15 articles.
 - [Print or Save Search Results as a PDF](print-or-save-search-results-as-a-pdf.md), updated 2026-11-05
 - [Search Page Overview](search-page-overview.md), updated 2026-11-05
 - [Search for Condos, Subdivisions, and Communities](search-for-condos-subdivisions-and-communities.md) (draft), updated 2026-11-05
-- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-11-05
+- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-11-30
 - [Share Listings with Clients from Search](share-listings-with-clients-from-search.md), updated 2026-11-05
 - [Share a Saved Search with a Client](share-a-saved-search-with-a-client.md), updated 2026-11-05
 - [Universal Search Bar](universal-search-bar.md), updated 2026-11-18

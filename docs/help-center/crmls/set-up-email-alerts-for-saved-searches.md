@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T21:58:20Z
-updated_at: 2026-11-05T00:06:22Z
+updated_at: 2026-11-30T04:54:47Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-11-30T04:55:08Z
 ---
 
 # Set Up Email Alerts for Saved Searches
@@ -41,7 +41,7 @@ Perchwell begins sending alerts for new matching activity on the schedule you se
 
 The first time alerts are turned on, New match is selected, Recipient is set to Only me, and Frequency is set to Immediately. If alerts were previously on, Perchwell restores the previous settings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313297/7452690b132a6606bd3c170367bf/upload_3270791458970766348.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313297/7452690b132a6606bd3c170367bf/upload_3270791458970766348.png?expires=1793917800&signature=658a06f70b769c21599ad785131699d2818e4a78aeb175ffc1841f298130da4d&req=dicvHsp%2FnoNWXvMW1HO4zf06MpDPYxwYCysUmguHYGE8S1DAdxOHFp3OLTr6%0AKBKm%2BgGiCRtUEQvyB2o%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313297/7452690b132a6606bd3c170367bf/upload_3270791458970766348.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313297/7452690b132a6606bd3c170367bf/upload_3270791458970766348.png?expires=1796126400&signature=2a696d4c8f089824dcfd299c8fc7c6a128278f65b878c444a9796ff4b02026be&req=dicvHsp%2FnoNWXvMW3nq%2BgYFpfPvlZF53IwNPlMM2W2UTBDKo3Wy0VZBfbdCd%0AFBZwLiP3sJc4Pur2yPIADiqrpKs%3D%0A)
 
 ## Turn on saved search alerts with the bell icon
 
@@ -72,7 +72,7 @@ Select an option from the Recipient dropdown to choose who receives saved search
 
 Add contacts to the saved search before selecting a Recipient option that includes contacts. The Add a contact to receive saved search alerts section covers how.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313320/ab48ab22ac3a015ac800f3a83bf8/upload_16512052699701253666.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313320/ab48ab22ac3a015ac800f3a83bf8/upload_16512052699701253666.png?expires=1793917800&signature=00ea07ec8ddba4a0e69dfeae82600d25d4f93d01f34985e3401d19aa6a034fbb&req=dicvHsp%2FnoJdWfMW1HO4zU%2BJgvLuEalLP5zIRW6mFE4LUa30rGZ1OQ2lWeqg%0A4PO3vW2J3yHjhx4SFeY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313320/ab48ab22ac3a015ac800f3a83bf8/upload_16512052699701253666.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313320/ab48ab22ac3a015ac800f3a83bf8/upload_16512052699701253666.png?expires=1796126400&signature=9a73cb77ab5f8f05fefb1e134609c6681fc39a80315b0e5eac9cbf589b6f9b40&req=dicvHsp%2FnoJdWfMW3nq%2BgVw2sS5Q9fcv5aKFvkzwHNxUTiinkNkeq6BaqXGG%0A%2BMB7YjXSWOMY3eW8bhpSQ8L53eo%3D%0A)
 
 # Choose how often saved search alerts send
 
@@ -82,9 +82,9 @@ Select an option from the Frequency dropdown to choose how often saved search al
 - Weekly: Select a day from the Day dropdown, then Morning or Evening from Time of day. Alerts send once a week on that day.
 - Monthly: Select a day from 1 to 31 in the Day of Month dropdown, then Morning or Evening from Time of day. Alerts send once a month on that day, or on the last day of a shorter month.
 
-Morning alerts send around 8:00 AM and Evening alerts around 8:00 PM in your MLS time zone.
+Morning alerts send around 8:00 AM and Evening alerts around 6:00 PM in your MLS time zone.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313331/36ba9ba72ff08c1e37a180064348/upload_8483056357904328398.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313331/36ba9ba72ff08c1e37a180064348/upload_8483056357904328398.png?expires=1793917800&signature=2bdb617b0455314706ee6eb7fbc43a0d7362c92d92b6c2ba064954e7bb87c5da&req=dicvHsp%2FnoJcWPMW1HO4zYcfbsrZc0MQpV%2B6kPesc63dDpS%2FFW25SDDTIDm7%0A2JNSQqto%2B8U1K22esoc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313331/36ba9ba72ff08c1e37a180064348/upload_8483056357904328398.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313331/36ba9ba72ff08c1e37a180064348/upload_8483056357904328398.png?expires=1796126400&signature=b5f4a05d72f4dc6ce5288e8dcbc4e57f2169f4e0652ae340b50c5ab34f6a9a7a&req=dicvHsp%2FnoJcWPMW3nq%2BgQipTVYGvxii%2BjZQavLM4J00wNhui7q%2BqdFqq4Su%0AE2LqDRjOd3%2BOCT4QaUw6onyr1ag%3D%0A)
 
 # Add a contact to receive saved search alerts
 
@@ -119,4 +119,4 @@ Contacts do not need a Perchwell account to receive alerts or open the listing l
 
 [Unsubscribe from Saved Search Alert Emails](https://support.perchwell.com/crmls/en/articles/18232828-unsubscribe-from-saved-search-alert-emails) covers how a client stops receiving alerts.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313363/14123df32df273c0376a51963813/upload_3378179541835436267.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313363/14123df32df273c0376a51963813/upload_3378179541835436267.png?expires=1793917800&signature=7398288a9c9d81173d7c51350bad57034a6b2159fdd3eb7da0656e6376089056&req=dicvHsp%2FnoJZWvMW1HO4zYUiWgXMsaU1%2F4yciqPmYpTFD559QGgNMeLGtcOh%0ADPlOc0qLuCAkOSTqgTk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313363/14123df32df273c0376a51963813/upload_3378179541835436267.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788313363/14123df32df273c0376a51963813/upload_3378179541835436267.png?expires=1796126400&signature=bcd530a05ceb5c758702241af96c928c7121629059803aa1723312d88399634c&req=dicvHsp%2FnoJZWvMW3nq%2BgRrNjzkLhXQRs2SvQvT7wdseNQeCtChy4ujXjlKa%0AmufKjC78H0PBsy%2FOvj0m%2FzuFQ10%3D%0A)
