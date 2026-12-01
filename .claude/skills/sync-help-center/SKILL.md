@@ -28,10 +28,10 @@ Work from the repo root. `WORK` is a folder in the session scratchpad (never ins
 
    **Pagination is not stable.** Intercom orders articles so that a recently updated one moves position, which means an article can straddle a page boundary between two calls and come back twice while another comes back not at all. Observed 2026-09-17: two consecutive clean pulls each returned 463 rows but only 462 distinct IDs. So after collecting the pages, check two things before planning:
 
-   - the count of **distinct** IDs against `total_count`, not the row count, which hides the duplicate;
+   - the count of **distinct** IDs against `total_count`, not the row count, which hides the duplicate. `plan` and `probe` now run this check themselves and stop with "inventory is incomplete" when the counts differ, when a page's row count disagrees with its own `total_in_page`, or when a saved page holds no `articles` list at all. Added 2026-12-01, after a last page saved in the connector's wrapper format was read as empty and 82 articles dropped without a message; the mirror was unaffected only because none of them were mirrored. Pull the pages again when it stops;
    - that every article ID in both `sync-state.json` files appears in the inventory.
 
-   The second check is the one that matters. A dropped article that the mirror holds would be planned as `removed` and its file deleted; a dropped article that the mirror never held is one of the roughly 200 uncollected drafts and costs nothing. If a mirrored article is missing, pull the pages again rather than building.
+   The second check protects the mirror. A dropped article that the mirror holds would be planned as `removed` and its file deleted. If a mirrored article is missing, pull the pages again rather than building. It does not catch a dropped page of unmirrored articles, which is why the first check is now in the script.
 2. **Check the collection map.** If `docs/help-center/collections.md` is missing, or the inventory contains a collection ID that is not in it, regenerate it:
    `python3 SCRIPT probe --work WORK --inventory <inventory files>`
    The probe asks the public site which help center owns each collection (200 for the owner, 401 for the others) and reads collection names from the pages. Say in the report if the map changed.

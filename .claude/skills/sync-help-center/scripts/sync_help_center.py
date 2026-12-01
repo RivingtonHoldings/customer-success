@@ -53,16 +53,51 @@ def curl(url, out=None, retries=5):
     return code, body
 
 # ---------- inventory ----------
+def _parse_inventory_page(path):
+    """Return the list_articles payload (a dict with 'articles') from one saved page.
+    The connector saves a page two ways: the fenced JSON itself, or a persisted wrapper
+    (a list, or a dict with a 'text' string) whose text holds the fenced JSON. Unwrap
+    until the payload appears. A page that never yields 'articles' stops the run: reading
+    it as empty once dropped 82 articles without a word (2026-12-01)."""
+    raw = open(path, errors='ignore').read()
+    data = json.loads(raw[raw.find('{'):raw.rfind('}') + 1])
+    for _ in range(4):
+        if isinstance(data, list):
+            data = data[0]
+        if isinstance(data, dict) and 'articles' in data:
+            return data
+        if isinstance(data, dict) and isinstance(data.get('data'), dict) and 'articles' in data['data']:
+            return data['data']
+        if isinstance(data, dict) and isinstance(data.get('text'), str) and '{' in data['text']:
+            t = data['text']
+            data = json.loads(t[t.find('{'):t.rfind('}') + 1])
+        else:
+            break
+    sys.exit(f'inventory page {path} has no "articles" list; refusing to read it as empty. '
+             'Save the list_articles result for that page again.')
+
 def load_inventory(paths):
-    arts = {}
+    """Load every saved list_articles page and check the result is whole before anything
+    is planned: each page's row count matches its own total_in_page, and the distinct IDs
+    match the total_count Intercom reports. A shortfall means a page was dropped or the
+    pagination shifted between calls; pull the pages again (step 1 of SKILL.md)."""
+    arts, rows, declared, pages_seen, total_pages = {}, 0, 0, 0, 0
     for p in paths:
-        raw = open(p, errors='ignore').read()
-        start = raw.find('{'); end = raw.rfind('}')
-        data = json.loads(raw[start:end + 1])
-        if isinstance(data, list):  # persisted tool-result wrapper
-            data = json.loads(data[0]['text'])
-        for a in data.get('articles', data.get('data', {}).get('articles', [])):
+        data = _parse_inventory_page(p)
+        items = data['articles']
+        if data.get('total_in_page') is not None and data['total_in_page'] != len(items):
+            sys.exit(f'inventory page {p} says total_in_page={data["total_in_page"]} but holds {len(items)} articles.')
+        rows += len(items); pages_seen += 1
+        meta = data.get('pages') if isinstance(data.get('pages'), dict) else {}
+        declared = max(declared, int(meta.get('total_count') or data.get('total_count') or 0))
+        total_pages = max(total_pages, int(meta.get('total_pages') or 0))
+        for a in items:
             arts[str(a['id'])] = a
+    if declared and len(arts) != declared:
+        sys.exit(f'inventory is incomplete: {len(arts)} distinct article IDs from {rows} rows on {pages_seen} pages, '
+                 f'but Intercom reports total_count={declared}'
+                 + (f' over {total_pages} pages' if total_pages else '')
+                 + '. Pull the pages again before planning.')
     return arts
 
 # ---------- collections.md ----------

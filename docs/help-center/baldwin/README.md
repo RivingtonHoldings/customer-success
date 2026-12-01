@@ -1,6 +1,6 @@
 # Baldwin help center mirror
 
-Read-only mirror of the live Intercom help center (help center ID 4755399). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-11-30T04:55:07Z. Articles: 127 (116 published, 11 draft).
+Read-only mirror of the live Intercom help center (help center ID 4755399). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-12-01T15:19:02Z. Articles: 127 (116 published, 11 draft).
 
 Each file carries frontmatter with the Intercom article ID, the content ID Fin cites, title, public URL, collections, state, author ID, timestamps, and labels. Image links point at Intercom's CDN without the expiring signature, so they may need an Intercom login to open.
 
@@ -210,7 +210,7 @@ Collection ID 17797941. 14 articles.
 - [Manage Your Saved Searches](manage-your-saved-searches.md), updated 2026-11-04
 - [Print or Save Search Results as a PDF](print-or-save-search-results-as-a-pdf.md), updated 2026-10-23
 - [Search Page Overview](search-page-overview.md), updated 2026-11-04
-- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-11-30
+- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-12-01
 - [Share Listings with Clients from Search](share-listings-with-clients-from-search.md), updated 2026-11-04
 - [Share a Saved Search with a Client](share-a-saved-search-with-a-client.md), updated 2026-11-04
 - [Universal Search Bar](universal-search-bar.md), updated 2026-11-04
@@ -232,7 +232,7 @@ Collection ID 19644367. 1 articles.
 
 Collection ID 19642645. 1 articles.
 
-- [Client Collaboration FAQ](client-collaboration-faq.md), updated 2026-11-04
+- [Client Collaboration FAQ](client-collaboration-faq.md), updated 2026-11-30
 
 ## Reports / FAQ (under Reports)
 

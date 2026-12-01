@@ -12,10 +12,10 @@ collections: ["Client Collaboration / FAQs"]
 state: published
 author_id: 5472692
 created_at: 2026-05-21T04:32:46Z
-updated_at: 2026-11-04T17:57:06Z
+updated_at: 2026-11-30T22:52:54Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T18:08:00Z
+synced_at: 2026-11-30T22:53:20Z
 ---
 
 # Client Collaboration FAQ
@@ -24,13 +24,21 @@ Use this article to answer common client collaboration questions about invited c
 
 # What is an invited client in Perchwell?
 
-An invited client is a client you invited to Perchwell. Accepting the invitation gives them a client portal, their own workspace for collaborating with you. In the client portal, invited clients:
+An invited client is a client you invited to Perchwell. Accepting the invitation gives them a client portal, where they collaborate with you. In the client portal, invited clients:
 - Message you and view the listings you share in Messages
 - React to each shared listing via Messages with Like, Maybe, or Reject
 - Share listings with you in Messages
 - Search for listings and save their own searches
 
 [Invite Clients to Perchwell and Resend Invitations](http://support.perchwell.com/baldwin/en/articles/11373895-invite-clients-to-perchwell) explains how to send or resend an invitation.
+
+# Can an invited client work with more than one agent in Perchwell?
+
+Yes. An invited client has one Perchwell account, with one email address and one password, no matter how many agents invite them. They do not need a separate login for each agent. When an agent invites the client, the client receives an invitation email from that agent.
+
+Each agent has a separate workspace: a public link to the agent's Tags page that they share with clients. The page shows the agent's name and contact information. Clients can message any agent who invited them, and you cannot see a client's messages with other agents.
+
+When clients select listings in Search to share by email, they can choose multiple agents as recipients and add agents as CC or BCC recipients. When they share listings through Messages, they can select one agent at a time.
 
 # Do clients need a Perchwell login to view listings I share?
 
