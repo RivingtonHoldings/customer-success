@@ -1,0 +1,123 @@
+# Stellar P2 Add/Edit: facts from screenshots and product answers
+
+Captured December 1, 2026 from Tara's staging screenshots (Residential, Single Family Residence, working as a test agent) and answers from the product team relayed by Tara. The team was still changing the P2 configuration, so recheck a label before relying on it in a new article. Nothing here comes from Baldwin (P1).
+
+The screenshots are saved in `confidential/screenshots-2026-12-01/` (git-ignored, because they show staging listings and test accounts). Filenames are numbered in the order Tara took them. The first sixteen screenshots she sent on November 19, 2026 were not saved and are not in that folder.
+
+## Listings page
+
+- Navigation: Listings in the left navigation. Header buttons: Columns, All Filters, New open house, New listing, Actions. An All Filters panel opens on the right.
+- Table columns seen: Location (address, city, MLS ID), Standard Status, Mls Status, Property Type, and Actions with a calendar icon, a pencil icon, and a three-dot icon. Product says the status columns are configurable and the final configuration will likely not show both. Do not name either column in an article.
+- Standard Status is the normalized RESO status that maps to the MLS status. Examples seen: Standard Status Closed beside MLS Status Sold or Leased; Active; Expired; Canceled; Withdrawn.
+- A draft listing shows in a card above the table: address, a Draft label, property type, a pencil icon, and a trash icon. It is not a table row. (`12`, `18`)
+
+## New Listing window
+
+- New listing, upper right of the Listings page, opens a two-step window. (`03`)
+- Step 1 of 2, "Choose a property type and listing status": Property Type (required), Property Subtype (optional, unavailable until a type is chosen), Listing Status (required, unavailable until a type is chosen). (`03` to `07`)
+- Property Type options seen: Business Opportunity, Commercial, Commercial Lease, Commercial Sale, Land, Residential, Residential Income, Residential Lease, and more below the scroll. Each shows a short description. (`04`)
+- Property Subtype options for Residential seen: Farm, Garage Condo, Manufactured Home - Post 1977, Mobile Home - Pre 1976, Modular Home, Single Family Residence, Townhouse, Villa, and others. (`05`, `06`)
+- Listing Status options: Active, Coming Soon, Incomplete, Leased, Sold. Tara confirmed every property type offers the same five. (`07`, `41`)
+- Step 2 of 2, "Enter the listing address": Street number (a search field, required), Prefix, Street name (required), Unit number, City (required), State (required), Zip Code. Create listing stays dimmed until the required fields are filled. (`08`)
+- Typing an address in the Street number field lists matching addresses, and some show a unit count. Selecting one fills Street name, City, State, and Zip Code. (`09`, `10`)
+- Create listing opens the Edit Listing tab at a create URL. (`11`)
+
+## Edit Listing tab
+
+- Breadcrumb Listings, then Listing. Two tabs: Edit Listing and History. (`11`)
+- Header for a new draft: "Autosaved <time>" and a Draft label beside Submit. There is no Save button. (`11`, `14`)
+- Header for a live listing being edited: "Autosaved <time>" and a "Changes not submitted" label beside Submit, with the MLS number at the right. (`33`)
+- Left: an Index of sections (Listing information with Property type, Address, Agent / Office Information, Developments & subdivisions, Owner, Other; Media; Property detail; and more). Above the form: a "Search sections or fields" box and a Listing status dropdown. (`11`)
+- Right: a Progress panel with a Required count and an Errors count, and a Show required fields only toggle. A new Active Residential draft started at 58 Required and 0 Errors; the count drops as fields are completed (56, then 51 in `13` and `14`). Do not state a fixed number in an article. (`11`, `13`, `14`)
+- Each required field carries a Required tag. Number fields have minus and plus buttons and also take typed numbers. Yes/No fields are two buttons. Some fields are searchable dropdowns. (`13`, `14`)
+- The PropertyType field is dimmed on a saved draft, so the type cannot be changed there. The modal's Property Subtype appears on this tab as Property Style (required). Product is checking why the names differ. (`11`)
+- Office Exclusive section, found by searching "office ex" under Agent / Office Information: two Yes/No fields, Office Exclusive and Office Exclusive with Temporary Exclusion. Delayed Distribution has its own Delayed Distribution Date field, which became required when Delayed Distribution was checked (from the November 19 screenshots). (`17`)
+
+## Drafts
+
+- Autosave: every change autosaves. (`11`, `14`)
+- One draft at a time: clicking New listing with a draft open shows an Existing draft window: "You already have a listing draft. Starting a new listing will replace it when you complete this dialog." Buttons: Start new listing, Continue draft. Continue draft reopens the Edit Listing tab. (`18`)
+- Product: "Users only have 1 draft at a time, but can have as many draft listings as they need. Listings are not finalized until they are published, and they need to be in a valid starting status to be published." How this squares with the single draft card is unresolved.
+- Creating a listing with Incomplete as the status still showed the single Draft card with the Draft label.
+- Incomplete, per product: a listing workflow state, so users can enter listings as incomplete, without a formal status, and come back to them later.
+- Discard: the trash icon on the draft card opens a browser message "Discard this listing draft and its saved changes?" with Cancel and OK. After OK the draft is gone and nothing confirms. (`16`)
+
+## Submit
+
+- Submit is the green button at the upper right of the Edit Listing tab. (`11`)
+- One attempt on a live listing with an empty Listing status (1 Required) ended with "Couldn't submit", a Retry link, and "Changes not submitted". Retry did nothing; Tara believes it was a system error. (`15`)
+- A submitted listing from another account shows a green Submitted label and a dimmed Submit button. (`19`)
+- Not yet known: what a successful Submit does to a new draft, and where the listing appears afterward.
+
+## Newer layout seen later on December 1 (files `20` to `39`)
+
+These screenshots show a different Listings page and address step than files `01` to `19`, so the configuration changed between the two sets. Recheck article 1 against the newer layout before porting.
+
+- Listings page: header buttons are now New open house, New listing, and Actions. A filter icon sits at the upper left of the table, with a Search box and a gear icon at the upper right. Columns seen: Location, Standard Status, Mls Status, Property Type, Property Sub Type, Lot Size Acres, Bedrooms, Actions. Actions now shows a calendar icon and an eye icon, not a pencil and a three-dot icon. The draft card still sits above the table in the newer layout, with the address, a Draft label, the property type, and a pencil icon and a trash icon at the right, so article 1's draft card steps still hold. Only the table's Actions column changed. (`20`, `39`, `42`)
+- New Listing step 2 now shows one Address search field (required). When nothing matches it shows "No matches found" and an "Add address manually" link, and an "Add address manually instead" link sits below the field. Create listing stays dimmed. What the manual form shows is not captured yet. (`39`)
+- Residential Lease subtypes: 1/2 Duplex, Apartment, Condo - Hotel, Condominium, Dock-Rackominium, Farm, Garage Condo, Manufactured Home - Post 1977, Mobile Home - Pre 1976, Single Family Residence, Townhouse, Villa. The list has a search box. (`20`, `21`)
+- Commercial Sale subtypes: Agriculture, Assembly Building, Business, Hotel/Motel, Industrial, Medical Office, Mixed Use, Multi Family (5+), Office, Restaurant, Retail, Unimproved Land, Warehouse. (`22`, `23`)
+- Land has no subtypes; the Property Subtype field is dimmed. Tara's report.
+- Edit Listing tab for a Residential Lease draft with Active status and the address filled in: Required count 56 with Show required fields only on (Tara believes 58 without it); it read 59 in a later screenshot with the toggle off. Counts vary, so state none. (`24`, `36`)
+- Property Style is required and starts empty. (`24`)
+- Required fields, by section, for that Residential Lease draft:
+  - Address area: State, Zip, County, Country, Floors in Unit/Home. (`25`)
+  - Agent / Office Information: List Agent (dimmed, with the note "Record search is not available yet."), Office Exclusive, Office Exclusive with Temporary Exclusion, Occupant Type. (`25`, `26`)
+  - Other: Listing Contract Date, Rent Price, Expiration Date, Long Term, Lease Amount Frequency, Application Fee, Date Available, Rent Includes. (`26`, `27`)
+  - Media details: Create Free Automatic Virtual Tour. (`27`)
+  - Property detail: New Construction (Exterior information); In-Law Suite YN; Interior information (Beds, Full Baths, Half Baths, SqFt Heated, SqFt Total, Furnishings); Legal (Tax ID (Parcel Number), Year Built); Association information (HOA/Comm Assn YN); Lot and building information (Flood Zone Code, Lot Size Square Footage, Lot Size Acres). (`27` to `29`)
+  - Syndication settings, Listing distribution: Internet, Delayed Distribution, Third Party, Show Prop Address on Internet, IDX/VOW Display Comments, IDX/VOW AVM. (`30`, `31`)
+  - Features: Water Access, Water View, Water Extras, Water Frontage, Heating and Fuel, Air Conditioning, Road Surface Type, Laundry Features, Appliances Included, Interior Features, Green Energy Generation Y/N, Housing for Older Persons, Private Pool, Garage, Carport, Pets Allowed. (`31` to `34`)
+  - Remarks/directions: Showing Instructions, Public Remarks, Driving Directions. (`34`, `35`)
+  - Documents and Room information have no required fields in the list. (`35`)
+- Field types: Yes/No buttons, searchable dropdowns, minus and plus number fields, date pickers ("Select date" with a calendar icon), and plain text fields.
+- Room information: a Room details entry table of Property rooms. Each room has Room Type, Closet Type, Room Level, Width, Length, Primary Floor Covering, and Room Features. An Add Property rooms button adds another room and Remove deletes one. Additional Rooms is a separate dropdown. The Room Type note reads "Kitchen, one of Living Room/Great Room/Family Room, and one of Primary Bedroom/Double Primary Bedroom are required room types." Searching "room" in Search sections or fields jumps to it. (`36`, `37`)
+- New construction: the New Construction field is a Yes/No field under Property detail, Exterior information. Searching "new con" finds it. (`27`, `38`)
+
+### Manual address form and frames from a Loom (files `40` and `loom-frames-from-pdf/`)
+
+- Step 2 of 2 after choosing to type the address by hand: a "Search for an address instead" link at the top, then Street number (the only field marked required), Prefix, Street name, Unit number, City, State, and Zip Code. Create listing stays dimmed until the required fields are filled. This differs from the first step 2 (`08`), where Street name, City, and State also carried the required marker. (`40`)
+- Sixteen frames from a Loom, extracted from a PDF Tara had ChatGPT make. They show only the Listings page and the Step 1 property type and subtype lists, and they match Tara's own screenshots where both exist.
+  - Property Subtype is labeled Optional under the field.
+  - Business Opportunity, Commercial Lease, and Commercial Sale share one subtype list: Agriculture, Assembly Building, Business, Hotel/Motel, Industrial, Medical Office, Mixed Use, Multi Family (5+), Office, Restaurant, Retail, Unimproved Land, Warehouse.
+  - Residential subtypes: 1/2 Duplex, Condo - Hotel, Condominium, Dock-Rackominium, Farm, Garage Condo, Manufactured Home - Post 1977, Mobile Home - Pre 1976, Modular Home, Single Family Residence, Townhouse, and possibly more below the scroll. Residential Lease adds Apartment.
+  - Residential Income subtypes: Duplex, Multi Family (5+), Quadruplex, Triplex.
+  - Property Type has a search box. Types seen: Business Opportunity, Commercial, Commercial Lease, Commercial Sale, Land, Residential, Residential Income, and Residential Lease below the scroll.
+  - The Listings table also shows a Property Sub Type column, for example 1/2 Duplex and Single Family Residence.
+
+### Matching-listing window, status changes, and property type (files `43` to `47`)
+
+- After Create listing with an address that matches existing listings, a "We found records for this address" window opens: "Choose a record to fill in your new listing. You can review and edit every field afterward." It shows "6 results for <address>" in a list; each result shows a price, bedrooms, bathrooms, square footage, and the address, and the prices differ. Buttons: "Skip, fill in myself" and "Autofill with 1 record" (dimmed until a result is chosen). Where the matching listings come from is unconfirmed. (`43`)
+- On the Edit Listing tab, the Listing status dropdown is editable on a draft started as Active. It lists Active (checked), Canceled, Expired, Leased, Pending, Sold, Temporarily Off-Market, and Withdrawn. Coming Soon and Incomplete are not in that list. The options may depend on the current status. (`44`)
+- Property type cannot be changed on a saved draft (Tara, from testing). The PropertyType field is dimmed. (`45` to `47`)
+- A Land draft's Edit Listing tab opens with a "Search for an address" field and a map of the United States when no address was matched; the Required count read 54, then 53 after one change. Tara reports Commercial Sale and Land counts are close to Residential Lease's, which she read as about 55. State no number in an article. (`45` to `47`)
+- Product confirmed (relayed by Tara, December 1, 2026): a Sold status will require further fields, but that is not built yet. Starting a listing as Sold today adds nothing to the form. Whether Leased or Coming Soon add fields is not confirmed.
+- The New Construction field exists (Yes/No, Property detail, Exterior information). Tara's check for a separate new-construction flow found none; she is confirming with the team.
+
+### Opening and editing a live listing (files `48` to `50`)
+
+- To edit a listing today, click its address in the Listings table, which opens the Edit Listing tab. Product plans an ellipse (three-dot) menu of actions at the far right of each row, but it is not built yet. Add it to article 3 when product ships it. (`48`)
+- The calendar icon in the table's Actions column has the hover label "New open house". The eye icon has the hover label "View listing" and opens the listing details page in the same tab. To return to the Listings page, click the browser's back button or Listings in the left navigation. (`48`)
+- Searching "price" in Search sections or fields on a live Active listing shows Listing information, Other, with a List Price field (required, number with minus and plus buttons). Its description reads "The current price of the property as determined by the seller and the seller's broker. For auctions, this is the minimum or reserve price." After a change the header reads "Autosaved <time>" and "Changes not submitted" beside Submit, and the MLS number sits at the right. A Residential Lease draft has Rent Price under Other instead. (`49`)
+- Submit does not work for Tara on staging, so the result of submitting an edit, including a price change, is unknown.
+- A dimmed field shows a not-allowed pointer (a circle with a line through it) on hover and no explanation. Tara is waiting on product for why a field is dimmed.
+- A second user's window on a live listing showed no notice that someone else was editing it, and no lock message. (`50`) Product confirmed (relayed by Tara, December 1, 2026) that no edit lock is built. They say the current values for the listing draft should sync across any user who has the form open, including a second tab or several remote users at once. There is no presence indication ("someone else is in here editing with me") and no highlight where someone else changed a value.
+- Who can edit a listing, by role and office, is unconfirmed.
+
+### Listing statuses and status changes (Stellar's Discovery Outcomes Document, relayed by Tara, December 1, 2026)
+
+- Product confirmed the Matrix rules apply in P2: Coming Soon lasts 14 days; a Canceled listing can return to Active within 30 days; Withdrawn Conditional needs a Conditions Expiration Date.
+- Sold and Leased are the closing statuses, per the MLS Status options. Sold is the label, not Closed.
+- The Status Rules tab of the sheet is the status change matrix. Statuses on it: Coming Soon, Active, TOM (Temporarily Off-Market), Withdrawn Conditional, Expired, Pending, Canceled, Sold, Leased. The Edit Listing dropdown on an Active draft read Withdrawn, not Withdrawn Conditional.
+- Coming Soon: allowed only as an initial status, for 14 days; moves to Active automatically on the Coming Soon End Date (automated, manual also permitted). No status can change to Coming Soon.
+- Expired: reached only automatically, on the Expiration Date, from Active, TOM, or Withdrawn Conditional.
+- Time windows on leaving a status: from Withdrawn Conditional, Expired, or Canceled, most changes are allowed within 30 days; from Sold or Leased, within 3 days. From Active, TOM, and Pending, changes are allowed with no stated limit. Withdrawn Conditional to Canceled happens on the Conditions Expiration Date, within 30 days.
+- Sold and Leased cannot change to each other. Pending cannot change to Expired. Sold is also an initial status through Sold Data Entry Only (SDEO).
+- Agent Limited has its own block: Withdrawn Conditional is not available, and red edges mark changes that need broker approval. Tentative reading, not verified.
+- The sheet's open questions: whether users may delete an SDEO listing they entered; the timeframe Expired listings lock out entirely and whether it depends on account level; whether broker accounts differ.
+
+## Not confirmed for P2
+
+- Draft retention. Stellar's Matrix rules purge Incomplete listings after 30 days, and say a listing stays Incomplete until a qualifying photo is in the first photo slot. Whether P2 does either is unconfirmed.
+- Whether a discarded or replaced draft can be recovered.
+- Whether Agent Limited and other roles differ in Add/Edit.
