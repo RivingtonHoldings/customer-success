@@ -56,7 +56,7 @@ No listing can change to Coming Soon, because Coming Soon is available only when
 
 Some status changes have a time limit, and Perchwell makes others for you on a date.
 
-- Coming Soon: Lasts 14 days. Perchwell changes the listing to Active on its Coming Soon End Date.
+- Coming Soon: Lasts 14 days. Perchwell changes the listing to Active when the 14 days end, or you change it to Active earlier.
 - Active, Temporarily Off-Market, and Withdrawn: Perchwell changes the listing to Expired on its Expiration Date.
 - Withdrawn: Needs a Conditions Expiration Date. [confirm: what happens on the Conditions Expiration Date, including whether Perchwell changes the listing to Canceled]
 - Withdrawn, Expired, and Canceled: A listing can change to most other statuses within 30 days. A Canceled listing can return to Active within 30 days.

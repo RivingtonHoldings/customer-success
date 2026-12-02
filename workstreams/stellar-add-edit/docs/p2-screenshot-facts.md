@@ -116,6 +116,14 @@ These screenshots show a different Listings page and address step than files `01
 - Agent Limited has its own block: Withdrawn Conditional is not available, and red edges mark changes that need broker approval. Tentative reading, not verified.
 - The sheet's open questions: whether users may delete an SDEO listing they entered; the timeframe Expired listings lock out entirely and whether it depends on account level; whether broker accounts differ.
 
+### Coming Soon draft (files `51` and `52`, Tara, December 1, 2026)
+
+- A draft started as Coming Soon opens on the Edit Listing tab with the Listing status field reading Coming Soon. The header shows Autosaved with the time and a Draft label. Tara's Listing status dropdown on it offers only Active besides Coming Soon.
+- Searching "date" in Search sections or fields on that draft finds Listing Contract Date and Expiration Date (Listing information, Other) and Flood Zone Date (Property detail, Lot and building information). There is no Coming Soon End Date field on the form. The matrix names a Coming Soon End Date, so where a member sees or sets it is unconfirmed.
+- Listing Contract Date reads "Select date" on one screenshot and 12/1/2026 on the next; whether it fills itself or Tara entered it is unknown.
+- The Other section, top to bottom: Ownership (required, just above Other), Listing Contract Date, List Price (required), Expiration Date, Special Sale Provision (required), Listing Type (required), Listing Service Type (required), Seller Representation (required), SW Subdiv Community Name. The Required count read 59 on this draft. Do not state a number in an article.
+- Product, via Tara: Coming Soon will probably require photos or documents, but the build is not done (marker). The re-entry after the first Submit stays a marker. Tara does not know whether days on market count during Coming Soon. The 12:00 AM ET day-15 switch is a marker. Tara cannot Submit, so she could not see how a Coming Soon listing looks on the Listings page after submitting.
+
 ## Not confirmed for P2
 
 - Draft retention. Stellar's Matrix rules purge Incomplete listings after 30 days, and say a listing stays Incomplete until a qualifying photo is in the first photo slot. Whether P2 does either is unconfirmed.
