@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-08T19:12:37Z",
+ "last_run": "2026-12-08T21:23:14Z",
  "help_center_id": 4755399,
  "source": "metadata from Intercom list_articles; bodies from the public help center (published) and get_article (drafts)",
  "articles": {
@@ -11,14 +11,6 @@
    "content_id": "23695331",
    "body_sha1": "14de4d871376b00d9c8f726569d5ef36b01ed71e"
   },
-  "16777050": {
-   "file": "listtrac-integration.md",
-   "updated_at": 1796409723,
-   "state": "published",
-   "title": "ListTrac Integration",
-   "content_id": "20279677",
-   "body_sha1": "fe20415ddbc9e0b78abeb69888a8e23313be7460"
-  },
   "16777012": {
    "file": "offer-manager-integration.md",
    "updated_at": 1796409722,
@@ -26,6 +18,14 @@
    "title": "Offer Manager Integration",
    "content_id": "20279630",
    "body_sha1": "a7ef1d4433a15d4fb9c64d388c1233c3d42b6957"
+  },
+  "16777050": {
+   "file": "listtrac-integration.md",
+   "updated_at": 1796409723,
+   "state": "published",
+   "title": "ListTrac Integration",
+   "content_id": "20279677",
+   "body_sha1": "fe20415ddbc9e0b78abeb69888a8e23313be7460"
   },
   "16776673": {
    "file": "dotloop-integration.md",
@@ -99,14 +99,6 @@
    "content_id": "17971160",
    "body_sha1": "03a741931bf2906fafbb2c171adddef26ed617d1"
   },
-  "15200328": {
-   "file": "search-faq.md",
-   "updated_at": 1796409713,
-   "state": "published",
-   "title": "Search FAQ",
-   "content_id": "17970084",
-   "body_sha1": "abbdb67a1f4280da0ab387f67066f1bf31cbc0cc"
-  },
   "15200541": {
    "file": "listing-detail-page-faq.md",
    "updated_at": 1796409714,
@@ -115,13 +107,13 @@
    "content_id": "17970338",
    "body_sha1": "cdcd2612b4b33ea100d3a64cefef3416a12a40d1"
   },
-  "15199904": {
-   "file": "listing-maintenance-faq.md",
+  "15200328": {
+   "file": "search-faq.md",
    "updated_at": 1796409713,
    "state": "published",
-   "title": "Listing Maintenance FAQ",
-   "content_id": "17969584",
-   "body_sha1": "8c3d8a505ccba99c23cbc52d9ee3f5236dcd2043"
+   "title": "Search FAQ",
+   "content_id": "17970084",
+   "body_sha1": "abbdb67a1f4280da0ab387f67066f1bf31cbc0cc"
   },
   "14074994": {
    "file": "listing-detail-page-overview.md",
@@ -130,6 +122,14 @@
    "title": "Listing Detail Page Overview",
    "content_id": "16398662",
    "body_sha1": "d01d36d3530e54ae3e1c17a7f6ecabd5b23bd92d"
+  },
+  "15199904": {
+   "file": "listing-maintenance-faq.md",
+   "updated_at": 1796409713,
+   "state": "published",
+   "title": "Listing Maintenance FAQ",
+   "content_id": "17969584",
+   "body_sha1": "8c3d8a505ccba99c23cbc52d9ee3f5236dcd2043"
   },
   "13903326": {
    "file": "share-listings-with-clients-from-search.md",
@@ -155,14 +155,6 @@
    "content_id": "15695161",
    "body_sha1": "3571be808a256933d4029322e2a0cdc6fc54af04"
   },
-  "13623016": {
-   "file": "manage-listings-page-overview.md",
-   "updated_at": 1796409710,
-   "state": "published",
-   "title": "Manage Listings Page Overview",
-   "content_id": "15694685",
-   "body_sha1": "483bb1b2a18ef1dc8525097045eb380327936240"
-  },
   "12816780": {
    "file": "create-a-one-page-report.md",
    "updated_at": 1796409709,
@@ -170,6 +162,14 @@
    "title": "Create a One Page Report",
    "content_id": "14458010",
    "body_sha1": "daabbee621304582c751a8008609cec84d4bd7e5"
+  },
+  "13623016": {
+   "file": "manage-listings-page-overview.md",
+   "updated_at": 1796409710,
+   "state": "published",
+   "title": "Manage Listings Page Overview",
+   "content_id": "15694685",
+   "body_sha1": "483bb1b2a18ef1dc8525097045eb380327936240"
   },
   "12816757": {
    "file": "create-a-full-report.md",
@@ -179,14 +179,6 @@
    "content_id": "14457971",
    "body_sha1": "4b19c86b81e8f74f04a07abd745ebdbee3143e86"
   },
-  "11112420": {
-   "file": "set-up-email-alerts-for-saved-searches.md",
-   "updated_at": 1796409708,
-   "state": "published",
-   "title": "Set Up Email Alerts for Saved Searches",
-   "content_id": "11986197",
-   "body_sha1": "e912ef46bf45e2a02621bbeb4047b985fe20d6cc"
-  },
   "8955646": {
    "file": "manage-your-saved-searches.md",
    "updated_at": 1796409708,
@@ -195,29 +187,13 @@
    "content_id": "9098936",
    "body_sha1": "d53f5c249d15b20e5024a716870dfe811c4d8ffb"
   },
-  "16392679": {
-   "file": "how-to-run-a-map-search.md",
-   "updated_at": 1786622673,
+  "11112420": {
+   "file": "set-up-email-alerts-for-saved-searches.md",
+   "updated_at": 1796409708,
    "state": "published",
-   "title": "How To Run a Map Search",
-   "content_id": "19761947",
-   "body_sha1": "517586cc5655659516623554a5b76b179a6655e4"
-  },
-  "16392723": {
-   "file": "share-reports-in-perchwell.md",
-   "updated_at": 1786623041,
-   "state": "published",
-   "title": "Share Reports in Perchwell",
-   "content_id": "19762032",
-   "body_sha1": "7a3ba5424d2fba211ceb99c2e6bd7af8ef8aae78"
-  },
-  "16392739": {
-   "file": "set-up-automatic-emails-and-search-alerts.md",
-   "updated_at": 1786624273,
-   "state": "published",
-   "title": "Set-up Automatic Emails and Search Alerts",
-   "content_id": "19762060",
-   "body_sha1": "dcbe5ffc46b17ea13d65edc967968be2cb50c0e5"
+   "title": "Set Up Email Alerts for Saved Searches",
+   "content_id": "11986197",
+   "body_sha1": "e912ef46bf45e2a02621bbeb4047b985fe20d6cc"
   },
   "16634493": {
    "file": "perchwell-video-library.md",
@@ -243,6 +219,14 @@
    "content_id": "19762163",
    "body_sha1": "f1648ba910d60eb280b7e29f68b38f2c3fc1bfd8"
   },
+  "16392791": {
+   "file": "schedule-showings-for-listings.md",
+   "updated_at": 1786623720,
+   "state": "published",
+   "title": "Schedule Showings for Listings",
+   "content_id": "19762135",
+   "body_sha1": "980c2649302b9a8fcfcd4b543e27d2a5339621b3"
+  },
   "16392773": {
    "file": "set-up-search-alert-for-a-status-change.md",
    "updated_at": 1786623565,
@@ -251,13 +235,45 @@
    "content_id": "19762107",
    "body_sha1": "28993914cba34dfc38eb33241dc407ad6389e7cd"
   },
-  "16392791": {
-   "file": "schedule-showings-for-listings.md",
-   "updated_at": 1786623720,
+  "16392739": {
+   "file": "set-up-automatic-emails-and-search-alerts.md",
+   "updated_at": 1786624273,
    "state": "published",
-   "title": "Schedule Showings for Listings",
-   "content_id": "19762135",
-   "body_sha1": "980c2649302b9a8fcfcd4b543e27d2a5339621b3"
+   "title": "Set-up Automatic Emails and Search Alerts",
+   "content_id": "19762060",
+   "body_sha1": "dcbe5ffc46b17ea13d65edc967968be2cb50c0e5"
+  },
+  "16392723": {
+   "file": "share-reports-in-perchwell.md",
+   "updated_at": 1786623041,
+   "state": "published",
+   "title": "Share Reports in Perchwell",
+   "content_id": "19762032",
+   "body_sha1": "7a3ba5424d2fba211ceb99c2e6bd7af8ef8aae78"
+  },
+  "16392679": {
+   "file": "how-to-run-a-map-search.md",
+   "updated_at": 1786622673,
+   "state": "published",
+   "title": "How To Run a Map Search",
+   "content_id": "19761947",
+   "body_sha1": "517586cc5655659516623554a5b76b179a6655e4"
+  },
+  "16201667": {
+   "file": "find-and-contact-buyer-s-agents-with-reverse-prospecting.md",
+   "updated_at": 1793726950,
+   "state": "published",
+   "title": "Find and Contact Buyer's Agents with Reverse Prospecting",
+   "content_id": "19515818",
+   "body_sha1": "b34f9f9e68da44464edc7d226e1b3da6af5c8a77"
+  },
+  "16199187": {
+   "file": "appraiser-capabilities-in-perchwell.md",
+   "updated_at": 1785849740,
+   "state": "published",
+   "title": "Appraiser Capabilities in Perchwell",
+   "content_id": "19512571",
+   "body_sha1": "e6e7177ca3691b450ff6695a29d01a62aad52c32"
   },
   "16170923": {
    "file": "how-to-complete-required-perchwell-training.md",
@@ -290,22 +306,6 @@
    "title": "Create Brokerage Email Templates",
    "content_id": "18692554",
    "body_sha1": "c21aab761eed096119472768c38fd0c87be8f946"
-  },
-  "16199187": {
-   "file": "appraiser-capabilities-in-perchwell.md",
-   "updated_at": 1785849740,
-   "state": "published",
-   "title": "Appraiser Capabilities in Perchwell",
-   "content_id": "19512571",
-   "body_sha1": "e6e7177ca3691b450ff6695a29d01a62aad52c32"
-  },
-  "16201667": {
-   "file": "find-and-contact-buyer-s-agents-with-reverse-prospecting.md",
-   "updated_at": 1793726950,
-   "state": "published",
-   "title": "Find and Contact Buyer's Agents with Reverse Prospecting",
-   "content_id": "19515818",
-   "body_sha1": "b34f9f9e68da44464edc7d226e1b3da6af5c8a77"
   },
   "15521779": {
    "file": "set-up-your-clients-in-perchwell.md",
@@ -347,37 +347,13 @@
    "content_id": "18095235",
    "body_sha1": "6235130761ca33be2a5eaac29355f0b39d62e5f4"
   },
-  "15200594": {
-   "file": "analytics-faq.md",
-   "updated_at": 1793726576,
+  "15216797": {
+   "file": "create-a-cma-with-a-subject-property.md",
+   "updated_at": 1793734586,
    "state": "published",
-   "title": "Analytics FAQ",
-   "content_id": "17970407",
-   "body_sha1": "ae117d546d71517f45d24a4be24ab381d68dca67"
-  },
-  "15201140": {
-   "file": "manage-people-faq.md",
-   "updated_at": 1793818025,
-   "state": "published",
-   "title": "Manage People FAQ",
-   "content_id": "17971228",
-   "body_sha1": "f7818c8ac234fb19d60808757e557c7f8a889b7c"
-  },
-  "15201164": {
-   "file": "mobile-app-faq.md",
-   "updated_at": 1793730106,
-   "state": "published",
-   "title": "Mobile App FAQ",
-   "content_id": "17971267",
-   "body_sha1": "fe25eed3a96f564f91678e53baaa5f3bb6124e20"
-  },
-  "15216626": {
-   "file": "dashboard-faq.md",
-   "updated_at": 1793816720,
-   "state": "published",
-   "title": "Dashboard FAQ",
-   "content_id": "17993546",
-   "body_sha1": "5a07939f367a0ea90f82094555381dbcf1b85164"
+   "title": "Create a CMA with a Subject Property",
+   "content_id": "17993797",
+   "body_sha1": "ca88d22be4ececfa20c75a934004e48e9fb5f715"
   },
   "15216706": {
    "file": "tags-faq.md",
@@ -387,21 +363,37 @@
    "content_id": "17993665",
    "body_sha1": "58af5612d1474864435bb3887f6005e8e6e4b984"
   },
-  "15216797": {
-   "file": "create-a-cma-with-a-subject-property.md",
-   "updated_at": 1793734586,
+  "15216626": {
+   "file": "dashboard-faq.md",
+   "updated_at": 1793816720,
    "state": "published",
-   "title": "Create a CMA with a Subject Property",
-   "content_id": "17993797",
-   "body_sha1": "ca88d22be4ececfa20c75a934004e48e9fb5f715"
+   "title": "Dashboard FAQ",
+   "content_id": "17993546",
+   "body_sha1": "5a07939f367a0ea90f82094555381dbcf1b85164"
   },
-  "14785355": {
-   "file": "add-and-edit-listings-in-the-perchwell-mobile-app.md",
-   "updated_at": 1793814665,
+  "15201164": {
+   "file": "mobile-app-faq.md",
+   "updated_at": 1793730106,
    "state": "published",
-   "title": "Add and Edit Listings in the Perchwell Mobile App",
-   "content_id": "17380619",
-   "body_sha1": "98695f0da2d89f9f5a48f82f75bdb79fecbf670d"
+   "title": "Mobile App FAQ",
+   "content_id": "17971267",
+   "body_sha1": "fe25eed3a96f564f91678e53baaa5f3bb6124e20"
+  },
+  "15201140": {
+   "file": "manage-people-faq.md",
+   "updated_at": 1793818025,
+   "state": "published",
+   "title": "Manage People FAQ",
+   "content_id": "17971228",
+   "body_sha1": "f7818c8ac234fb19d60808757e557c7f8a889b7c"
+  },
+  "15200594": {
+   "file": "analytics-faq.md",
+   "updated_at": 1793726576,
+   "state": "published",
+   "title": "Analytics FAQ",
+   "content_id": "17970407",
+   "body_sha1": "ae117d546d71517f45d24a4be24ab381d68dca67"
   },
   "14790755": {
    "file": "create-and-manage-your-contacts-in-perchwell.md",
@@ -419,6 +411,22 @@
    "content_id": "17381674",
    "body_sha1": "fd765935ba726c935ddf15cba5049422b9115196"
   },
+  "14786130": {
+   "file": "message-clients-in-the-perchwell-mobile-app.md",
+   "updated_at": 1793818483,
+   "state": "published",
+   "title": "Message Clients in the Perchwell Mobile App",
+   "content_id": "17381504",
+   "body_sha1": "83bd8f8ff7f89a44b7123756eeacb59732817359"
+  },
+  "14786075": {
+   "file": "tags-in-the-perchwell-mobile-app.md",
+   "updated_at": 1793733444,
+   "state": "published",
+   "title": "Tags in the Perchwell Mobile App",
+   "content_id": "17381417",
+   "body_sha1": "3ab80ceefe3a1267ed84fb7514c432afa82c5e10"
+  },
   "14785957": {
    "file": "manage-contacts-in-the-perchwell-mobile-app.md",
    "updated_at": 1793817960,
@@ -426,6 +434,14 @@
    "title": "Manage Contacts in the Perchwell Mobile App",
    "content_id": "17381257",
    "body_sha1": "353c52475591810ecc49a9f4c1f98c9887dc9826"
+  },
+  "14785355": {
+   "file": "add-and-edit-listings-in-the-perchwell-mobile-app.md",
+   "updated_at": 1793814665,
+   "state": "published",
+   "title": "Add and Edit Listings in the Perchwell Mobile App",
+   "content_id": "17380619",
+   "body_sha1": "98695f0da2d89f9f5a48f82f75bdb79fecbf670d"
   },
   "14784837": {
    "file": "listing-detail-page-in-the-perchwell-mobile-app.md",
@@ -459,22 +475,6 @@
    "content_id": "17314260",
    "body_sha1": "18ed3f3969f00f8ce0cc29d52f34f07a268fea71"
   },
-  "14786130": {
-   "file": "message-clients-in-the-perchwell-mobile-app.md",
-   "updated_at": 1793818483,
-   "state": "published",
-   "title": "Message Clients in the Perchwell Mobile App",
-   "content_id": "17381504",
-   "body_sha1": "83bd8f8ff7f89a44b7123756eeacb59732817359"
-  },
-  "14786075": {
-   "file": "tags-in-the-perchwell-mobile-app.md",
-   "updated_at": 1793733444,
-   "state": "published",
-   "title": "Tags in the Perchwell Mobile App",
-   "content_id": "17381417",
-   "body_sha1": "3ab80ceefe3a1267ed84fb7514c432afa82c5e10"
-  },
   "14728093": {
    "file": "client-valuation-and-adding-a-listing.md",
    "updated_at": 1787684203,
@@ -491,21 +491,13 @@
    "content_id": "17295269",
    "body_sha1": "cbb32b6290a8110e1194973236b10e5bbc1b0959"
   },
-  "14710094": {
-   "file": "mls-rules-and-compliance-faq.md",
-   "updated_at": 1793727325,
+  "14727722": {
+   "file": "getting-started-in-perchwell.md",
+   "updated_at": 1787693010,
    "state": "published",
-   "title": "MLS Rules and Compliance FAQ",
-   "content_id": "17269251",
-   "body_sha1": "5b6705519549355a5a911c387319bcd7850b54e4"
-  },
-  "14710265": {
-   "file": "login-and-troubleshooting-faq.md",
-   "updated_at": 1793817883,
-   "state": "published",
-   "title": "Login and Troubleshooting FAQ",
-   "content_id": "17269443",
-   "body_sha1": "017580224ed6ffbcc201538c93ee8b6cd68f44eb"
+   "title": "Getting Started in Perchwell",
+   "content_id": "17295230",
+   "body_sha1": "b585124b288c397a2a15bafaa187bf2be239b019"
   },
   "14727432": {
    "file": "find-your-partial-listings-in-perchwell.md",
@@ -515,61 +507,53 @@
    "content_id": "17294871",
    "body_sha1": "8dc5139c439f5f324cb41c52c955e779ed9575c7"
   },
-  "14727722": {
-   "file": "getting-started-in-perchwell.md",
-   "updated_at": 1787693010,
+  "14726035": {
+   "file": "find-and-update-contacts-moved-from-paragon.md",
+   "updated_at": 1793838815,
    "state": "published",
-   "title": "Getting Started in Perchwell",
-   "content_id": "17295230",
-   "body_sha1": "b585124b288c397a2a15bafaa187bf2be239b019"
+   "title": "Find and Update Contacts Moved from Paragon",
+   "content_id": "17293244",
+   "body_sha1": "6da528ccb6bf1a6dbc4d4522e3bf7a7c708f74b8"
   },
-  "14459704": {
-   "file": "find-familiar-features-by-their-perchwell-names.md",
-   "updated_at": 1793836373,
+  "14725825": {
+   "file": "review-saved-searches-moved-from-paragon.md",
+   "updated_at": 1793842872,
    "state": "published",
-   "title": "Find Familiar Features by Their Perchwell Names",
-   "content_id": "16905403",
-   "body_sha1": "9c626405c4ba3ef21ab27b4bdb3f014c965b5521"
+   "title": "Review Saved Searches Moved from Paragon",
+   "content_id": "17292991",
+   "body_sha1": "935e9046f48f7c8f8762e87c7193ccb212b8a674"
   },
-  "14459729": {
-   "file": "what-changed-when-you-moved-to-perchwell.md",
-   "updated_at": 1793829056,
+  "14725404": {
+   "file": "review-your-data-moved-from-paragon.md",
+   "updated_at": 1793838929,
    "state": "published",
-   "title": "What Changed When You Moved to Perchwell",
-   "content_id": "16905641",
-   "body_sha1": "35858afe18738ab08e111530d2c630f4095a5ddb"
+   "title": "Review Your Data Moved from Paragon",
+   "content_id": "17292415",
+   "body_sha1": "8a807285d8ee7de4d6ca724dd2d4b7f5e445a272"
   },
-  "14459773": {
-   "file": "listing-field-changes-in-perchwell.md",
-   "updated_at": 1793817642,
+  "14710265": {
+   "file": "login-and-troubleshooting-faq.md",
+   "updated_at": 1793817883,
    "state": "published",
-   "title": "Listing Field Changes in Perchwell",
-   "content_id": "16905918",
-   "body_sha1": "805172d3c553dfd2ba2e29f4ebbbd3eaa9532b9d"
+   "title": "Login and Troubleshooting FAQ",
+   "content_id": "17269443",
+   "body_sha1": "017580224ed6ffbcc201538c93ee8b6cd68f44eb"
   },
-  "14465546": {
-   "file": "tags-page-overview.md",
-   "updated_at": 1793823235,
+  "14710094": {
+   "file": "mls-rules-and-compliance-faq.md",
+   "updated_at": 1793727325,
    "state": "published",
-   "title": "Tags Page Overview",
-   "content_id": "16914937",
-   "body_sha1": "d35132da01d4ef64d3db140e09fe2baa86c0fbb2"
+   "title": "MLS Rules and Compliance FAQ",
+   "content_id": "17269251",
+   "body_sha1": "5b6705519549355a5a911c387319bcd7850b54e4"
   },
-  "14549167": {
-   "file": "create-communication-templates.md",
-   "updated_at": 1786389239,
-   "state": "published",
-   "title": "Create Communication Templates",
-   "content_id": "17020104",
-   "body_sha1": "eef7a20ef4e05b8a0a7eb00174a23003e22c55c7"
-  },
-  "14709241": {
-   "file": "what-each-listing-status-means.md",
-   "updated_at": 1793727066,
-   "state": "published",
-   "title": "What Each Listing Status Means",
-   "content_id": "17268243",
-   "body_sha1": "1bccffb626af19f0b6b4d6bc92c92467419ead95"
+  "14710059": {
+   "file": "most-common-questions-asked-to-mls-staff.md",
+   "updated_at": 1793775614,
+   "state": "draft",
+   "title": "Most Common Questions Asked to MLS Staff",
+   "content_id": "17269193",
+   "body_sha1": "d6b63a367167744f074b9e0a2e39328672db2be8"
   },
   "14709796": {
    "file": "all-about-property-types-and-sub-types.md",
@@ -579,21 +563,101 @@
    "content_id": "17268842",
    "body_sha1": "a66f18f3a1e30392d557933a0eb2535fd1efb7bb"
   },
-  "13893409": {
-   "file": "add-a-hot-sheet-to-the-dashboard.md",
-   "updated_at": 1793814607,
+  "14709241": {
+   "file": "what-each-listing-status-means.md",
+   "updated_at": 1793727066,
    "state": "published",
-   "title": "Add a Hot Sheet to the Dashboard",
-   "content_id": "16137563",
-   "body_sha1": "bc37dc9cf2c951646452bdaf15c2fe8edc121c6b"
+   "title": "What Each Listing Status Means",
+   "content_id": "17268243",
+   "body_sha1": "1bccffb626af19f0b6b4d6bc92c92467419ead95"
   },
-  "13903062": {
-   "file": "dashboard-overview.md",
-   "updated_at": 1793816800,
+  "14549167": {
+   "file": "create-communication-templates.md",
+   "updated_at": 1786389239,
    "state": "published",
-   "title": "Dashboard Overview",
-   "content_id": "16154239",
-   "body_sha1": "8ebc740b99825ed324294e5faf2d1cfa0b4a170c"
+   "title": "Create Communication Templates",
+   "content_id": "17020104",
+   "body_sha1": "eef7a20ef4e05b8a0a7eb00174a23003e22c55c7"
+  },
+  "14465546": {
+   "file": "tags-page-overview.md",
+   "updated_at": 1793823235,
+   "state": "published",
+   "title": "Tags Page Overview",
+   "content_id": "16914937",
+   "body_sha1": "d35132da01d4ef64d3db140e09fe2baa86c0fbb2"
+  },
+  "14459773": {
+   "file": "listing-field-changes-in-perchwell.md",
+   "updated_at": 1793817642,
+   "state": "published",
+   "title": "Listing Field Changes in Perchwell",
+   "content_id": "16905918",
+   "body_sha1": "805172d3c553dfd2ba2e29f4ebbbd3eaa9532b9d"
+  },
+  "14459729": {
+   "file": "what-changed-when-you-moved-to-perchwell.md",
+   "updated_at": 1793829056,
+   "state": "published",
+   "title": "What Changed When You Moved to Perchwell",
+   "content_id": "16905641",
+   "body_sha1": "35858afe18738ab08e111530d2c630f4095a5ddb"
+  },
+  "14459704": {
+   "file": "find-familiar-features-by-their-perchwell-names.md",
+   "updated_at": 1793836373,
+   "state": "published",
+   "title": "Find Familiar Features by Their Perchwell Names",
+   "content_id": "16905403",
+   "body_sha1": "9c626405c4ba3ef21ab27b4bdb3f014c965b5521"
+  },
+  "13903243": {
+   "file": "search-page-overview.md",
+   "updated_at": 1793820723,
+   "state": "published",
+   "title": "Search Page Overview",
+   "content_id": "16154547",
+   "body_sha1": "d169d9aead5ebf80cc81602912a69bd8884cdd65"
+  },
+  "14057465": {
+   "file": "update-your-brokerage-logo-and-colors.md",
+   "updated_at": 1793828078,
+   "state": "published",
+   "title": "Update Your Brokerage Logo and Colors",
+   "content_id": "16369988",
+   "body_sha1": "f0ac01d31238b5a9abcb2acccf566b14424ab413"
+  },
+  "13975194": {
+   "file": "contacts-page-overview.md",
+   "updated_at": 1793815162,
+   "state": "published",
+   "title": "Contacts Page Overview",
+   "content_id": "16256222",
+   "body_sha1": "2c9b3a3bfec19ebd25d098d50d306d048b2c9cf8"
+  },
+  "13922158": {
+   "file": "filter-your-search-by-property-type-and-subtype.md",
+   "updated_at": 1793817018,
+   "state": "published",
+   "title": "Filter Your Search by Property Type and Subtype",
+   "content_id": "16183571",
+   "body_sha1": "f128d8d000987278e34f93bf113a7653cbb77356"
+  },
+  "13903380": {
+   "file": "create-a-search-with-filters.md",
+   "updated_at": 1793829421,
+   "state": "published",
+   "title": "Create a Search with Filters",
+   "content_id": "16154782",
+   "body_sha1": "bb24b97fad5394b07fe0844eb1b2d9857e1ba981"
+  },
+  "13903183": {
+   "file": "access-integrations-from-the-dashboard-or-a-listing.md",
+   "updated_at": 1793742855,
+   "state": "published",
+   "title": "Access Integrations from the Dashboard or a Listing",
+   "content_id": "16154445",
+   "body_sha1": "96038b7fb8c4f8d1e7d3918cbe1a569fa28963bd"
   },
   "13903157": {
    "file": "set-up-saved-searches-for-hot-sheets.md",
@@ -611,77 +675,21 @@
    "content_id": "16154426",
    "body_sha1": "830c2ec966c87c7b334db22831f5b35bb75e3d6b"
   },
-  "13903183": {
-   "file": "access-integrations-from-the-dashboard-or-a-listing.md",
-   "updated_at": 1793742855,
+  "13903062": {
+   "file": "dashboard-overview.md",
+   "updated_at": 1793816800,
    "state": "published",
-   "title": "Access Integrations from the Dashboard or a Listing",
-   "content_id": "16154445",
-   "body_sha1": "96038b7fb8c4f8d1e7d3918cbe1a569fa28963bd"
+   "title": "Dashboard Overview",
+   "content_id": "16154239",
+   "body_sha1": "8ebc740b99825ed324294e5faf2d1cfa0b4a170c"
   },
-  "13903243": {
-   "file": "search-page-overview.md",
-   "updated_at": 1793820723,
+  "13893409": {
+   "file": "add-a-hot-sheet-to-the-dashboard.md",
+   "updated_at": 1793814607,
    "state": "published",
-   "title": "Search Page Overview",
-   "content_id": "16154547",
-   "body_sha1": "d169d9aead5ebf80cc81602912a69bd8884cdd65"
-  },
-  "13903380": {
-   "file": "create-a-search-with-filters.md",
-   "updated_at": 1793829421,
-   "state": "published",
-   "title": "Create a Search with Filters",
-   "content_id": "16154782",
-   "body_sha1": "bb24b97fad5394b07fe0844eb1b2d9857e1ba981"
-  },
-  "13922158": {
-   "file": "filter-your-search-by-property-type-and-subtype.md",
-   "updated_at": 1793817018,
-   "state": "published",
-   "title": "Filter Your Search by Property Type and Subtype",
-   "content_id": "16183571",
-   "body_sha1": "f128d8d000987278e34f93bf113a7653cbb77356"
-  },
-  "13975194": {
-   "file": "contacts-page-overview.md",
-   "updated_at": 1793815162,
-   "state": "published",
-   "title": "Contacts Page Overview",
-   "content_id": "16256222",
-   "body_sha1": "2c9b3a3bfec19ebd25d098d50d306d048b2c9cf8"
-  },
-  "14057465": {
-   "file": "update-your-brokerage-logo-and-colors.md",
-   "updated_at": 1793828078,
-   "state": "published",
-   "title": "Update Your Brokerage Logo and Colors",
-   "content_id": "16369988",
-   "body_sha1": "f0ac01d31238b5a9abcb2acccf566b14424ab413"
-  },
-  "8391759": {
-   "file": "masquerade-an-agent-s-account.md",
-   "updated_at": 1782959830,
-   "state": "draft",
-   "title": "Masquerade an Agent's Account",
-   "content_id": "8399496",
-   "body_sha1": "61a820415b8f1f6a01e26611d093403b1a791d91"
-  },
-  "8955772": {
-   "file": "create-an-itinerary-report.md",
-   "updated_at": 1793882228,
-   "state": "published",
-   "title": "Create an Itinerary Report",
-   "content_id": "9099068",
-   "body_sha1": "ef6120f13a319b56ed214cf65f641efb55f0f6ed"
-  },
-  "13604909": {
-   "file": "baldwin-s-conversion-faqs.md",
-   "updated_at": 1794939435,
-   "state": "draft",
-   "title": "Baldwin\u2019s Conversion FAQs",
-   "content_id": "15667823",
-   "body_sha1": "11b4b8e86aff54512e04f5cdd100943020bcbc14"
+   "title": "Add a Hot Sheet to the Dashboard",
+   "content_id": "16137563",
+   "body_sha1": "bc37dc9cf2c951646452bdaf15c2fe8edc121c6b"
   },
   "13623271": {
    "file": "actions-menu-options-on-the-search-page.md",
@@ -691,6 +699,14 @@
    "content_id": "15695301",
    "body_sha1": "c4856e3d749ca39e17f7b6294f286a49af4fcfc8"
   },
+  "13604909": {
+   "file": "baldwin-s-conversion-faqs.md",
+   "updated_at": 1794939435,
+   "state": "draft",
+   "title": "Baldwin\u2019s Conversion FAQs",
+   "content_id": "15667823",
+   "body_sha1": "11b4b8e86aff54512e04f5cdd100943020bcbc14"
+  },
   "13623904": {
    "file": "customize-your-dashboard.md",
    "updated_at": 1793742289,
@@ -698,6 +714,22 @@
    "title": "Customize Your Dashboard",
    "content_id": "15696089",
    "body_sha1": "7f26c669bb6c0e75b07d1297c1f69161960b4b7d"
+  },
+  "8955772": {
+   "file": "create-an-itinerary-report.md",
+   "updated_at": 1793882228,
+   "state": "published",
+   "title": "Create an Itinerary Report",
+   "content_id": "9099068",
+   "body_sha1": "ef6120f13a319b56ed214cf65f641efb55f0f6ed"
+  },
+  "8391759": {
+   "file": "masquerade-an-agent-s-account.md",
+   "updated_at": 1782959830,
+   "state": "draft",
+   "title": "Masquerade an Agent's Account",
+   "content_id": "8399496",
+   "body_sha1": "61a820415b8f1f6a01e26611d093403b1a791d91"
   },
   "16634419": {
    "file": "hot-sheets.md",
@@ -707,14 +739,6 @@
    "content_id": "20096678",
    "body_sha1": "8231fd1f103d486d8391f642de22909884622d73"
   },
-  "16864886": {
-   "file": "delete-a-draft-listing.md",
-   "updated_at": 1793816843,
-   "state": "published",
-   "title": "Delete a Draft Listing",
-   "content_id": "20404338",
-   "body_sha1": "c52962191b27fd5fb0ea03c75b400dbb45f7fd81"
-  },
   "17453999": {
    "file": "analytics-tab-walkthrough.md",
    "updated_at": 1791470649,
@@ -722,6 +746,14 @@
    "title": "Analytics Tab Walkthrough",
    "content_id": "22673263",
    "body_sha1": "c9b70d64d0eb030c91e16dac261e7ecb2d1028af"
+  },
+  "16864886": {
+   "file": "delete-a-draft-listing.md",
+   "updated_at": 1793816843,
+   "state": "published",
+   "title": "Delete a Draft Listing",
+   "content_id": "20404338",
+   "body_sha1": "c52962191b27fd5fb0ea03c75b400dbb45f7fd81"
   },
   "8955781": {
    "file": "create-a-media-report.md",
@@ -731,14 +763,6 @@
    "content_id": "9099077",
    "body_sha1": "9b2f8057e615d29f5f0b8ecfd7307316aebc3c73"
   },
-  "8955682": {
-   "file": "share-a-saved-search-with-a-client.md",
-   "updated_at": 1793821845,
-   "state": "published",
-   "title": "Share a Saved Search with a Client",
-   "content_id": "9098973",
-   "body_sha1": "040f972909919265a023a6b60d2e419689abe5c2"
-  },
   "8955755": {
    "file": "create-a-listing-report.md",
    "updated_at": 1793759602,
@@ -746,6 +770,14 @@
    "title": "Create a Listing Report",
    "content_id": "9099049",
    "body_sha1": "eed6bf01ea2dc104a745291803d12d413504442a"
+  },
+  "8955682": {
+   "file": "share-a-saved-search-with-a-client.md",
+   "updated_at": 1793821845,
+   "state": "published",
+   "title": "Share a Saved Search with a Client",
+   "content_id": "9098973",
+   "body_sha1": "040f972909919265a023a6b60d2e419689abe5c2"
   },
   "8955767": {
    "file": "create-a-show-sheet.md",
@@ -755,21 +787,13 @@
    "content_id": "9099063",
    "body_sha1": "3cd0a3c3a1859f0026168444331d972a9e2b3653"
   },
-  "16008144": {
-   "file": "perchwell-listing-maintenance-training-optional-workshop.md",
-   "updated_at": 1784585812,
+  "16008186": {
+   "file": "collaborating-with-your-clients-through-perchwell.md",
+   "updated_at": 1784584882,
    "state": "published",
-   "title": "Perchwell Listing Maintenance Training & Optional Workshop",
-   "content_id": "19224606",
-   "body_sha1": "dc1544cb70c20cff9be86b045c3111d41897c55e"
-  },
-  "16008147": {
-   "file": "search-analytics-and-listings-in-perchwell.md",
-   "updated_at": 1784584854,
-   "state": "published",
-   "title": "Search, Analytics, and Listings in Perchwell",
-   "content_id": "19224611",
-   "body_sha1": "87541562d6720dc38057f610390c1f3155c6076e"
+   "title": "Collaborating with Your Clients through Perchwell",
+   "content_id": "19224671",
+   "body_sha1": "7a327c877536f3bc3e8bcead793594146af37db6"
   },
   "16008148": {
    "file": "perchwell-dashboard-branded-reports.md",
@@ -778,14 +802,6 @@
    "title": "Perchwell Dashboard & Branded Reports",
    "content_id": "19224612",
    "body_sha1": "313a82126994523fc7c20c38b6986cdbaf98dd1c"
-  },
-  "16008186": {
-   "file": "collaborating-with-your-clients-through-perchwell.md",
-   "updated_at": 1784584882,
-   "state": "published",
-   "title": "Collaborating with Your Clients through Perchwell",
-   "content_id": "19224671",
-   "body_sha1": "7a327c877536f3bc3e8bcead793594146af37db6"
   },
   "16053548": {
    "file": "filter-your-search-by-keyword.md",
@@ -803,6 +819,30 @@
    "content_id": "19483212",
    "body_sha1": "00844a77e39117235a282dc71744af2bfeb2bef2"
   },
+  "16008147": {
+   "file": "search-analytics-and-listings-in-perchwell.md",
+   "updated_at": 1784584854,
+   "state": "published",
+   "title": "Search, Analytics, and Listings in Perchwell",
+   "content_id": "19224611",
+   "body_sha1": "87541562d6720dc38057f610390c1f3155c6076e"
+  },
+  "16008144": {
+   "file": "perchwell-listing-maintenance-training-optional-workshop.md",
+   "updated_at": 1784585812,
+   "state": "published",
+   "title": "Perchwell Listing Maintenance Training & Optional Workshop",
+   "content_id": "19224606",
+   "body_sha1": "dc1544cb70c20cff9be86b045c3111d41897c55e"
+  },
+  "16008136": {
+   "file": "perchwell-quick-start-training-workshop.md",
+   "updated_at": 1785690112,
+   "state": "published",
+   "title": "Perchwell Quick Start Training & Workshop",
+   "content_id": "19224573",
+   "body_sha1": "d211519d60f9dea3eff7c7c12ebbbe0c97731808"
+  },
   "15418014": {
    "file": "may-features.md",
    "updated_at": 1782960007,
@@ -818,14 +858,6 @@
    "title": "Broker/Admin Controls & Managing Your Firm in Perchwell",
    "content_id": "19224551",
    "body_sha1": "fe88b423689f15a981ba32e37a61762c3123c10a"
-  },
-  "16008136": {
-   "file": "perchwell-quick-start-training-workshop.md",
-   "updated_at": 1785690112,
-   "state": "published",
-   "title": "Perchwell Quick Start Training & Workshop",
-   "content_id": "19224573",
-   "body_sha1": "d211519d60f9dea3eff7c7c12ebbbe0c97731808"
   },
   "13903342": {
    "file": "create-a-template-search.md",
@@ -986,38 +1018,6 @@
    "title": "June Features",
    "content_id": "22484817",
    "body_sha1": "49ad9def5136c65a02b025d13c2feaffe18a2685"
-  },
-  "14726035": {
-   "file": "find-and-update-contacts-moved-from-paragon.md",
-   "updated_at": 1793838815,
-   "state": "published",
-   "title": "Find and Update Contacts Moved from Paragon",
-   "content_id": "17293244",
-   "body_sha1": "6da528ccb6bf1a6dbc4d4522e3bf7a7c708f74b8"
-  },
-  "14725825": {
-   "file": "review-saved-searches-moved-from-paragon.md",
-   "updated_at": 1793842872,
-   "state": "published",
-   "title": "Review Saved Searches Moved from Paragon",
-   "content_id": "17292991",
-   "body_sha1": "935e9046f48f7c8f8762e87c7193ccb212b8a674"
-  },
-  "14725404": {
-   "file": "review-your-data-moved-from-paragon.md",
-   "updated_at": 1793838929,
-   "state": "published",
-   "title": "Review Your Data Moved from Paragon",
-   "content_id": "17292415",
-   "body_sha1": "8a807285d8ee7de4d6ca724dd2d4b7f5e445a272"
-  },
-  "14710059": {
-   "file": "most-common-questions-asked-to-mls-staff.md",
-   "updated_at": 1793775614,
-   "state": "draft",
-   "title": "Most Common Questions Asked to MLS Staff",
-   "content_id": "17269193",
-   "body_sha1": "d6b63a367167744f074b9e0a2e39328672db2be8"
   }
  }
 }

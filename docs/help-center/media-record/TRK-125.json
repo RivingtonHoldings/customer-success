@@ -1,0 +1,64 @@
+{
+  "tracker_id": "TRK-125",
+  "article_name": "Listing Detail Page Overview",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18247110,
+      "title": "Listing Detail Page Overview",
+      "intercom_updated_at": "2026-12-08T21:19:47Z",
+      "published_on": "draft, not published",
+      "notion_last_edited": "2026-12-08T21:13:01.210Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/61f52bd739c64e1c85177b744aeca462",
+          "published_as": "https://www.loom.com/embed/61f52bd739c64e1c85177b744aeca462"
+        },
+        {
+          "position": "tabs, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:019d87e6-9e02-49d3-aa3b-f6339a17be07",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986097/2dcf70aa40f3d7f3f4ff8ff6ede0/upload_10968577731921459250.png"
+        },
+        {
+          "position": "Actions menu, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:ac9a1935-89dc-455c-8c40-1fc2eefef800",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986119/fdd6dd492ea635afd6d97668cf75/upload_13185787949679588918.png"
+        },
+        {
+          "position": "photo gallery, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:703126f2-a90b-4188-b86f-451a1b78b25e",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986163/53e5620d695654d9f9fc4c4c5698/upload_8679870261453888950.png"
+        },
+        {
+          "position": "Agent Tools, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:43a27d64-1d8d-43f5-825a-2bef5480e24f",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986211/dc543959addb328bc82300be31e8/upload_2051197440190375298.png"
+        },
+        {
+          "position": "Sale Data, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:70d88a3a-0a36-4309-aa35-9a35d16f4b5f",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986229/32d19a4ece31172ca82c0a5e2eb3/upload_17179355018989350072.png"
+        },
+        {
+          "position": "History, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:34d69c03-e8da-410c-954a-34f81cafab1c",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865986249/0adac0ada78b7c4a8d08ce15f448/upload_5165098263023249505.png"
+        }
+      ]
+    }
+  }
+}

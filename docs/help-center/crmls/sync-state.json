@@ -1,8 +1,24 @@
 {
- "last_run": "2026-12-08T19:12:39Z",
+ "last_run": "2026-12-08T21:23:14Z",
  "help_center_id": 4767477,
  "source": "metadata from Intercom list_articles; bodies from the public help center (published) and get_article (drafts)",
  "articles": {
+  "18247110": {
+   "file": "listing-detail-page-overview.md",
+   "updated_at": 1796764844,
+   "state": "published",
+   "title": "Listing Detail Page Overview",
+   "content_id": "23635328",
+   "body_sha1": "9226d3dba6851dd1842cbc4ece6a5b667b3cdfe9"
+  },
+  "18247301": {
+   "file": "find-familiar-features-by-their-perchwell-names.md",
+   "updated_at": 1796757403,
+   "state": "published",
+   "title": "Find Familiar Features by Their Perchwell Names",
+   "content_id": "23635765",
+   "body_sha1": "74a512a7041f4079ca3ca8b1553737a9911a25be"
+  },
   "18233998": {
    "file": "create-a-search-with-filters.md",
    "updated_at": 1796757072,
@@ -251,14 +267,6 @@
    "content_id": "23616856",
    "body_sha1": "e469853417a9b617a8f7531d0f7b3e040bcb5f0f"
   },
-  "18247301": {
-   "file": "find-familiar-features-by-their-perchwell-names.md",
-   "updated_at": 1796409774,
-   "state": "published",
-   "title": "Find Familiar Features by Their Perchwell Names",
-   "content_id": "23635765",
-   "body_sha1": "a593a3d7b5b6550cace01901264538f4fe943ff3"
-  },
   "18247296": {
    "file": "review-saved-searches-moved-from-matrix.md",
    "updated_at": 1796409773,
@@ -267,14 +275,6 @@
    "content_id": "23635760",
    "body_sha1": "99dea3450e3fdaf16ce49c959c14242c2560f01a"
   },
-  "18247278": {
-   "file": "find-and-update-contacts-moved-from-matrix.md",
-   "updated_at": 1796409772,
-   "state": "published",
-   "title": "Find and Update Contacts Moved from Matrix",
-   "content_id": "23635738",
-   "body_sha1": "debf2c9952caa1b1e8ae8d3b5eec7f72631689b3"
-  },
   "18247275": {
    "file": "why-listings-and-market-data-can-look-different-in-perchwell.md",
    "updated_at": 1796409771,
@@ -282,6 +282,14 @@
    "title": "Why Listings and Market Data Can Look Different in Perchwell",
    "content_id": "23635735",
    "body_sha1": "429ce8ac82d74dd2ef73e29d3116c951ab8abc56"
+  },
+  "18247278": {
+   "file": "find-and-update-contacts-moved-from-matrix.md",
+   "updated_at": 1796409772,
+   "state": "published",
+   "title": "Find and Update Contacts Moved from Matrix",
+   "content_id": "23635738",
+   "body_sha1": "debf2c9952caa1b1e8ae8d3b5eec7f72631689b3"
   },
   "18247271": {
    "file": "find-the-perchwell-report-that-replaces-each-matrix-report.md",
@@ -387,14 +395,6 @@
    "content_id": "23618507",
    "body_sha1": "9f3ad3229b0c32bc8e6ae0a1b52c4dcec5fdb141"
   },
-  "18234509": {
-   "file": "create-and-manage-teams.md",
-   "updated_at": 1796409757,
-   "state": "published",
-   "title": "Create and Manage Teams",
-   "content_id": "23618260",
-   "body_sha1": "139acb4946e01dc1c5d4ef8bd740c02f49282b08"
-  },
   "18234697": {
    "file": "update-your-brokerage-logo-and-colors.md",
    "updated_at": 1796409758,
@@ -402,6 +402,14 @@
    "title": "Update Your Brokerage Logo and Colors",
    "content_id": "23618466",
    "body_sha1": "673a793c22e0ef5b0fc2475d22d853cd299e713f"
+  },
+  "18234509": {
+   "file": "create-and-manage-teams.md",
+   "updated_at": 1796409757,
+   "state": "published",
+   "title": "Create and Manage Teams",
+   "content_id": "23618260",
+   "body_sha1": "139acb4946e01dc1c5d4ef8bd740c02f49282b08"
   },
   "18234508": {
    "file": "log-in-as-an-agent-with-assume-identity.md",
@@ -475,14 +483,6 @@
    "content_id": "23617720",
    "body_sha1": "e633404448d030349742974a8046176c7a0ac1bf"
   },
-  "18234045": {
-   "file": "export-listings-to-a-csv-file.md",
-   "updated_at": 1796409748,
-   "state": "published",
-   "title": "Export Listings to a CSV File",
-   "content_id": "23617710",
-   "body_sha1": "ca566beeeec968ffb9e92e223a522b2bf334996e"
-  },
   "18234037": {
    "file": "customize-your-search-results-view.md",
    "updated_at": 1796409748,
@@ -490,6 +490,14 @@
    "title": "Customize Your Search Results View",
    "content_id": "23617700",
    "body_sha1": "dffaf9138c6880c27841b4629ef19d446e132346"
+  },
+  "18234045": {
+   "file": "export-listings-to-a-csv-file.md",
+   "updated_at": 1796409748,
+   "state": "published",
+   "title": "Export Listings to a CSV File",
+   "content_id": "23617710",
+   "body_sha1": "ca566beeeec968ffb9e92e223a522b2bf334996e"
   },
   "18234015": {
    "file": "create-a-template-search.md",
@@ -603,14 +611,6 @@
    "content_id": "23616028",
    "body_sha1": "af41a66e319e426aa9ef5e66a5362ebb2193a67d"
   },
-  "18232061": {
-   "file": "share-listings-with-your-agent.md",
-   "updated_at": 1796409728,
-   "state": "published",
-   "title": "Share Listings with Your Agent",
-   "content_id": "23615213",
-   "body_sha1": "b04ba26dac8bbc74e811284711704fcf6aacf168"
-  },
   "18231970": {
    "file": "receive-alerts-about-new-listings.md",
    "updated_at": 1796409728,
@@ -619,13 +619,13 @@
    "content_id": "23615116",
    "body_sha1": "dd55d0d077b29886fcc050e707e7df1c3560caff"
   },
-  "18231941": {
-   "file": "communicate-with-your-agent-via-messages-in-perchwell.md",
-   "updated_at": 1796409727,
+  "18232061": {
+   "file": "share-listings-with-your-agent.md",
+   "updated_at": 1796409728,
    "state": "published",
-   "title": "Communicate with Your Agent via Messages in Perchwell",
-   "content_id": "23615083",
-   "body_sha1": "de234f07cae8489d3f0efe112a8cce4561c6bdc7"
+   "title": "Share Listings with Your Agent",
+   "content_id": "23615213",
+   "body_sha1": "b04ba26dac8bbc74e811284711704fcf6aacf168"
   },
   "18231917": {
    "file": "accept-your-agent-s-perchwell-invitation.md",
@@ -634,6 +634,14 @@
    "title": "Accept Your Agent's Perchwell Invitation",
    "content_id": "23615056",
    "body_sha1": "2291a61d40fbd28a0f50fa963c691f45fac5798d"
+  },
+  "18231941": {
+   "file": "communicate-with-your-agent-via-messages-in-perchwell.md",
+   "updated_at": 1796409727,
+   "state": "published",
+   "title": "Communicate with Your Agent via Messages in Perchwell",
+   "content_id": "23615083",
+   "body_sha1": "de234f07cae8489d3f0efe112a8cce4561c6bdc7"
   },
   "18516368": {
    "file": "invite-clients-to-perchwell-and-resend-invitations.md",
