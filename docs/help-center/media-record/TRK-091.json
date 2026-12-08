@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-091",
+  "article_name": "Search Page Overview",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234118,
+      "title": "Search Page Overview",
+      "intercom_updated_at": "2026-12-08T17:57:13Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:20.611Z",
+      "media": [
+        {
+          "position": "Move between the Filters and Results tabs, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:92da41d2-9d85-4a5e-826b-683a7bb8ab5a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865827929/d39d25f5905c3ed7ca95ac5ea09d/upload_2624845734865125583.png"
+        },
+        {
+          "position": "Work through listings on the Results tab, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:22cb0eac-8886-42fd-bcf3-41859e17554e",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865828002/f995b2e8a744f6c2035ec8e252af/upload_12391438088456244674.png"
+        },
+        {
+          "position": "Work through listings on the Results tab, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:4d61d5bb-3068-499a-9b36-da64aaf94aa2",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865828057/eff172ca19bdc616fe0906d23cab/upload_16685478587820782006.png"
+        },
+        {
+          "position": "See market charts for your results, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:95272930-e311-4ed1-a475-9c060a104856",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865828109/a9fd821119961aa6c6dc27c102de/upload_268579351656106870.png"
+        }
+      ]
+    }
+  }
+}

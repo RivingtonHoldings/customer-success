@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T20:03:30Z
-updated_at: 2026-11-05T01:02:30Z
+updated_at: 2026-12-04T18:42:19Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Create a Listing Report
@@ -29,7 +29,7 @@ A Listing Report is a shareable summary of the listings you select on the Search
 
 Listing Report Sample:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080423/f259e7689a0b19d0109c53a5cf09/upload_2732495658980034299.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080423/f259e7689a0b19d0109c53a5cf09/upload_2732495658980034299.png?expires=1793988000&signature=d3583c28e3d6e79d2e1362aad8542b7d5fc211f370462da8d88462392f9bb9bd&req=dicvHsl2nYVdWvMW3nq%2BgSctTgX3II%2FAGtQa4Vo9cFmhDcKEgXC1ES%2Bu5fHA%0A4BlLrrSKsxhtwoXXCNHUW%2BjlurQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080423/f259e7689a0b19d0109c53a5cf09/upload_2732495658980034299.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080423/f259e7689a0b19d0109c53a5cf09/upload_2732495658980034299.png?expires=1796751900&signature=dc5e186b5fadabc7d9fed87e3d1404057b180dd21a1e945c63159530e2cf04bf&req=dicvHsl2nYVdWvMW1HO4zWKJUpp3jUgktm0vM4K2xEFWQ1kq2tniW%2BmPXYyi%0A%2BovuDU0q7ylyNyIBHyk%3D%0A)
 
 # Create a Listing Report from your search results
 
@@ -46,7 +46,7 @@ The report window moves to the Customize Report step with your selected listings
 
 > **Note:** A Listing Report with more than 500 listings is emailed to you rather than built in the report window.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080475/491c55046fac88a47b1c6f73fd32/upload_10645995885470315854.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080475/491c55046fac88a47b1c6f73fd32/upload_10645995885470315854.png?expires=1793988000&signature=e119b222a9f4b28bd413442f86b592973df18e1b304a4da289c09fa6d28a7ed8&req=dicvHsl2nYVYXPMW3nq%2BgYQMwb4D4kQULA4LWF%2B15uuHlN4ewu11Lm%2Fez6rq%0A7C3vx02uTkQCEa%2BJFFBnzzyWoHQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080475/491c55046fac88a47b1c6f73fd32/upload_10645995885470315854.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080475/491c55046fac88a47b1c6f73fd32/upload_10645995885470315854.png?expires=1796751900&signature=926b1b4136848e696bd903a981ffdd8e0fd388df95e3f4f2188d7c9c0f81ea22&req=dicvHsl2nYVYXPMW1HO4zW6CltvTMOK%2BuNatZDlbgcFSmwufXV5zbTo2rWYT%0Ah8sLq7AONv0hntqOcrU%3D%0A)
 
 # Customize the Listing Report
 
@@ -96,13 +96,13 @@ Reorder or remove listings in the Listings section, below the Listing Report set
 
 To add listings, create a new Listing Report from the Search page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080508/59097ce4451bb63492155423fb9f/upload_12175413569892318196.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080508/59097ce4451bb63492155423fb9f/upload_12175413569892318196.png?expires=1793988000&signature=ad96ad96a3378479b36b7c34007dc5c4a6829a24fca9ad6527c9c1bf25a3125b&req=dicvHsl2nYRfUfMW3nq%2Bgf1k1tsJaKXt1xgqe%2BQAF1aT1vY9Pn3ncPEpEmAV%0AC02pEGOODuLqoGHtIIDu9uCJX30%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080508/59097ce4451bb63492155423fb9f/upload_12175413569892318196.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080508/59097ce4451bb63492155423fb9f/upload_12175413569892318196.png?expires=1796751900&signature=b7be0b40914391ffd642699bbda3eea39f1d1e171faa5754228e3e49d2deb053&req=dicvHsl2nYRfUfMW1HO4zf5ujZnzhBgv39A3ERp3wLXFm2sEPQwlvMXO%2FJ42%0AhorxopRWmj%2F3q1ONXJY%3D%0A)
 
 # Email, print, or download the Listing Report
 
 Click Next on the Customize Report step to open the Generate Report step of the report window. Click Previous to change a setting.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080557/bac48e98e0fa5be9180f8b26be6a/upload_2465976519248145729.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080557/bac48e98e0fa5be9180f8b26be6a/upload_2465976519248145729.png?expires=1793988000&signature=7356428248dc9692652a707f6b451ba174031be20201d60b238d30b6e1e24202&req=dicvHsl2nYRaXvMW3nq%2BgVek8CDkqRxZo6hwAtlcy5gKxq7n7Z1cvDI2LNSm%0A4vtL%2Fy7S26GzBg%2BpS%2FZ%2BhCNFKb0%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080557/bac48e98e0fa5be9180f8b26be6a/upload_2465976519248145729.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080557/bac48e98e0fa5be9180f8b26be6a/upload_2465976519248145729.png?expires=1796751900&signature=74ab7542d83c0a1b5f26f7f28c2b3fa4ade79cf3eb7a88f14894f9b77bbbf9cc&req=dicvHsl2nYRaXvMW1HO4zY6u25dALnbFNNdiguuLosLPr6rpxlvr%2FJ7DuLUD%0AoFbG%2FG6XoyqfAWMciGI%3D%0A)
 
 ## Email the Listing Report
 
@@ -139,4 +139,4 @@ Open your Report library to find Listing Reports you created earlier.
 
 Your Report library opens with your saved reports. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080609/0740dee9197fab5bea05baa97b0f/upload_9028841422782824849.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080609/0740dee9197fab5bea05baa97b0f/upload_9028841422782824849.png?expires=1793988000&signature=8d5fc4569d13ada90901edf2e1420a58592ae7616628ccb1df5413038e252d64&req=dicvHsl2nYdfUPMW3nq%2BgdNemfkGYiO6cFEW%2FZWNV4pkEytb6XArZSWATSTb%0AJYg60Xr87LHdR2hMNGxZFtukz6s%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080609/0740dee9197fab5bea05baa97b0f/upload_9028841422782824849.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788080609/0740dee9197fab5bea05baa97b0f/upload_9028841422782824849.png?expires=1796751900&signature=88239eeebff23f4a95934546605fd10b55fd71405b37b547cbf1a9fe90548c59&req=dicvHsl2nYdfUPMW1HO4zSLeEy0I3ee7RMcE54XrBD9BsqbIhp7wIVdmOEiY%0ANW1ywXCgqD%2F9z%2FrOj0U%3D%0A)

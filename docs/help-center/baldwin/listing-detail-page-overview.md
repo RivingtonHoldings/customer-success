@@ -3,19 +3,19 @@ intercom_id: "14074994"
 content_id: "16398662"
 title: "Listing Detail Page Overview"
 description: "Open listing photos, documents, price history, and mortgage estimates on the Listing Detail Page, and share or edit a listing from Actions."
-url: "http://support.perchwell.com/en/articles/14074994-listing-detail-page-overview"
+url: "https://support.perchwell.com/en/articles/14074994-listing-detail-page-overview"
 help_center: baldwin
 help_center_id: 4755399
 collection: "Listing Maintenance"
 collection_ids: [17797908]
 collections: ["Listing Maintenance"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-03-16T04:27:47Z
-updated_at: 2026-11-04T03:56:15Z
+updated_at: 2026-12-04T18:41:52Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T04:00:52Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Listing Detail Page Overview
@@ -44,7 +44,7 @@ Auction Information and Documents appear only when the listing has auction detai
 
 Click the arrow next to a section's name to collapse or expand that section. A section you collapse is also hidden in a Full Report printed from the Listing Detail Page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251051/d5176e8d8600a1e3297692a4740c/upload_8681842070712672800.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251051/d5176e8d8600a1e3297692a4740c/upload_8681842070712672800.png?expires=1793766600&signature=637ffe4eca82e38e5b0782e8659301c25d391f4a31444c371e41a57fe3520e31&req=dicvEMt7nIFaWPMW1HO4zdMUcDvh1qBw8WVc8UZppbbBljFK3VS95%2FHc2My3%0A4uBD%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251051/d5176e8d8600a1e3297692a4740c/upload_8681842070712672800.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251051/d5176e8d8600a1e3297692a4740c/upload_8681842070712672800.png?expires=1796751900&signature=01ec0f44c831eb5f6cad91a6d51b7918a5b604549f6c5e868289bcceda9a2c95&req=dicvEMt7nIFaWPMW1HO4zdMUcD7h1ad%2F8WVc60JvrIw7ieraSWkrUVsukOHX%0AONaq9CMITqae7l7z%2BRA%3D%0A)
 
 # Share, create a report for, or edit a listing from the Actions menu
 
@@ -60,7 +60,7 @@ Click Actions in the upper right of the Listing Detail Page to share, create a r
 - Edit this listing: Open the listing in Add/Edit. This option appears on your own listings only.
 - Integrations: Open an integration tool for this listing, such as ShowingTime or RPR.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251057/158eace1e5df7919e87abc88a4fc/upload_1743880167674725811.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251057/158eace1e5df7919e87abc88a4fc/upload_1743880167674725811.png?expires=1793766600&signature=0b8b80b96902d9341d34ca7ebcd0630e4ba762250caaeba5d013a4dde94b3a0c&req=dicvEMt7nIFaXvMW1HO4zTyDWqMS9cqN9lwHC%2B%2F8S5tWC9%2FjGa3Mpj%2BLuQcN%0Awahe%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251057/158eace1e5df7919e87abc88a4fc/upload_1743880167674725811.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251057/158eace1e5df7919e87abc88a4fc/upload_1743880167674725811.png?expires=1796751900&signature=9eb77d4b4f2e456a6eb776f717d365f22d1aaf1a646a2c71e2fabd9f65f87079&req=dicvEMt7nIFaXvMW1HO4zTyDWqYS9s2C9lwHEev6QqGCh7EzLT4I5Xko41Q7%0A6CcvViMiKasPNVoax8M%3D%0A)
 
 For more information:
 - [Share Listings with Clients from Search](https://support.perchwell.com/baldwin/en/articles/13903326-share-listings-with-clients-from-search) covers the Share window, public links, email, and text messages.
@@ -75,7 +75,7 @@ For more information:
 
 Click the grid icon in the lower right of the main photo to open the listing's photo gallery. The number on the icon is how many photos the listing has. The Listing Detail Page also shows floor plans and virtual tours when the listing has them.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251064/52f03372922176fa57c1860f2b13/upload_14603525177312928723.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251064/52f03372922176fa57c1860f2b13/upload_14603525177312928723.png?expires=1793766600&signature=9869c2b06eba2090bdb45642d551b380049f7e697b43963aa0308405bbfc46e5&req=dicvEMt7nIFZXfMW1HO4zSkrKXOxRDhLQeNLhVGVkjHRq1qIe3d2E7bWJpUD%0AHrHd%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251064/52f03372922176fa57c1860f2b13/upload_14603525177312928723.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251064/52f03372922176fa57c1860f2b13/upload_14603525177312928723.png?expires=1796751900&signature=a4d2ee92f4832d78985e047672c508508905f24d7730d4a5548aa7f0303a0348&req=dicvEMt7nIFZXfMW1HO4zSkrKXaxRz9EQeNLn1WTmwv74EwUcch0zcvsRmb%2B%0AA9%2FvvxWU72hZLJqWPhI%3D%0A)
 
 # Contact the listing agent from the Listing Agent card
 
@@ -90,7 +90,7 @@ Report incorrect listing information to the MLS from Agent Tools on the Listing 
 
 Agent Tools also holds integration tools for the listing, such as ShowingTime, CRS reports, InfoSparks, and RPR.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251072/99bbc11bfeaf2dc27f820c784a1a/upload_12228286267152856253.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251072/99bbc11bfeaf2dc27f820c784a1a/upload_12228286267152856253.png?expires=1793766600&signature=0c2534a28152407116e8874f442991533b20c980c0686ffc9cc0e41c8738ae6e&req=dicvEMt7nIFYW%2FMW1HO4zTyyUyTv0E5g7W7NU6%2BarfthJxShfzSt0cvGGJbA%0Axpex%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251072/99bbc11bfeaf2dc27f820c784a1a/upload_12228286267152856253.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251072/99bbc11bfeaf2dc27f820c784a1a/upload_12228286267152856253.png?expires=1796751900&signature=903d9401c93b7bf1e73a38bd25da93a2facb41d6f2fae5b897aa281196de5256&req=dicvEMt7nIFYW%2FMW1HO4zTyyUyHv00lv7W7NSaucpMGTajAYbqHGn6rwnTnj%0AiSqKwTG%2FUruVgNOpBrE%3D%0A)
 
 # Review agent-only details and sale data in Listing Details
 
@@ -106,13 +106,13 @@ Review the closing details of a closed listing in the Sale Data section of Listi
 - Seller contributions
 - Closed financing
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251084/1d6f4eb0bdd503c1daf0dd35bd1a/upload_14678134225301148716.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251084/1d6f4eb0bdd503c1daf0dd35bd1a/upload_14678134225301148716.png?expires=1793766600&signature=2e19765de57ac6793d2febac36df3ac27e85b42cd07733212bc2c9a724e526dc&req=dicvEMt7nIFXXfMW1HO4zT8%2Bum2arZ7nv3CRHKh%2FSiprphapc1MDx420ysao%0A6zTV%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251084/1d6f4eb0bdd503c1daf0dd35bd1a/upload_14678134225301148716.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251084/1d6f4eb0bdd503c1daf0dd35bd1a/upload_14678134225301148716.png?expires=1796751900&signature=7318a28998297f2d5f9b3e438968f1c27b43d3b4a3f28e68f59e71c65b0ccea2&req=dicvEMt7nIFXXfMW1HO4zT8%2Bumiarpnov3CRBqx5QxAu%2FIopUBriUvWkUg%2FT%0AB%2Fs2hn%2FIx1qstdhAhSU%3D%0A)
 
 # Review tax, HOA, school, and lot details in Property Details
 
 Click Property Details in the Listing Detail Page tabs to review the property's facts in one section. Property Details covers details such as structure style, rental rules, the parcel ID and property taxes, homeowners association (HOA) fees and management contacts, schools, flood zone, and lot size.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251097/c46fc1e3d8da2d6b1614968c4088/upload_15730774993978759504.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251097/c46fc1e3d8da2d6b1614968c4088/upload_15730774993978759504.png?expires=1793766600&signature=7b121ef08da6a3d2f00cde8d781594766de2706a345774c4c318e6139f5f2ff0&req=dicvEMt7nIFWXvMW1HO4zapfBHFiw7vheHg5OkKyvFhW4xwFLZc9alVH5bdN%0Al5OH%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251097/c46fc1e3d8da2d6b1614968c4088/upload_15730774993978759504.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251097/c46fc1e3d8da2d6b1614968c4088/upload_15730774993978759504.png?expires=1796751900&signature=739acaca4b1b4ffd2daf44d81e1db51a0105b3880403b3a122145afb53dbfb62&req=dicvEMt7nIFWXvMW1HO4zapfBHRiwLzueHg5IEa0tWLT1iR5%2FZwJtRykMcTx%0AAfwgX%2BjEO6nvQtg5Akg%3D%0A)
 
 # Check the listing's location on the Map
 
@@ -130,7 +130,7 @@ Click Documents in the Listing Detail Page tabs to view the documents the listin
 
 Click History in the Listing Detail Page tabs to review the listing's price and status changes over time. Each change shows its date and time, what changed, such as a price decrease, and the price. A price change also shows the percent change. History also shows the listing's current status and the office it is listed with.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251102/d8150ce504f8b9d59756a25cb9d8/upload_13909312811053288822.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251102/d8150ce504f8b9d59756a25cb9d8/upload_13909312811053288822.png?expires=1793766600&signature=e11957264f51941108499d623c77fe36e012169ebd96fe8653c2225e209a3e42&req=dicvEMt7nIBfW%2FMW1HO4zYR0%2BsS4EMNG1Dt5fCFLIYuUHe05vM4wpBs3bPd1%0AFOV2%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251102/d8150ce504f8b9d59756a25cb9d8/upload_13909312811053288822.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251102/d8150ce504f8b9d59756a25cb9d8/upload_13909312811053288822.png?expires=1796751900&signature=443351b013e417c605c1b2562f7b497674c684965bee357d1fac86e71deb9f12&req=dicvEMt7nIBfW%2FMW1HO4zYR0%2BsG4E8RJ1Dt5ZiVNKLHnisrZaY5q308913hZ%0A5MH9ks4U8Q%2BuoOUB3h0%3D%0A)
 
 # Estimate monthly and lifetime payments in Mortgage & Tax
 
@@ -148,4 +148,4 @@ Interest rate starts at 7% and Down payment at 20%.
 
 Members who came from a legacy platform may know Mortgage & Tax as the Financial Amortizer.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251110/7d1b1331fab8dbc95ed710171059/upload_8364287957618648023.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251110/7d1b1331fab8dbc95ed710171059/upload_8364287957618648023.png?expires=1793766600&signature=06f6df46756748cffc1ac8af9727ee084e018424d63054524bfc5adf335ea9f9&req=dicvEMt7nIBeWfMW1HO4zfA1MYg%2BK7AFQZLl9yRCO5rIHZP0rEFzbd%2FSU5B%2B%0AEde0%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251110/7d1b1331fab8dbc95ed710171059/upload_8364287957618648023.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786251110/7d1b1331fab8dbc95ed710171059/upload_8364287957618648023.png?expires=1796751900&signature=b217465876876797cbc091787e5d3446ecbc6719c39b1139891c1d846ec696ba&req=dicvEMt7nIBeWfMW1HO4zfA1MY0%2BKLcKQZLl7SBEMqCYMNL%2F4fWu50FfGtXX%0ARbVhM2T%2F89%2BXRIKqE%2Fg%3D%0A)

@@ -3,19 +3,19 @@ intercom_id: "13627189"
 content_id: "15700488"
 title: "Add and Edit Listings"
 description: "Add a new listing or update one you already have from Manage Listings, then save it as a draft or submit it to your MLS."
-url: "http://support.perchwell.com/en/articles/13627189-add-and-edit-listings"
+url: "https://support.perchwell.com/en/articles/13627189-add-and-edit-listings"
 help_center: baldwin
 help_center_id: 4755399
 collection: "Listing Maintenance"
 collection_ids: [17797908]
 collections: ["Listing Maintenance"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-02-05T03:53:38Z
-updated_at: 2026-11-24T13:51:54Z
+updated_at: 2026-12-04T18:41:51Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-24T13:52:45Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Add and Edit Listings
@@ -38,7 +38,7 @@ The Add/Edit form shows the fields for the property type you selected. The form 
 
 Members who came from a legacy platform may know Manage Listings as Maintain Listings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098150/2e6a12143f96fef739593925217c/upload_14676397715170763167.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098150/2e6a12143f96fef739593925217c/upload_14676397715170763167.png?expires=1795529700&signature=6f68d9f9b8419575ed42bb89755c49472162ce72c4291e3928be6fd210751db9&req=dicvEMl3lYBaWfMW1HO4ze9oTXaroyRLBUYLPB%2FHE4qttS6oS7WzaVIwixsC%0AfI12%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098150/2e6a12143f96fef739593925217c/upload_14676397715170763167.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098150/2e6a12143f96fef739593925217c/upload_14676397715170763167.png?expires=1796751900&signature=6cd6f11f843fb6796a94e5b4e063ab0a866c25c52b5d436c27a803ed83097490&req=dicvEMl3lYBaWfMW1HO4ze9oTXWppCxFBUYLJhvBGrDS5WlKNsnKm17pQTZV%0Awir05oOA8NDFm%2B7TmWg%3D%0A)
 
 # Fill in listing details with Autofill
 
@@ -57,7 +57,7 @@ Enter a PPIN (Parcel/Property Index Number) in its own Tax PPIN # field, not in 
 
 Members who came from a legacy platform may know Autofill as CRS Tax Autofill.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098163/fa7c8dfea33146dfab54791960b6/upload_11538096594988787895.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098163/fa7c8dfea33146dfab54791960b6/upload_11538096594988787895.png?expires=1795529700&signature=6c4bb373329b30107fda0bfe4bb2a80872b35b0d5508c4703b2fcb68d91c0282&req=dicvEMl3lYBZWvMW1HO4zX5cYOrtGOeuEXqJynpcXzLxy6%2BQl7nEZcfsyS%2BA%0AFiRU%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098163/fa7c8dfea33146dfab54791960b6/upload_11538096594988787895.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098163/fa7c8dfea33146dfab54791960b6/upload_11538096594988787895.png?expires=1796751900&signature=76e5d59b3bb6b9355498e81c7a1502fadb3cb5647a62e7c9395b25b5611c1c3a&req=dicvEMl3lYBZWvMW1HO4zX5cYOnvH%2B%2BgEXqJ0H5aVgjRcGjWRYejAy90QmfL%0AHTrxf35k7tP4SW8lVK8%3D%0A)
 
 # Check the map pin for your listing
 
@@ -76,7 +76,7 @@ Perchwell checks your entries against MLS and brokerage rules as you fill in the
 
 > **Tip:** Move through the Add/Edit form from the keyboard instead of the mouse. The section Fill in the Add/Edit form with keyboard shortcuts lists each shortcut and the fields it works in.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098173/64e88d2f0865af9b231560947e7b/upload_18363436702285603659.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098173/64e88d2f0865af9b231560947e7b/upload_18363436702285603659.png?expires=1795529700&signature=d358cfb49f3a5c1b0e6b402ab8b04c03b9b2929aa25b82add6867b5c4d997072&req=dicvEMl3lYBYWvMW1HO4zXQAr%2FO9OkE672G1MmwIpBcirfj6U2u1fJNDhC%2F5%0AEgQ4%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098173/64e88d2f0865af9b231560947e7b/upload_18363436702285603659.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098173/64e88d2f0865af9b231560947e7b/upload_18363436702285603659.png?expires=1796751900&signature=e4f403ec698673e6e2a63ae34a7e63dc9b532ef6f04ee6962ab6502c7b1a65fb&req=dicvEMl3lYBYWvMW1HO4zXQAr%2FC%2FPUk072G1KGgOrS36sOx1P4vevkpWMSUr%0A4J985Xbjhf%2Fq5clYazc%3D%0A)
 
 # Fill in the Add/Edit form with keyboard shortcuts
 
@@ -91,7 +91,7 @@ In a field that takes multiple values, type the next value and press Enter again
 
 Keyboard shortcuts do not cover date fields, the Listing agents and Unit # fields, or the Perchwell mobile app. Select those with the mouse or, in the app, by tapping.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098184/f444fbff7bf4438a95db71072e33/upload_9846631207711503930.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098184/f444fbff7bf4438a95db71072e33/upload_9846631207711503930.png?expires=1795529700&signature=8996625c7ff6a4040a18e4ead2fcb61d45a56ab1df7754ca97c23033c0ca3d47&req=dicvEMl3lYBXXfMW1HO4zWT6SR9sjv1Hfr3Z4gq0%2F67aWP42mugD0kjtQ49W%0ASsFU%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098184/f444fbff7bf4438a95db71072e33/upload_9846631207711503930.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098184/f444fbff7bf4438a95db71072e33/upload_9846631207711503930.png?expires=1796751900&signature=4ff68c00923a277cfef9d3767ca3877881051ccc6a89de3ee8ce2bde5ad3afcb&req=dicvEMl3lYBXXfMW1HO4zWT6SRxuifVJfr3Z%2BA6y9pSqVF3X1UCv1HAMlNjC%0ARaTcQGOjGl6gri2fOeA%3D%0A)
 
 # Write public remarks with AI Scribe
 
@@ -134,9 +134,9 @@ To delete a photo, click the trash can icon on it, in the Media section or the O
 
 > **Important:** A deleted photo is removed without a confirmation message and cannot be undone.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763873/5d5f42cab4cc98788fb82d724776/upload_9712971899918207305.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763873/5d5f42cab4cc98788fb82d724776/upload_9712971899918207305.png?expires=1795529700&signature=e6f325b28cdf1a0ee129cb9b3e4f8ce00e7e7429d605aea8e656ae7e11a41877&req=digkF854nolYWvMW1HO4zQqihix4LxBxxm832xzaIUgd%2FyBFL3kNicsBOP24%0A7EcZ%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763873/5d5f42cab4cc98788fb82d724776/upload_9712971899918207305.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763873/5d5f42cab4cc98788fb82d724776/upload_9712971899918207305.png?expires=1796751900&signature=0061aa1fb979e74a02389d3996f1d0b5ede5d071cbab05df5433c90e71b0ec1e&req=digkF854nolYWvMW1HO4zQqihi96KBh%2Fxm83wRjcKHJctKWdm2B5w4yErKfY%0ABs4nkOLyfaKuQJUgjC4%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763916/387569f0fb946f61f69f7f7e1025/upload_4963520418088583796.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763916/387569f0fb946f61f69f7f7e1025/upload_4963520418088583796.png?expires=1795529700&signature=323d7673a784c72a899e44651eb0344e2a5e12bffa43b2c77a220ead46366c5b&req=digkF854noheX%2FMW1HO4zXTjHY83HN0CINaHpQ2XJBsWP2kuxJ5Z%2F%2BoNgLuH%0A9h9Q%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763916/387569f0fb946f61f69f7f7e1025/upload_4963520418088583796.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2831763916/387569f0fb946f61f69f7f7e1025/upload_4963520418088583796.png?expires=1796751900&signature=94fc961fc1d703f7f81ba02a493eef6a99a841c1b3da74063e4e1d384f7acbff&req=digkF854noheX%2FMW1HO4zXTjHYw1G9UMINaHvwmRLSETZwVRe0GoYirpRbkV%0ASpHqUH%2BXLMPc%2Fan5Zo0%3D%0A)
 
 # Edit an existing listing in Manage Listings
 
@@ -161,4 +161,4 @@ To delete a listing that is still a draft, click Delete in the lower left of the
 
 Members who came from a legacy platform may know a draft as a Partial.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098194/2ffee89b502e78efc155b7442f41/upload_13492968718108288015.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098194/2ffee89b502e78efc155b7442f41/upload_13492968718108288015.png?expires=1795529700&signature=893b0b9b211d50c693146206dad2b00d3a865d4dbf809dcd8ffc51d2ecdc35e9&req=dicvEMl3lYBWXfMW1HO4zZbvpzxqx%2Fs%2FVzKVJ8ldhLlNP9j7hDaOVyEjmr36%0ACinC%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098194/2ffee89b502e78efc155b7442f41/upload_13492968718108288015.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786098194/2ffee89b502e78efc155b7442f41/upload_13492968718108288015.png?expires=1796751900&signature=723a1ef453728dc153b05d8c5ce4f9b59c06a420ae7651a26dd44d0fab2a6a94&req=dicvEMl3lYBWXfMW1HO4zZbvpz9owPMxVzKVPc1bjYNBOsPOt39zvx72KPhz%0A0IsNj568h2upEIRsp0c%3D%0A)

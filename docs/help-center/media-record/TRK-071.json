@@ -1,0 +1,50 @@
+{
+  "tracker_id": "TRK-071",
+  "article_name": "Create a Show Sheet",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233133,
+      "title": "Create a Show Sheet",
+      "intercom_updated_at": "2026-12-08T18:56:07Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T15:42:28.899Z",
+      "media": [
+        {
+          "position": "Create a Show Sheet from your search results or a listing, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:352d27ae-5611-4968-988f-ef7dd8568daa",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981020/31fe0da1d4f7ae4d3d158cd63655/upload_1794714114648278866.png"
+        },
+        {
+          "position": "Choose the Show Sheet layout, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:56fcf99e-f631-474f-bc22-6ce0de85e038",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981059/b40a5c4e62c61c996169559c6cb8/upload_10387549649208324084.png"
+        },
+        {
+          "position": "Reorder or remove listings on the Show Sheet, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:067b4759-fc2a-4295-b65a-a89b384f9609",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981102/ab7cc21d7b3737071ca3e613a020/upload_1064375898980981636.png"
+        },
+        {
+          "position": "Email, print, or download the Show Sheet, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:c29c937c-0fcb-407b-a966-723ca1e187e5",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981142/d27d7a993e93d04f8bb00fa15091/upload_15358266820961939688.png"
+        },
+        {
+          "position": "Find a past Show Sheet in your Report library, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:0a0f2535-cf60-4bf0-8e6b-86dde93b6ebe",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981194/4ae5e786e26868a9e190ca476128/upload_17998340115519299162.png"
+        }
+      ]
+    }
+  }
+}

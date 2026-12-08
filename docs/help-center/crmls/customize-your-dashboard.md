@@ -10,25 +10,27 @@ collection: "Dashboard"
 collection_ids: [16866828]
 collections: ["Dashboard"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T19:52:16Z
-updated_at: 2026-11-04T23:52:06Z
+updated_at: 2026-12-08T18:12:10Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Customize Your Dashboard
 
 Use this article to choose which widgets display on your Dashboard, reorder them into your preferred layout, and sort the list in each widget. A Dashboard widget displays one kind of information.
 
+[Embedded video](https://www.loom.com/embed/2a7bfa6dc41e4fb09dea5aa4252d5ae1)
+
 # Choose which widgets display on the Dashboard
 
-Choose which widgets display on the Dashboard from Manage widgets, in the top right corner of the Dashboard. Contacts, Saved Search, and Tags each have a checkbox. Hot Sheets does not: the panel has an Add hot sheet action instead, and a Dashboard can hold more than one Hot Sheet.
+Choose which widgets display on the Dashboard from Manage widgets, in the top right corner of the Dashboard. Contacts, Saved Search, and Workspaces each have a checkbox. Hot Sheets does not: the panel has an Add hot sheet action instead, and a Dashboard can hold more than one Hot Sheet.
 
 ## Steps:
 1. Click the Manage widgets button in the top right corner of the Dashboard
-2. Check Contacts, Saved Search, or Tags to add that widget, or uncheck it to remove it
+2. Check Contacts, Saved Search, or Workspaces to add that widget, or uncheck it to remove it
 
 The Dashboard updates as soon as you check or uncheck a widget. A green confirmation message appears at the bottom of the screen showing Widget added or Widget removed.
 
@@ -38,7 +40,7 @@ To add a Hot Sheet, click the Add hot sheet button at the top of the Manage widg
 
 > **Note:** The Listings widget is not in Manage widgets, because it cannot be added or removed. It is always on the Dashboard.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055186/06c15d916217e572bff6a031a73a/upload_10638139586897182449.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055186/06c15d916217e572bff6a031a73a/upload_10638139586897182449.png?expires=1793917800&signature=546e8de7c5ac6cb215440524dc18bff20cbe86872084db801da2505189eda69f&req=dicvHsl7mIBXX%2FMW1HO4zbPW2jKUJiN28OYcW%2F0VWvg7PHWnMejWeKOha2k%2F%0AZabWtLLdzB9jtVf%2Fj%2BM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875870/37ffa2d00905422fbc1a31dc4386/upload_2932005902476280091.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875870/37ffa2d00905422fbc1a31dc4386/upload_2932005902476280091.png?expires=1796758200&signature=6d48d719d28041e88e4b4e281f35ade7520177bdf6b5fe832ebe7ecafa50e9bd&req=dighE8F5mIlYWfMW1HO4zW1CdQdHAlHjMkAWd7tntyYNe8Xsb1233XlYh7U8%0AdM%2FiD2x4CP3qZwt9B%2B4%3D%0A)
 
 # Reorder your Dashboard widgets
 
@@ -63,13 +65,13 @@ Sort a Dashboard widget from the icon in its top right corner.
 The sort options vary by widget:
 - Contacts: Name or Recently Created
 - Saved Searches: Name or Recently Updated
-- Tags: Name or # of Properties
+- Workspaces: Name or # of Properties
 
 The Listings widget works differently. [Find Listings in the Listings Widget](https://support.perchwell.com/crmls/en/articles/18233020-find-listings-in-the-listings-widget) covers choosing whose listings you see, using status and activity filters, and finding a listing that is missing.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055215/1a9d57f6eedfa148875e5be3520a/upload_14062870164371151385.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055215/1a9d57f6eedfa148875e5be3520a/upload_14062870164371151385.png?expires=1793917800&signature=9ac6bbcd64e3b91a5a7869243bfcef5c520dd81aa1a278caeb6a69ef4619c563&req=dicvHsl7mINeXPMW1HO4zaPC8qid57pRTumx1D48jc%2BATzLWa537xXetR09S%0ArS7Ey8yU7FSjDEAvGgU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875892/f851ab91bd2c025bb42028f22c4f/upload_4378491932483924028.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875892/f851ab91bd2c025bb42028f22c4f/upload_4378491932483924028.png?expires=1796758200&signature=74364022b4701025cc12e7f04707e4ae6de752a1fecfeea02cfcb284c7814ffb&req=dighE8F5mIlWW%2FMW1HO4zRAdVWI%2F%2FDco7H37fV%2B%2F8kwR2EubjwlbW8XMGUpT%0APec45rYTZmPbzjc0Qxo%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055269/45c232f47b5e06e61f9b4f0ac4d5/upload_2924401184565480415.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788055269/45c232f47b5e06e61f9b4f0ac4d5/upload_2924401184565480415.png?expires=1793917800&signature=7a0c1ef1f17b7057470f355628d0edb0457ac8e57b2ff76e8b80a898f9a9d746&req=dicvHsl7mINZUPMW1HO4zTg5E3wmL4bN0XxZLTEvAt%2FV%2BsBwNJ02ii6m3%2FLu%0AaagG0nAtmFAN1BVVCzA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875911/5a6464b5916e8e4f68637bfa5048/upload_1255526500186757548.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875911/5a6464b5916e8e4f68637bfa5048/upload_1255526500186757548.png?expires=1796758200&signature=4779c9ccb1b6ee9b5f84cbf12010b0db60f4e916bf19cf404f76e63cfbe609ec&req=dighE8F5mIheWPMW1HO4zaPZxys3M9OUQvnu%2FwH0rpnzWKYErbBuXeVaJHAs%0AVcIMx17YiWki7Qcl4rU%3D%0A)
 
 # Things to Know
 - The Dashboard and Hot Sheets are not available in the Perchwell mobile app. Both open on desktop only

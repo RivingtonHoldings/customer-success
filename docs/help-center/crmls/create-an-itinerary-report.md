@@ -10,17 +10,19 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T20:11:09Z
-updated_at: 2026-11-05T00:57:26Z
+updated_at: 2026-12-08T18:51:16Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Create an Itinerary Report
 
 Use this article to create an Itinerary report from your search results, set the tour date, times, and stops, choose what the Itinerary report shows, email, print, or download it, and find it later in your Report library.
+
+[Embedded video](https://www.loom.com/embed/ed8de230ebb1412e8ee01560c42ff2f7)
 
 # When to use an Itinerary report
 
@@ -30,7 +32,7 @@ An Itinerary report is a tour schedule for the listings you plan to visit, with 
 - Organize open house visits
 - Share a tour schedule and property details with a client
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097365/401afe21ce62e4bffef7c0da3f16/upload_8459521253174160959.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097365/401afe21ce62e4bffef7c0da3f16/upload_8459521253174160959.png?expires=1793917800&signature=29408e94afd032a2baf869ecd9a5d48da4834a4c6f3c0bd4934d6fc9819ea584&req=dicvHsl3moJZXPMW1HO4zaNlAH02eW%2B7E9RaUXpJKwWNc8PP2PfIIY2Fw%2BRS%0ABLvWitlc7zwtqb8gvSQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png?expires=1796758200&signature=1aaffb557d3d1fd2e2a7a6e83dd6c806e049c590e6bccccac0ac6c6f8cb01061&req=dighE8B5nIddWfMW1HO4ze19ku1ZskUm8tN7%2FqbAmAWFCjrctFZ8M7Lx%2Fg37%0AUYGcdAKvyXo7iPsGq38%3D%0A)
 
 # Create an Itinerary report from your search results
 
@@ -45,13 +47,13 @@ Create an Itinerary report from the listings you select on the Search page.
 
 The report window moves to the Customize Report step with your selected listings.
 
-To build an Itinerary report from listings saved to a Tag, find them on the Search page first. Enter their MLS IDs in the MLS ID filter, separated by commas. Then select them in your results and create the report. The Itinerary report is limited to 15 listings per report to enhance site performance. If an itinerary report has more than 15 listings, it will automatically be sent to your email.
+To build an Itinerary report from listings saved to a Workspace, find them on the Search page first. Enter their MLS IDs in the MLS ID filter, separated by commas. Then select them in your results and create the report. The Itinerary report is limited to 15 listings per report to enhance site performance. If an itinerary report has more than 15 listings, it will automatically be sent to your email.
 
 Itinerary Report sample:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097365/401afe21ce62e4bffef7c0da3f16/upload_8459521253174160959.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097365/401afe21ce62e4bffef7c0da3f16/upload_8459521253174160959.png?expires=1793917800&signature=29408e94afd032a2baf869ecd9a5d48da4834a4c6f3c0bd4934d6fc9819ea584&req=dicvHsl3moJZXPMW1HO4zaNlAH02eW%2B7E9RaUXpJKwWNc8PP2PfIIY2Fw%2BRS%0ABLvWitlc7zwtqb8gvSQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png?expires=1796758200&signature=1aaffb557d3d1fd2e2a7a6e83dd6c806e049c590e6bccccac0ac6c6f8cb01061&req=dighE8B5nIddWfMW1HO4ze19ku1ZskUm8tN7%2FqbAmAWFCjrctFZ8M7Lx%2Fg37%0AUYGcdAKvyXo7iPsGq38%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097402/833b798a3770d442ecd8a4cfb32b/upload_8290236503224460820.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097402/833b798a3770d442ecd8a4cfb32b/upload_8290236503224460820.png?expires=1793917800&signature=e474d9d3b54511575168eb0b4adc285d879cb941bc1f240435b8cb87306b4233&req=dicvHsl3moVfW%2FMW1HO4zWfn7VOF7JxnDsNHu%2Fd7uYcywrYbbp2eujewiOhP%0AuDqChV53Cf0WtSiXh9k%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971655/361e7d5c795a9226c3d4c077ecff/upload_8906392728984106646.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971655/361e7d5c795a9226c3d4c077ecff/upload_8906392728984106646.png?expires=1796758200&signature=d42ec30b2292682a36aa45b533d4ba37251cddc963611ea73859d9f108f3799d&req=dighE8B5nIdaXPMW1HO4zRl2bTdW6hObuKiT9bZk%2F95ngErALzVLIGvwEwOf%0AV572FymTBy1oy4daF5I%3D%0A)
 
 # Plan the tour in the Itinerary report
 
@@ -76,7 +78,7 @@ Add an appointment time and notes to each tour stop in the Listings section.
 
 Repeat these steps for each listing on the tour. The Notes field holds up to 400 characters, and Include map is selected by default.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097425/405abdb4c539b08d0f098f2c8681/upload_12373744326871597028.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097425/405abdb4c539b08d0f098f2c8681/upload_12373744326871597028.png?expires=1793917800&signature=75996feb4ac62f025b25d48201e32c409515320e9ce6b6c6ba0f096c9faf76e5&req=dicvHsl3moVdXPMW1HO4zRVYTiSHG%2BW93sYHTsPDiDvu%2BT%2Fyz5Zlu3yFaxqG%0AQPKMuS0X3GhAQy6%2FbdQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971680/13ffc1d26f78d10c28aaf754a89b/upload_18058411612781860394.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971680/13ffc1d26f78d10c28aaf754a89b/upload_18058411612781860394.png?expires=1796758200&signature=b80a895268a9a1566ca2f4795dc8eb4a39bf7e16eea27e1ac1121924ee58afa5&req=dighE8B5nIdXWfMW1HO4zb5In1xd85B%2BXnaQeJlP%2B3495oQUP%2BFuW3vk1lJD%0AE8xSWsTx3cr4qSb8Xcs%3D%0A)
 
 ## Reorder or remove listings in the Itinerary report
 
@@ -118,7 +120,7 @@ Choose what happens when a recipient clicks a listing in the Itinerary report:
 
 Open links externally with your branding is selected by default.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097453/7f9882753d22a1eea00ea5c2c559/upload_10451841000316545468.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097453/7f9882753d22a1eea00ea5c2c559/upload_10451841000316545468.png?expires=1793917800&signature=ed1c02aec31b52ef47df5c86de8283f7fbe5a660e8acead049ed8f25dd9cb621&req=dicvHsl3moVaWvMW1HO4zSLqwIOyOTqEExalWlMX36nxiro%2BOKhWcr3ZRvmH%0AGDppNIVccnwb5SERjuw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971725/15f661f49582adb315e011e791be/upload_2698896826154742087.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971725/15f661f49582adb315e011e791be/upload_2698896826154742087.png?expires=1796758200&signature=a16d372e19f7eb44816c85b196114924369db8e2be77f0f0ffac63477fb9866e&req=dighE8B5nIZdXPMW1HO4zTmIP99weybEGwSM%2FXMykE25ZE0fgQmIaJDlE7eQ%0AZdznzJgLNaqRbgziEDU%3D%0A)
 
 # Email, print, or download the Itinerary report
 
@@ -161,4 +163,4 @@ Open your Report library to find Itinerary reports you created earlier.
 
 Your Report library opens with your saved reports, including Itinerary reports. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097491/a9b7cbabc05583fdf4042ea72612/upload_1790314373155241942.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788097491/a9b7cbabc05583fdf4042ea72612/upload_1790314373155241942.png?expires=1793917800&signature=2037a21acf30f59755cbe91c43b994f0ffdd34870216b005165f83277d9c0322&req=dicvHsl3moVWWPMW1HO4zVMKbAFTarCT0tkd2FBeBP8pZrev6YqOeulzJWh%2F%0AGDETW8RhInrRDTMMg%2BM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971774/122cd8cb5e1ba3ef2c8acf1c4355/upload_15153327640917848879.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971774/122cd8cb5e1ba3ef2c8acf1c4355/upload_15153327640917848879.png?expires=1796758200&signature=9e368e114a24d3f1dc0e8ade963eeefc855d77192fa359b91cfa25658646f564&req=dighE8B5nIZYXfMW1HO4zeuzZSSSfRVDUdvbNXI%2FePe3Etl0pcJpjEHhSz4V%0AJe8VXv6fAi7wSVf53yE%3D%0A)

@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-021",
+  "article_name": "Customize Your Dashboard",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18232992,
+      "title": "Customize Your Dashboard",
+      "intercom_updated_at": "2026-12-08T18:12:10Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T15:42:40.001Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/2a7bfa6dc41e4fb09dea5aa4252d5ae1",
+          "published_as": "https://www.loom.com/embed/2a7bfa6dc41e4fb09dea5aa4252d5ae1"
+        },
+        {
+          "position": "Choose which widgets display on the Dashboard, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a6f97abc-a22e-422f-959a-87769fae8e50",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875870/37ffa2d00905422fbc1a31dc4386/upload_2932005902476280091.png"
+        },
+        {
+          "position": "Sort a Dashboard widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:7dd039a2-b9e0-414c-a9b1-a4e81bc41aa0",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875892/f851ab91bd2c025bb42028f22c4f/upload_4378491932483924028.png"
+        },
+        {
+          "position": "Sort a Dashboard widget, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:14fd9109-2e4e-432c-a882-e00776a1cce5",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865875911/5a6464b5916e8e4f68637bfa5048/upload_1255526500186757548.png"
+        }
+      ]
+    }
+  }
+}

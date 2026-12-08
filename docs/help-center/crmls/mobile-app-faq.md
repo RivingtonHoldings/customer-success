@@ -10,12 +10,12 @@ collection: "Frequently Asked Questions"
 collection_ids: [16867037]
 collections: ["Frequently Asked Questions"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T22:56:54Z
-updated_at: 2026-11-05T17:55:10Z
+updated_at: 2026-12-04T18:42:40Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Mobile App FAQ

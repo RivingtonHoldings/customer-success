@@ -2,7 +2,7 @@
 intercom_id: "18234422"
 content_id: "23618157"
 title: "Search in the Perchwell Mobile App"
-description: "Set filters, open saved searches, view results on a map or in charts, and share or tag listings from Search in the Perchwell mobile app."
+description: "Set filters, open saved searches, view results on a map or in charts, and share listings or add them to a Workspace from Search in the Perchwell mobile app."
 url: "https://support.perchwell.com/crmls/en/articles/18234422-search-in-the-perchwell-mobile-app"
 help_center: crmls
 help_center_id: 4767477
@@ -10,19 +10,21 @@ collection: "Mobile"
 collection_ids: [19802008]
 collections: ["Mobile"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T22:24:15Z
-updated_at: 2026-11-05T17:56:24Z
+updated_at: 2026-12-08T18:32:21Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Search in the Perchwell Mobile App
 
-Use this article to find and filter listings, draw custom boundaries on the map, save and reopen searches, switch between the Map, Listings, and Analytics views, and share, tag, or create reports for selected listings from Search in the Perchwell mobile app.
+Use this article to find and filter listings, draw custom boundaries on the map, save and reopen searches, switch between the Map, Listings, and Analytics views, and share them, add them to a Workspace, or create reports for them from Search in the Perchwell mobile app.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349754/331ab6f03f6242843053a6e62fc6/upload_13423675842594889724.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349754/331ab6f03f6242843053a6e62fc6/upload_13423675842594889724.png?expires=1793917800&signature=1374460c539a108241b06fefa8298c746698b5ffafb163cc3111bba0a97a1de9&req=dicvHsp6lIZaXfMW1HO4zd052NbePjTSrjuZhTQV4mPa1i89MXaOMaQ0yoax%0AoviGM8c6RPGOGtbeVDw%3D%0A)
+[Embedded video](https://www.loom.com/embed/ad0c22dea77b4763bf4c0276f6a68463)
+
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926132/5183304390d94d6ef227a50414e3/upload_6712642658076996052.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926132/5183304390d94d6ef227a50414e3/upload_6712642658076996052.png?expires=1796758200&signature=0a93807e6104056396bac13ff30e929a7130c13b1624aacb7b9c46268731b351&req=dighE8B8m4BcW%2FMW1HO4zUfb0%2FuKEWi8SEe2g8WFmhw%2FxySnHEPSCtI%2FYxBF%0AkVCraDHgnFYEgx%2F8d98%3D%0A)
 
 # Open Search and find a listing, agent, or contact in the mobile app
 
@@ -46,7 +48,7 @@ Set filters beyond the Quick Filters on the Search Filters screen, which holds t
 
 Your search results update to show listings that match your filters. To leave the Search Filters screen without applying your changes, tap the X in the upper left. To restore the default filters, tap Reset in the upper right.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349771/accfb1c6268ded737c3065e004fd/upload_1759085725000695013.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349771/accfb1c6268ded737c3065e004fd/upload_1759085725000695013.png?expires=1793917800&signature=e8f67425e03e08ec4faac59fb7a1e97518592355067b4a7d661cc93b929670a2&req=dicvHsp6lIZYWPMW1HO4zYSLEZj0XE1W8KP4dQO8fau6DJ3J9Z72jclKL6TY%0AkHhJ%2B2x3mwVccqBMQf8%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926163/5a339756d179e833ec3c6ad88532/upload_17409491132448396106.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926163/5a339756d179e833ec3c6ad88532/upload_17409491132448396106.png?expires=1796758200&signature=b61103eb6ab401c1c6ddf4f04cd49676c801a41e9d8ccaa5a908596f1118955d&req=dighE8B8m4BZWvMW1HO4zVfOk8OvCk4CgZLntgj1F3CEOsK%2BhzdyzmIWVdxi%0AuQ0bc4J1gNfYsPizTiI%3D%0A)
 
 # Draw a custom boundary on the map in the mobile app
 
@@ -63,7 +65,7 @@ Draw a custom boundary on the map in the mobile app to find listings in an area 
 8. Tap the check mark again to run the search Your results open in map view.
 9. Tap the listings icon below the map icon to switch from map view to list view Boundaries are kept only when you save the search, and Save a new search in the mobile app explains how.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349787/9f61ac9580ab1717ef38dedcebb7/upload_15535446570012117666.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349787/9f61ac9580ab1717ef38dedcebb7/upload_15535446570012117666.png?expires=1793917800&signature=4c009e001423305f36b4c64665d095a42fdeee127e8899f1e07dc869750a4ada&req=dicvHsp6lIZXXvMW1HO4zdtOgcGoVL0zdNRATtlwOl9Z4AzB3fXQVnzUeCXS%0AEwJh4vxQIB5Cm7FZpJk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926228/dee00aa349de28f814f1fd7a9ad3/upload_5325439656021811527.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926228/dee00aa349de28f814f1fd7a9ad3/upload_5325439656021811527.png?expires=1796758200&signature=8ec00519b889ede342830b86b13eb9c4462577bc29f9c58b0cc41e21ff6efd5e&req=dighE8B8m4NdUfMW1HO4zQPqTgxus6fQYxTReP6635cC%2ByMzOqzjPQ4mSH0a%0A6RGwMPtI9MXkfNIQt30%3D%0A)
 
 ## Draw a polygon, radius, or commute boundary in the mobile app
 
@@ -108,7 +110,7 @@ Switch views with the Map, Listings, and Analytics buttons at the bottom of the 
 - Listings: Scroll through your results as a list, sort them, and select listings to act on.
 - Analytics: Review charts of the listings in your current search. Tap Add chart to add another chart. Analytics charts cannot be exported from the mobile app. To export a chart as a PDF, sign in to Perchwell in a browser.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349805/852c4716cc4111ef1f08fcdb734c/upload_5436000397938896123.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349805/852c4716cc4111ef1f08fcdb734c/upload_5436000397938896123.png?expires=1793917800&signature=241c7f04a38a46f660ea48c3e6ca17fda677765ab916e8eb4a92337a00753055&req=dicvHsp6lIlfXPMW1HO4zWLLuKSkEYEBpEPUSHhUe6jBheLc242feFt5h%2Fs3%0A9t4jIAlayl8ThQUACqs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926256/f4c1fcde801de8269a4f5b5a5ded/upload_15556328242786596616.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926256/f4c1fcde801de8269a4f5b5a5ded/upload_15556328242786596616.png?expires=1796758200&signature=9165b53c257215cde945d841486b3eca0658d8936f33423e2b252aa85d61379b&req=dighE8B8m4NaX%2FMW1HO4zd%2B8LeIW%2B2qhuVjqIV%2FnpfuMGTSKfbfo7%2FXWjFXJ%0A9RiL4uYxT2%2Bj5hs292Q%3D%0A)
 
 ## Change the map type and search the area on screen
 
@@ -120,7 +122,7 @@ Tap Sort above the listings in the mobile app's Listings view to change their or
 
 # Select listings and choose an option from Actions in the mobile app
 
-Select listings in the Listings view of the Search page to share, tag, hide, or create a report for them from Actions.
+Select listings in the Listings view of the Search page to share them, add them to a Workspace, hide them, or create a report for them from Actions.
 
 ## Steps:
 1. Tap Listings at the bottom of the Search page
@@ -131,13 +133,13 @@ The Actions options open at the bottom of the screen, and the number of selected
 - Contact agents: Open an email to the listing agents of the selected listings.
 - Send via messages: Send the selected listings to a client in Messages.
 - Share externally: Open your phone's share options, such as text or email, to share the selected listings.
-- Add tag: Add the selected listings to a new or existing Tag.
+- Add workspace: Add the selected listings to a new or existing Workspace.
 - Create report: Create a report for the selected listings, such as a CMA (Comparative Market Analysis), a Listing Report, or an Itinerary Report.
 - Hide listings: Hide the selected listings from your search results.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349834/22637121431c50da00aede844b93/upload_3644596939455398401.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788349834/22637121431c50da00aede844b93/upload_3644596939455398401.png?expires=1793917800&signature=de4721768918df90427884a963654dbec605cc4795da4ef88184ed6020b7cb5f&req=dicvHsp6lIlcXfMW1HO4zRV8l%2B6YWfQ9Hd3XVTaeMiohAq86QiAWXwb5kbiF%0Aos4TEpgNexljIqhvxg4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926298/4b39da5943cd8d32113a9289f3c6/upload_4383067797014371738.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926298/4b39da5943cd8d32113a9289f3c6/upload_4383067797014371738.png?expires=1796758200&signature=581096a4d75c0d93971873dc78b50367a7e82ed8bf561eb0c328237d36493a5c&req=dighE8B8m4NWUfMW1HO4zRwVLHpnV5Mgp4BzqNQmZuG4UVSTXTa1vD%2FdTHn0%0AuXsqqpcOU6P8XpP5ZfA%3D%0A)
 
 For more information:
 - [Message Clients in Perchwell](https://support.perchwell.com/crmls/en/articles/18232897-message-clients-in-perchwell) explains how clients receive listings in Messages.
-- [Add Listings to a Tag](https://support.perchwell.com/crmls/en/articles/18233325-add-listings-to-a-tag) covers adding a listing to a Tag.
+- [Add Listings to a Workspace](https://support.perchwell.com/crmls/en/articles/18233325-add-listings-to-a-workspace) covers adding a listing to a Workspace.
 - [Create a Listing Report](https://support.perchwell.com/crmls/en/articles/18233087-create-a-listing-report) covers creating and sharing a Listing Report.

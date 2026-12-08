@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T19:43:06Z
-updated_at: 2026-11-05T00:33:54Z
+updated_at: 2026-12-08T18:31:48Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Create and Manage Your Contacts in Perchwell
@@ -39,17 +39,17 @@ The Create new contact window also includes these options:
 - Phone: Enter a phone number for the contact.
 - Additional Emails: Click Add to include up to five more email addresses.
 - Invite to Perchwell: Turn on to email the contact an invitation when you click Create.
-- Create Tag: Turn on to create a Client Tag for the contact when you click Create.
+- Create Workspace: Turn on to create a Client Workspace for the contact when you click Create.
 
 To add a company, job title, or group, edit the contact's profile after you save them. See Assign a contact to a group and Edit a contact's details.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031184/c9df9f139c6370316b5ef6224644/upload_15777401787112090337.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031184/c9df9f139c6370316b5ef6224644/upload_15777401787112090337.png?expires=1793917800&signature=46bd27ddbdb31034a9db3e9ac988dcb1c80bc7c67e56236fefaad9197f8d1e37&req=dicvHsl9nIBXXfMW1HO4zTI%2BV5rSFFHeLo2272%2FA9z75hXb3B0aekb3JLXGa%0A0yYJmcD1mGuQX3b8XUQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922734/f58914c1c8a0887f28557757b750/upload_10765075471152457514.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922734/f58914c1c8a0887f28557757b750/upload_10765075471152457514.png?expires=1796758200&signature=7b5bf9ce2d481f795e731dbdac56e1cd5b5abb8a6aaa532f33b7c9f00e3eada1&req=dighE8B8n4ZcXfMW1HO4zeddP4ghZc0Vdy6fbFBAPTUrV3JraQm6Y0E0JzdM%0A1Jb%2FdrzLuxEDvAgpye8%3D%0A)
 
 To create a contact while you share a listing, click Listing Actions on the listing, choose to share by text, then click Create Contact. The Add Contact window that opens also has an Additional information section with optional Company, Title, and Group fields.
 
 For more information:
-- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) explains what invited clients can access and how to invite a contact later.
-- [Tags Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-tags-page-overview) covers Client Tags.
+- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations) explains what invited clients can access and how to invite a contact later.
+- [Workspaces Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-workspaces-page-overview) covers Client Workspaces.
 - [Bulk Upload Contacts from a CSV File](https://support.perchwell.com/crmls/en/articles/18232805-bulk-upload-contacts-from-a-csv-file) explains how to add multiple contacts at once from a CSV (comma-separated values) file.
 
 # Add, rename, reorder, or delete contact groups
@@ -65,9 +65,9 @@ Click Manage Groups in the upper right of the Contacts page to open the Manage G
 
 Deleting a group does not delete its contacts. Those contacts are no longer in any group until you assign them to a new one.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031216/3b1b9684e34c79971e131085682a/upload_2955896343480861467.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031216/3b1b9684e34c79971e131085682a/upload_2955896343480861467.png?expires=1793917800&signature=9bbbd6902a5fb7e0ec272cfe48e982d5f0eda0e866675f2833f834f4049bff10&req=dicvHsl9nINeX%2FMW1HO4zcjhn66HdBJfJDf4UqI5Kn2N%2BtlFcyUzGUbnEiMm%0Ar2YOqGSUhiAnUx0DFxw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922756/4c645079aebf54e3d72621436306/upload_14048381148216115379.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922756/4c645079aebf54e3d72621436306/upload_14048381148216115379.png?expires=1796758200&signature=3c4ce6213650799bcb40b7f338fb369a4418c756dfafa37654026a60b392f186&req=dighE8B8n4ZaX%2FMW1HO4zbkRqH%2FNZoaOMGOXjittADLXjF5XpjNbNcHV4a8l%0ALTeEXsOWCIrh7XSXMNI%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031246/0b9dcb4d1a197fba7734b6ceb136/upload_14461691367774115770.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031246/0b9dcb4d1a197fba7734b6ceb136/upload_14461691367774115770.png?expires=1793917800&signature=489f2775dca85381bcd0bc801dde2c480acd0cac90cee65220acd06efe0f8c8c&req=dicvHsl9nINbX%2FMW1HO4ze%2FzG4SpIrGvn7vXMNfh3pOSbuxfyAvWcMTUYq8Z%0AWcEOLKhvewssAq6ghfE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922776/429fd1ae4d747a31d43081b2f98a/upload_13983487926989491412.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922776/429fd1ae4d747a31d43081b2f98a/upload_13983487926989491412.png?expires=1796758200&signature=655d08c0c8af00d19755dd779cc3c3232e26c22690b1dbcc47c479638787300d&req=dighE8B8n4ZYX%2FMW1HO4za8Lm7pSueH%2FoftTGYkEkrdSzcuih6XKZzTlOulH%0Av2fr6mCvuW3HaR%2FtfT4%3D%0A)
 
 # Assign a contact to a group
 
@@ -99,9 +99,9 @@ The contact's profile shows the updated details.
 
 > **Important:** After you invite a contact to Perchwell, their first name, last name, email, and phone number are locked. To change a locked field, contact Perchwell Support.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031280/febc1fc9b46b129f8084f254c34b/upload_6404722924623386850.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031280/febc1fc9b46b129f8084f254c34b/upload_6404722924623386850.png?expires=1793917800&signature=eb451f504882b026ae28d1248bfbdaa851206ff44a2531285eecdced637006f9&req=dicvHsl9nINXWfMW1HO4zQIULj9yhkQcrmHL0CdpT7zKnRqIkK6Lr8GGmAdG%0AjGzn9%2F%2FwWbPTEUR6z18%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922801/ed625627a928c0f8daf24e219a85/upload_17754964809955571040.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922801/ed625627a928c0f8daf24e219a85/upload_17754964809955571040.png?expires=1796758200&signature=4ab2e5c90b8a817408fc604e7a7d5f24999c4937fb318eef05b08b9e07b18617&req=dighE8B8n4lfWPMW1HO4zU4koBOdy3R%2BkfZhNuaSLu3gKlvHphnNm6uzIukj%0A2DlXWIcMyASD%2B1RQVyI%3D%0A)
 
-[Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a contact or resend an invitation from their profile.
+[Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a contact or resend an invitation from their profile.
 
 # Delete a contact
 
@@ -118,4 +118,4 @@ The contact is removed from your My Contacts list.
 
 To delete multiple contacts at once, select them on the Contacts page and choose Delete from the Actions menu.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031297/705392687f459cb40d67bfe9c83f/upload_5199867697255530514.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788031297/705392687f459cb40d67bfe9c83f/upload_5199867697255530514.png?expires=1793917800&signature=987b02bf13da5249eef637d2cb5a3edc96c212d73db323752f305d3c31833a3d&req=dicvHsl9nINWXvMW1HO4zb%2BAjCj1tkLYwjDmeGmI00rbtiNQNZ7giIxaMqIu%0AV%2F0m3C9q7TefyYafCHA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922809/10d133206cbe4eff704fdc3d4c2d/upload_14107782469503139680.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922809/10d133206cbe4eff704fdc3d4c2d/upload_14107782469503139680.png?expires=1796758200&signature=f3948a6e6cc007740094880be7758678d8d7070ab5a41012bea3a241532452e4&req=dighE8B8n4lfUPMW1HO4zUSzRCE6Cl46aRH%2FG1npSB88YaBqn6kZ9%2F4OBmT8%0AL7NtKaqoGRlzKSqmykU%3D%0A)

@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T19:28:19Z
-updated_at: 2026-11-05T00:32:02Z
+updated_at: 2026-12-04T18:42:11Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Export Contacts to a CSV File
@@ -38,7 +38,7 @@ Export contacts to a CSV file from Export on the Contacts page. Contact export w
 
 The CSV file downloads to your browser's default download location, such as your Downloads folder or desktop.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995263/23a66541ce444f224521255915eb/upload_5206077178037324261.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995263/23a66541ce444f224521255915eb/upload_5206077178037324261.png?expires=1793917800&signature=ec1a854a479a009a10c6a6b841101e33dcf36d7a5d1637218df3ce678a045300&req=dicvEcB3mINZWvMW1HO4zSY4ZtAmzLGyYrc%2BiFirT5Z%2BmutCxgyJXNZUBqit%0Aii3wMA1adiWL%2BVfCKOQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995263/23a66541ce444f224521255915eb/upload_5206077178037324261.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995263/23a66541ce444f224521255915eb/upload_5206077178037324261.png?expires=1796751900&signature=d4626f0d389619daf6b42f1552ed9812eaeb3218e3a63ac705baecd7d1fca551&req=dicvEcB3mINZWvMW1HO4zSY4ZtUoyLezYrc%2BiFirT5aHhq2eUWyG%2Fwzc0Cs5%0AzRxBZM%2Fe1tZ%2BGQC5QQQ%3D%0A)
 
 # What the contacts CSV file includes
 
@@ -52,6 +52,6 @@ Each contact in the CSV file has these fields:
 - Group
 - Status
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995280/6aaf8acb18ad4d712a9e829513fe/upload_4635209162052797365.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995280/6aaf8acb18ad4d712a9e829513fe/upload_4635209162052797365.png?expires=1793917800&signature=fbc7223b7b6df0852334eed98582bcbb7f2fa26c9c0a1c7bc39b3385765014ba&req=dicvEcB3mINXWfMW1HO4za9iHTzj06zSspCvyzvKgDvVld0XFgIC0pObdZD6%0AZuXRKy7TJcd7VsFAN68%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995280/6aaf8acb18ad4d712a9e829513fe/upload_4635209162052797365.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787995280/6aaf8acb18ad4d712a9e829513fe/upload_4635209162052797365.png?expires=1796751900&signature=21c0feb1afdb65d30bd4b48ac3c6618513d02a66ebe573e5545712b4a691823b&req=dicvEcB3mINXWfMW1HO4za9iHTnt16rTspCvyzvKgDtCVC0Et8UEjpO%2FOp7%2F%0AWj2WJvzu4pdq0pJbEqk%3D%0A)
 
 [Bulk Upload Contacts from a CSV File](https://support.perchwell.com/crmls/en/articles/18232805-bulk-upload-contacts-from-a-csv-file) explains how to add multiple contacts to Perchwell from a CSV file.

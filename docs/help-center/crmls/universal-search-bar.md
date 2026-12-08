@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-11-04T22:01:33Z
-updated_at: 2026-11-18T18:12:23Z
+updated_at: 2026-12-04T18:42:34Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-18T20:15:13Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Universal Search Bar
@@ -43,7 +43,7 @@ Matches appear as you type, and clicking one opens it.
 
 The Universal Search Bar opens one listing at a time. To pull up several listings together, open the Search page, find the MLS ID filter under Listing Visibility & Access, and enter the IDs separated by commas. [Search FAQ](https://support.perchwell.com/crmls/en/articles/18247089-search-faq) covers this in detail.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820219210/a27559955cdca4daf0d86d00a3e8/upload_14924408884970684368.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820219210/a27559955cdca4daf0d86d00a3e8/upload_14924408884970684368.png?expires=1795034700&signature=6c144609975bedb9a6d1eedfaf9381d63a7a5183577a23a3b3d327ee8c964897&req=diglFst%2FlINeWfMW1HO4zVMNXr6L%2B4tE1xEIZ2Kxi8%2FCKwjDqsAIQ7wTCxJN%0AoMp3cw%2FgRouwv1de58M%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820219210/a27559955cdca4daf0d86d00a3e8/upload_14924408884970684368.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820219210/a27559955cdca4daf0d86d00a3e8/upload_14924408884970684368.png?expires=1796751900&signature=951c66413200b9cfc1e4760265e5b03d9f3957bd292be88ac60f7399395c1ac7&req=diglFst%2FlINeWfMW1HO4zVMNXr2M%2FY5K1xEIZ2Kxi890LQjbwuDn6ZoDejYL%0Aj6NWobm%2FSs6ghWAUEig%3D%0A)
 
 # What you find with the Universal Search Bar
 
@@ -54,7 +54,7 @@ The Universal Search Bar finds listings, agents, and contacts. The search window
 
 You do not have to type the whole thing, which means an address that matches the street name but not the street number still appears, and so does a result matching only a number you typed. Keep typing to narrow the list.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788319510/2dac2a4096f5a98ab9507458fa49/upload_13423220001727663500.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788319510/2dac2a4096f5a98ab9507458fa49/upload_13423220001727663500.png?expires=1795034700&signature=113c1e951194a1cbb9e80947f28af6002b4b03f47107846309998eb178f466ad&req=dicvHsp%2FlIReWfMW1HO4zWzebu6%2BrxwmtIOBZ%2BF%2BtG%2Fr%2BT0o4kWt1S84qQB0%0ApP%2BGXefUNp5f%2FNrNAm4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788319510/2dac2a4096f5a98ab9507458fa49/upload_13423220001727663500.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788319510/2dac2a4096f5a98ab9507458fa49/upload_13423220001727663500.png?expires=1796751900&signature=ada1e27a4bb89f8ddfc430de02dfeef72f44e3a31c131d3df7d37cb287ba1da7&req=dicvHsp%2FlIReWfMW1HO4zWzebu25qRkotIOBZ%2BF%2BtG%2B%2F6z8Yi09EmWYL6tIt%0ARZPkQRc6azlUNi7pFK0%3D%0A)
 
 # Things to Know
 - Members who came from a legacy platform may know the Universal Search Bar as Power Search. [Find Familiar Features by Their Perchwell Names](https://support.perchwell.com/crmls/en/articles/18247301-find-familiar-features-by-their-perchwell-names) maps the other legacy names to their Perchwell equivalents.

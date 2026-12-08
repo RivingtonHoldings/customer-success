@@ -3,19 +3,19 @@ intercom_id: "13903326"
 content_id: "16154688"
 title: "Share Listings with Clients from Search"
 description: "Share listings from Search by public link, email, or text message. Clients can view shared listings without a Perchwell account or login."
-url: "http://support.perchwell.com/en/articles/13903326-share-listings-with-clients-from-search"
+url: "https://support.perchwell.com/en/articles/13903326-share-listings-with-clients-from-search"
 help_center: baldwin
 help_center_id: 4755399
 collection: "Search / Search"
 collection_ids: [17797941]
 collections: ["Search / Search"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-03-02T04:39:35Z
-updated_at: 2026-11-04T20:08:37Z
+updated_at: 2026-12-04T18:41:52Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T20:39:25Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Share Listings with Clients from Search
@@ -33,15 +33,15 @@ Select the listings you want to share from the Search page. After you select at 
 2. Click Actions
 3. Select Share
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021531/4aa3028fee77cd3fee168c69029e/upload_3349509457672905100.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021531/4aa3028fee77cd3fee168c69029e/upload_3349509457672905100.png?expires=1793825100&signature=9a0ec64904a35f8820bdb1fdcf8b18c4878e68f6959a9f1b5701e6e09268a953&req=dichFMl8nIRcWPMW1HO4zZ9TaIfwC260pcn4XqVEmZ7Ez41Q9TR7rd%2BOEWZT%0AbFkY%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021531/4aa3028fee77cd3fee168c69029e/upload_3349509457672905100.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021531/4aa3028fee77cd3fee168c69029e/upload_3349509457672905100.png?expires=1796751900&signature=c9739180baed2bbf03da86410523cc2ea1c5b7bf422c2a1ecebd8fd4b83866f3&req=dichFMl8nIRcWPMW1HO4zZ9TaIL%2FDGq8pcn4RKFCkKTBVUBEqSoaZiHNHTOb%0Al5ewd0LwlLXLVLB07wQ%3D%0A)
 
 The Share window opens with two options:
 - via Tag: Add the listings to a Tag to collect your client's reactions. [Share a Tag with Clients](http://support.perchwell.com/baldwin/en/articles/16221617-how-to-share-a-tag) covers the rest.
 - via Public Link: Share a branded public link by copying it or sending it by email or text message, or posting it to social media.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021539/4be63fe15ae912b12494c3a39d13/upload_15347080560552580818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021539/4be63fe15ae912b12494c3a39d13/upload_15347080560552580818.png?expires=1793825100&signature=59edac1a44eda718bd199f056a0e31e11caa16fa07ec67f8ffe62823b2a5a2ce&req=dichFMl8nIRcUPMW1HO4zWB9kvqO79GLaByIGs7f3MzphdeZKWBUjhKGFjrS%0AJeag%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021539/4be63fe15ae912b12494c3a39d13/upload_15347080560552580818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021539/4be63fe15ae912b12494c3a39d13/upload_15347080560552580818.png?expires=1796751900&signature=d69447779464d58b73d136db15c8450717bc3c7df3a4955700953637327c538c&req=dichFMl8nIRcUPMW1HO4zWB9kv%2BB6NWDaByIAMrZ1fZExvteVzbsUsHx%2BONG%0A3jUbbaIXku0LXyeTzgQ%3D%0A)
 
-To share listings with an invited client in Messages, Perchwell's message center, select Share via Message in the Actions menu. [Message Clients in Perchwell](http://support.perchwell.com/baldwin/en/articles/12541968-message-clients-in-perchwell) covers sharing listings in Messages.
+To share listings with an invited client in Messages, Perchwell's message center, select Share via Message in the Actions menu. [Message Clients in Perchwell](http://support.perchwell.com/baldwinhttp://support.perchwell.com/en/articles/12541968-message-clients-in-perchwell) covers sharing listings in Messages.
 
 # Copy or post a public link
 
@@ -61,7 +61,7 @@ To email the listings, click the Email or Text button in the via Public Link sec
 5. *(Optional)* Enter a message
 6. Click Email
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021551/9686906cc89ce51e0a575da5064a/upload_3745074980305878833.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021551/9686906cc89ce51e0a575da5064a/upload_3745074980305878833.png?expires=1793825100&signature=57c8794994a00faf78e5b1624156459ac7fc7e0ff1379c4168ae06de50b8b446&req=dichFMl8nIRaWPMW1HO4zWS5hVZYseA0aZnQ6oKQUT7Nnl0oWcgXuF4dOOiC%0Ai2gM%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021551/9686906cc89ce51e0a575da5064a/upload_3745074980305878833.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021551/9686906cc89ce51e0a575da5064a/upload_3745074980305878833.png?expires=1796751900&signature=a7a30048723b1394a60d974267a2397cc6c20025b143b941f4bfb27e39ac2b80&req=dichFMl8nIRaWPMW1HO4zWS5hVNXtuQ8aZnQ8IaWWASsiHuzKxtaa16wVfg6%0ARkNQ7%2FUkYfhFhgD8CT8%3D%0A)
 
 A Listings Shared Successfully message appears, and each recipient receives an email with a link to the listings.
 
@@ -78,11 +78,11 @@ To text listings, select them on the Search page, click Actions, then select Sha
 2. *(Optional)* Edit the message
 3. Click Send Text
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021558/f97231f30d8fd2b37a701af964a3/upload_16151132035348243418.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021558/f97231f30d8fd2b37a701af964a3/upload_16151132035348243418.png?expires=1793825100&signature=f5def0930cad2f32a26db11728719579fdbd1af78678b851dad4fb28a92c8858&req=dichFMl8nIRaUfMW1HO4zVngkok9IbPxPXldzjm%2BQUi6pjnO410t4XKf0XyS%0AAi5R%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021558/f97231f30d8fd2b37a701af964a3/upload_16151132035348243418.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021558/f97231f30d8fd2b37a701af964a3/upload_16151132035348243418.png?expires=1796751900&signature=2487c2eb61b3a05a30d24072dfbb06012de41aee003539ae6b592a0606f04a9a&req=dichFMl8nIRaUfMW1HO4zVngkowyJrf5PXld1D24SHIAEouWocJ79CQeZW%2Fa%0AyYeNaPRZqktGDMN%2FK6A%3D%0A)
 
 Your contact receives a text with a link to the listings. When a phone number receives a text from Perchwell for the first time, a consent message is sent before the listings. Once the contact replies YES, the listings send automatically. Consent is tied to the phone number and only needs to be provided once.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021577/91aec26c4a5e4f18ff7bac926ccd/upload_4136616491571563024.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021577/91aec26c4a5e4f18ff7bac926ccd/upload_4136616491571563024.png?expires=1793825100&signature=78ae61eeb6d08d57de85b82d220257d540b2f3f86e56f7eee43aa7e857602a79&req=dichFMl8nIRYXvMW1HO4zW9rThzcR33PyY8%2F9npAaF4AqlKlvUoBvAuFGruB%0AWOkZ%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021577/91aec26c4a5e4f18ff7bac926ccd/upload_4136616491571563024.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021577/91aec26c4a5e4f18ff7bac926ccd/upload_4136616491571563024.png?expires=1796751900&signature=fbaee2b5a9618bf0fb26f587b4551ff759afaf93341784ac8de0e4be770486b7&req=dichFMl8nIRYXvMW1HO4zW9rThnTQHnHyY8%2F7H5GYWQQPW3MbjUF4VWorBIZ%0AEtP5TyedSfz3XE%2BFZv8%3D%0A)
 
 Contacts without a phone number are greyed out and cannot be selected. Add a phone number to the contact first, then return to the Text tab. Click Create Contact to add someone who is not already in your contacts.
 
@@ -101,4 +101,4 @@ Clients do not need a Perchwell account or login to view shared listings. Whethe
 
 The page shows only the listings you selected. Clients can move between listings and view their details. Listing agent information, private documents, and listing history are not shown.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021604/c721385192702e6e10183cbf2114/upload_1235189333842019740.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021604/c721385192702e6e10183cbf2114/upload_1235189333842019740.png?expires=1793825100&signature=6424141f2db775eda4189e753f91f7f24e3cf57efcac66204960a4f97ab0d282&req=dichFMl8nIdfXfMW1HO4zQ%2BqlNUuJqZkFDZwyqMXSRxC5QqF4zIepn5vXZ44%0AJvdn%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021604/c721385192702e6e10183cbf2114/upload_1235189333842019740.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762021604/c721385192702e6e10183cbf2114/upload_1235189333842019740.png?expires=1796751900&signature=048da20d03dc3d2937df5c9e257674d3d1a0705d4ea2d10f9d024ef803c634e4&req=dichFMl8nIdfXfMW1HO4zQ%2BqlNAhIaJsFDZw0KcRQCYqmARNXcIPdJq9d239%0Aj5lQqI3F6xlwuKVl3MM%3D%0A)

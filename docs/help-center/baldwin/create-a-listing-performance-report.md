@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [17797980]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-06T18:06:18Z
-updated_at: 2026-11-09T15:41:58Z
+updated_at: 2026-12-04T18:42:55Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-18T17:29:24Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Create a Listing Performance Report
@@ -31,7 +31,7 @@ Use a Listing Performance Report when you want to show a seller how their listin
 - Bring reach, views, and engagement numbers to a pricing conversation
 - Show a seller the listing's price and status history next to its activity
 
-[![A Listing Performance Report PDF with the listing header, the Reach, Impressions, and Engagement sections, the Listing Activity history table, the Showings &amp; Open Houses section, and the agent card.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2792889780/df549a43a0ea44499a0b1224c397/upload_1169426164101693591.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2792889780/df549a43a0ea44499a0b1224c397/upload_1169426164101693591.png?expires=1795024800&signature=c4589355b2a408752188c923738ca5978e13a89d66d0bb598ed97c55e745baee&req=dicuFMF2lIZXWfMW1HO4zaaP7t4fgyiyo%2B%2B0CIp48tqV7dskH213SYjKMtwt%0AulVJI%2BSOgAV04jlAhEI%3D%0A)
+[![A Listing Performance Report PDF with the listing header, the Reach, Impressions, and Engagement sections, the Listing Activity history table, the Showings &amp; Open Houses section, and the agent card.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2792889780/df549a43a0ea44499a0b1224c397/upload_1169426164101693591.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2792889780/df549a43a0ea44499a0b1224c397/upload_1169426164101693591.png?expires=1796751900&signature=7a7b6c4b191eaea0bf149293cd85bd035c668f1c18eb84dc55ca81c32e4d0ffd&req=dicuFMF2lIZXWfMW1HO4zaaP7t0YhC2zo%2B%2B0CIp48tryD4CjogFFLy9ib%2Fr5%0AoNzBt0Lzix%2FXsMNCbPs%3D%0A)
 
 # Create a Listing Performance Report from a Listing Detail Page
 

@@ -2,7 +2,7 @@
 intercom_id: "18234746"
 content_id: "23618545"
 title: "Client Collaboration FAQ"
-description: "Answers to common client collaboration questions about invited clients, messages, sharing listings, Tags, saved search alerts, and contacts."
+description: "Answers to common client collaboration questions about invited clients, messages, sharing listings, Workspaces, saved search alerts, and contacts."
 url: "https://support.perchwell.com/crmls/en/articles/18234746-client-collaboration-faq"
 help_center: crmls
 help_center_id: 4767477
@@ -12,15 +12,15 @@ collections: ["Frequently Asked Questions"]
 state: published
 author_id: 5472692
 created_at: 2026-11-04T22:55:26Z
-updated_at: 2026-11-30T23:03:33Z
+updated_at: 2026-12-08T18:40:09Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-30T23:03:54Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Client Collaboration FAQ
 
-Use this article to answer common client collaboration questions about invited clients and the client app, messages and emails, sharing listings, Tags, saved searches and alerts, and contacts.
+Use this article to answer common client collaboration questions about invited clients and the client app, messages and emails, sharing listings, Workspaces, saved searches and alerts, and contacts.
 
 # What is an invited client in Perchwell?
 
@@ -36,13 +36,13 @@ An invited client is a client you invited to Perchwell. Accepting the invitation
 
 Yes. An invited client has one Perchwell account, with one email address and one password, no matter how many agents invite them. They do not need a separate login for each agent. When an agent invites the client, the client receives an invitation email from that agent.
 
-Each agent has a separate workspace: a public link to the agent's Tags page that they share with clients. The page shows the agent's name and contact information. Clients can message any agent who invited them, and you cannot see a client's messages with other agents.
+Each agent has a separate workspace: a public link to the agent's Workspaces page that they share with clients. The page shows the agent's name and contact information. Clients can message any agent who invited them, and you cannot see a client's messages with other agents.
 
 When clients select listings in Search to share by email, they can choose multiple agents as recipients and add agents as CC or BCC recipients. When they share listings through Messages, they can select one agent at a time.
 
 # Do clients need a Perchwell login to view listings I share?
 
-Clients do not need a Perchwell account or login to view listings you share by public link, email, Tags, or text message. To have a conversation with a client in Messages, invite them to Perchwell first. They create a password when they accept the invitation.
+Clients do not need a Perchwell account or login to view listings you share by public link, email, Workspaces, or text message. To have a conversation with a client in Messages, invite them to Perchwell first. They create a password when they accept the invitation.
 
 [Share Listings with Clients from Search](https://support.perchwell.com/crmls/en/articles/18234131-share-listings-with-clients-from-search) covers sharing listings with clients you have not invited.
 

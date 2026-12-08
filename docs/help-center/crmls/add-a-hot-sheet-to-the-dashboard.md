@@ -10,12 +10,12 @@ collection: "Dashboard"
 collection_ids: [16866828]
 collections: ["Dashboard"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T19:51:14Z
-updated_at: 2026-11-05T16:42:30Z
+updated_at: 2026-12-04T18:42:16Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Add a Hot Sheet to the Dashboard
@@ -40,7 +40,7 @@ Add a Hot Sheets widget to the Dashboard from Manage widgets, in the top right c
 2. Click Manage widgets in the top right corner
 3. Click Add hot sheet
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788052634/f202537414d8737eb0417d8fd398/upload_12811573299235034428.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788052634/f202537414d8737eb0417d8fd398/upload_12811573299235034428.png?expires=1793917800&signature=5f9aa941bf45c3569cb59c338faa0782264b1505b38578c731d6e2f0df9c67d2&req=dicvHsl7n4dcXfMW1HO4zYmp4%2BPaSMu%2FhzhvM4mlShZik5UDlcIPWgErtfUp%0AoEt3UElPscFTyWpxhRk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788052634/f202537414d8737eb0417d8fd398/upload_12811573299235034428.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788052634/f202537414d8737eb0417d8fd398/upload_12811573299235034428.png?expires=1796751900&signature=135506dc50257ed0ab3d867a914b222a8ad870ff7954d40e5dd8a1a36e2da176&req=dicvHsl7n4dcXfMW1HO4zYmp4%2BbUTM2%2BhzhvM4mlShYTl94VdPd%2F7Tvwq8v8%0AZCAfIS9XioaJAaggrSQ%3D%0A)
 
 The new Hot Sheets widget is added to the Dashboard and opens on a choice of two: From saved search, or New hot sheet.
 

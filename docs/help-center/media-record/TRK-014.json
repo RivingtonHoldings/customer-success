@@ -1,0 +1,29 @@
+{
+  "tracker_id": "TRK-014",
+  "article_name": "Unsubscribe from Saved Search Alert Emails",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18232828,
+      "title": "Unsubscribe from Saved Search Alert Emails",
+      "intercom_updated_at": "2026-12-08T18:40:28Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:25:54.806Z",
+      "media": [
+        {
+          "position": "Unsubscribe from saved search alert emails, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:37a1c66f-f39d-47dd-8b77-e2cebff023ab",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945335/f750861eb9f1f6c6c12c87249862/upload_5512225712895454700.png"
+        },
+        {
+          "position": "Unsubscribe from saved search alert emails, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:ee2529e7-5b28-4d6c-99f0-d67458b1b86a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945387/2f0cbc527231dc050c159dfba0c2/upload_2624519798621427020.png"
+        }
+      ]
+    }
+  }
+}

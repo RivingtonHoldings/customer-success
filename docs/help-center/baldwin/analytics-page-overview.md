@@ -10,12 +10,12 @@ collection: "Analytics / Analytics Tools"
 collection_ids: [19585615]
 collections: ["Analytics / Analytics Tools"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-02-04T23:29:24Z
-updated_at: 2026-11-03T17:24:34Z
+updated_at: 2026-12-04T18:41:50Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-03T20:41:26Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Analytics Page Overview
@@ -32,7 +32,7 @@ Open any Analytics report from the Analytics page. It holds six reports: Agent R
 
 The report opens with its filters across the top and its results below. To return to the list of reports, click Analytics in the upper left.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210220/377fb4f38f7238ed28881b95a428/upload_2982157302270159988.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210220/377fb4f38f7238ed28881b95a428/upload_2982157302270159988.png?expires=1793740500&signature=d901766f03cdf8c9d64cdbf7ac105cf42640e51edfe3f949c8e82e7c4f1bc9d4&req=dicvE8t%2FnYNdWfMW1HO4zVUIqt5SJnRynB7mJ4WIwnMce4o4586SJXze9Dq2%0AN%2BuaLg7bQ2TDE6Ga8l4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210220/377fb4f38f7238ed28881b95a428/upload_2982157302270159988.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210220/377fb4f38f7238ed28881b95a428/upload_2982157302270159988.png?expires=1796751900&signature=ccc9caa1012c0bdd09ecde1fe34f02e1d17fee9cb5b1563f0ab010b2600008f6&req=dicvE8t%2FnYNdWfMW1HO4zVUIqttSJ3V%2BnB7mJ4WIwnPDh%2FpStWfK1rcjz4LM%0A0z1Ad7fYKyLuMLUV18Q%3D%0A)
 
 Members who came from a legacy platform may know Analytics as Statistical Reporting. To chart only the listings in your current search, open the Analytics view on the Search page instead; [Analytics Tab Walkthrough](https://support.perchwell.com/baldwin/en/articles/17453999-analytics-tab-walkthrough) explains how.
 
@@ -56,7 +56,7 @@ Each ranking report lists the agent, office, firm, or team by ID and name, follo
 
 A sale shared with a co-agent is split between the two agents, which means unit counts can show decimals, such as 16.5.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210265/c02b68e0946158d0d759def11336/upload_772006372545189014.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210265/c02b68e0946158d0d759def11336/upload_772006372545189014.png?expires=1793740500&signature=850712572e15ea3da78cdb08b7169b42193596dde5315d88d34821f5a80db2b8&req=dicvE8t%2FnYNZXPMW1HO4zcgf35wAz%2FVAGJ2nLlXigb6QgNBHcUodeCrJ%2FjxR%0AfnPJyM9ibEakiLJV3ZQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210265/c02b68e0946158d0d759def11336/upload_772006372545189014.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210265/c02b68e0946158d0d759def11336/upload_772006372545189014.png?expires=1796751900&signature=34318b71babbf09c906d6976cf36edabac5503d2a73df9b7e5c4fddb3a4950d4&req=dicvE8t%2FnYNZXPMW1HO4zcgf35kAzvRMGJ2nLlXigb7dtqXXjNZtfV7kz5Vy%0APUCauCQmhRQf3ZDgG4k%3D%0A)
 
 ## Filter a ranking report
 
@@ -109,7 +109,7 @@ The same menu also offers these options:
 - Copy value: Copies the number you clicked.
 - Expand: Shows the number you clicked in a label over the table.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210307/9a66251700c61a058fc2c0ace7ae/upload_361608113317864777.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210307/9a66251700c61a058fc2c0ace7ae/upload_361608113317864777.png?expires=1793740500&signature=2e74513522d886a915df0ee8efad913f85ec7484405f094dd1a799941b8fac4d&req=dicvE8t%2FnYJfXvMW1HO4zbXrIFQNB%2FmTRoZj7vDxygKbJSyZFPbo8zmV6V2n%0ASJca5JjxFeXCkACTJyQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210307/9a66251700c61a058fc2c0ace7ae/upload_361608113317864777.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210307/9a66251700c61a058fc2c0ace7ae/upload_361608113317864777.png?expires=1796751900&signature=ac349273349c7ccb263dbce9ac285249fdc08a9278c8b1c924a59c4bb4c11b89&req=dicvE8t%2FnYJfXvMW1HO4zbXrIFENBvifRoZj7vDxygKeWkBqesxFGBpphDE%2F%0Alj9GMUw4jV5%2Fe7CI00E%3D%0A)
 
 > **Note:** Broker exclusive listings count toward agent and office totals but are hidden from other members, including in the Drill window. This means a total may include sales you cannot open.
 
@@ -121,7 +121,7 @@ Each status section shows the listing count, average price, and median price. Th
 
 Hover over a pin on the Market Activity map to see the listing's address, bedrooms, bathrooms, property type, and latest price.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210355/af0795372bcf2c6eae497205a9a5/upload_14318044314084087445.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210355/af0795372bcf2c6eae497205a9a5/upload_14318044314084087445.png?expires=1793740500&signature=564679b2c22b5675c36c61eb2fceb71e3679fe5977820e217f64faa36a06e425&req=dicvE8t%2FnYJaXPMW1HO4zS70%2FbS0NMn5hFu4pRrGBvOn%2B9Qriwwdgvf0efj%2F%0Ag4UfurSOXYDHQ8Zxyj4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210355/af0795372bcf2c6eae497205a9a5/upload_14318044314084087445.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210355/af0795372bcf2c6eae497205a9a5/upload_14318044314084087445.png?expires=1796751900&signature=d6a17a59edb5d918045728a50d565c3ab43c7c279c3f3f2a561cef6becc5a942&req=dicvE8t%2FnYJaXPMW1HO4zS70%2FbG0Ncj1hFu4pRrGBvNPFu5Dirx4jvxg3XhN%0A13IfjZDOlxSDw8XPodI%3D%0A)
 
 ## Filter the Market Activity Report
 
@@ -152,7 +152,7 @@ Both measures count only listings in Active status, which means listings under c
 
 > **Important:** Market Analytics data for the most recent period is preliminary. Do not compare its sales volume with earlier periods.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210406/9e933547190cec042dbaa73abc2e/upload_7658843074818928040.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210406/9e933547190cec042dbaa73abc2e/upload_7658843074818928040.png?expires=1793740500&signature=9d3ae75bbcab756bcb7596cb4d8e63d419fff23ae72472dbc57e76ff61a7861d&req=dicvE8t%2FnYVfX%2FMW1HO4zTv4RyoMXCmUpcjh6ukADEeIvd9Wg%2F9HXomP9sdD%0AQNfYf3kYgquD25XZ5WM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210406/9e933547190cec042dbaa73abc2e/upload_7658843074818928040.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210406/9e933547190cec042dbaa73abc2e/upload_7658843074818928040.png?expires=1796751900&signature=eee2b23a6e24a22414143baa30baf2d4a02f3291a7220081b10acaf198db1f9c&req=dicvE8t%2FnYVfX%2FMW1HO4zTv4Ry8MXSiYpcjh6ukADEcBPsxZClZNyH1%2BXTvv%0ArSEousc3oGy%2BKWAbiM8%3D%0A)
 
 ## Filter the Market Analytics Report
 
@@ -179,4 +179,4 @@ The file downloads to your computer. Format is set to PNG (Image) by default, an
 - XLSX (Excel): An Excel spreadsheet of the report's data.
 - CSVs (in ZIP file): The report's data as CSV (comma-separated values) files, packed in one ZIP file.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210463/01cebea36b66b12d0ed2ad97159e/upload_11289263735296008420.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210463/01cebea36b66b12d0ed2ad97159e/upload_11289263735296008420.png?expires=1793740500&signature=7623b8746bb7bccdeab50be9509aab4f1e6cfb4176d94263a00a37abdecd7d57&req=dicvE8t%2FnYVZWvMW1HO4zUufe0dcPDvaDsKuORoN3pI8OpjDgUoIPnl%2F%2FKbH%0AfWwl3Orxor3BjvC%2Bq9o%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210463/01cebea36b66b12d0ed2ad97159e/upload_11289263735296008420.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785210463/01cebea36b66b12d0ed2ad97159e/upload_11289263735296008420.png?expires=1796751900&signature=b98b89697f47030047fc596e4109ce7c7cd4d62e93f94bf32c258d08f1804fa9&req=dicvE8t%2FnYVZWvMW1HO4zUufe0JcPTrWDsKuORoN3pKPGX2vTu2VTjityER%2B%0Ad4qvR7fs9U361XYQIQ8%3D%0A)

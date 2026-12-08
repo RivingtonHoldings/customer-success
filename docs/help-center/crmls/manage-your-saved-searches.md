@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:46:20Z
-updated_at: 2026-11-05T00:07:56Z
+updated_at: 2026-12-04T18:42:29Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Manage Your Saved Searches
@@ -32,7 +32,7 @@ Open a saved search from the Search page. The Saved Searches button in the upper
 
 The search opens on the Search page. The saved search name appears in the upper left, and any contacts added to it are listed next to Save.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291263/2a4b2ae8e068bc30fc1883078070/upload_18371884708582208725.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291263/2a4b2ae8e068bc30fc1883078070/upload_18371884708582208725.png?expires=1793917800&signature=b27721293937f20d4d36c099bbf7ebf0b732063cf843d900786f435f80b865f3&req=dicvHst3nINZWvMW1HO4zaXePSUaMQjguvFTwsI0VEeiOmZS2flEf7deEn4T%0AYhNHWSEzLwGUHlMZ1sE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291263/2a4b2ae8e068bc30fc1883078070/upload_18371884708582208725.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291263/2a4b2ae8e068bc30fc1883078070/upload_18371884708582208725.png?expires=1796751900&signature=5c44870853522336d2888e2eef6fb710cf5b08bf6f62dda9c56f5c81ad21e93d&req=dicvHst3nINZWvMW1HO4zaXePSAUNQ7huvFTwsI0VEfoj8qsM0DYTHn26xzo%0AI5elLCRgu21a%2FJhN7Ho%3D%0A)
 
 # Find and sort saved searches in the My Searches window
 
@@ -44,7 +44,7 @@ Click Saved Searches, or the name of the open saved search, in the upper left of
 
 The Contacts column lists the contacts added to each saved search. The Notifications column shows who receives its alerts.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291292/e523b6d1751188b0a7b13bb833ab/upload_13812406657601103727.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291292/e523b6d1751188b0a7b13bb833ab/upload_13812406657601103727.png?expires=1793917800&signature=b0c2de9981adf6d14e70ac696973a082133a8a1d2fc57b8d33ed88d3975c010a&req=dicvHst3nINWW%2FMW1HO4zcdkSXpd5QXxN9kT5Xx69q%2FkWPSgl0heacr%2B6lS%2F%0Asi6pBsxNgmOGuMBkS5I%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291292/e523b6d1751188b0a7b13bb833ab/upload_13812406657601103727.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291292/e523b6d1751188b0a7b13bb833ab/upload_13812406657601103727.png?expires=1796751900&signature=30ab557f4ce53210890fa22c2099c34315d261d6320bf3bb6a82fbd09f1c1d61&req=dicvHst3nINWW%2FMW1HO4zcdkSX9T4QPwN9kT5Xx69q9mBBk6%2FWHEFRrHVBsD%0AEflkEg1X7xI2a2jZlVU%3D%0A)
 
 # Save changes to a saved search
 
@@ -52,7 +52,7 @@ Save changes to the open saved search from the Search page. An orange dot on the
 - Update Current: Saves your changes to the open saved search.
 - Save New: Saves your changes as a separate saved search and leaves the original unchanged. Enter a name in the Name this search field of the New Search window, then click Save.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291345/39bcf745c7b210db6109d2abb379/upload_9323545260759360536.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291345/39bcf745c7b210db6109d2abb379/upload_9323545260759360536.png?expires=1793917800&signature=bdd445e4ffc6c6a12ae429df235be17840114c5e0e8d1eb4bd9e9f2530c42154&req=dicvHst3nIJbXPMW1HO4zaQAAowujOZVcU%2FitwBH2v4tY38JXFZv1MdavRm7%0A%2FXGrrRFCFNZQQ0mDYKM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291345/39bcf745c7b210db6109d2abb379/upload_9323545260759360536.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291345/39bcf745c7b210db6109d2abb379/upload_9323545260759360536.png?expires=1796751900&signature=f4665adf870ff9c23c9653f5ad175898963b7e0e9446b28eceb2c5a4c65202da&req=dicvHst3nIJbXPMW1HO4zaQAAokgiOBUcU%2FitwBH2v4OA9ZgX%2B%2Fuo4mITHL%2F%0AWaAgVLDshry7i9G8za0%3D%0A)
 
 # Start a new search
 
@@ -60,9 +60,9 @@ Start a new search from the Search page in one of two ways:
 - Start New: Click Start New in the upper right of the Search page.
 - New Search: Click Saved Searches, or the name of the open saved search, in the upper left of the Search page. Then click New Search in the lower left of the My Searches window.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291388/2470aa66491c3592564c10a2f4c0/upload_4181884272275427083.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291388/2470aa66491c3592564c10a2f4c0/upload_4181884272275427083.png?expires=1793917800&signature=eb181a10a1854ec1ee0da637136a52cbd8457ff553952d12c96b5fe167cad189&req=dicvHst3nIJXUfMW1HO4zQlcOTS9UPedqb1P2GGqw8LBsmJXEtUYgFBJu4R4%0AmiUoMnFnbPKVEvjInU0%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291388/2470aa66491c3592564c10a2f4c0/upload_4181884272275427083.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291388/2470aa66491c3592564c10a2f4c0/upload_4181884272275427083.png?expires=1796751900&signature=e5834789d1025b8b65cde413cdfb2ddfc45b61b6cf4391e4cd57f9f820f775ec&req=dicvHst3nIJXUfMW1HO4zQlcOTGzVPGcqb1P2GGqw8ITGTmsByplCismpiAP%0AIH94TvkwaraDFKsewvg%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291437/1e327f1daf8d8620b7a4aced6f5b/upload_12250344707693148916.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291437/1e327f1daf8d8620b7a4aced6f5b/upload_12250344707693148916.png?expires=1793917800&signature=750405bb2e5c7d1ef60d96c1fdb6b3d9ecf88862993e45287c9a71f9a3714c01&req=dicvHst3nIVcXvMW1HO4zTTee2wBEJcHosLSH91qOUkEaS6XyBDy7mFloyPU%0ACI2P3nM6Yt3Zqhf1liM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291437/1e327f1daf8d8620b7a4aced6f5b/upload_12250344707693148916.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291437/1e327f1daf8d8620b7a4aced6f5b/upload_12250344707693148916.png?expires=1796751900&signature=6683acd1b78eabac115cf5b99e29a8c299cf8513845b1c1b69061ffc83c8e1f5&req=dicvHst3nIVcXvMW1HO4zTTee2kPFJEGosLSH91qOUmeTjtUUa9XmEDH90On%0AhxMNYRxYPwhhQrU%2BhgQ%3D%0A)
 
 If you have a Template Search, the new search starts with its settings. [Create a Template Search](https://support.perchwell.com/crmls/en/articles/18234015-create-a-template-search) explains how to set one.
 
@@ -89,7 +89,7 @@ For more information:
 - [Find and Contact Buyer's Agents with Reverse Prospecting](https://support.perchwell.com/crmls/en/articles/18232908-find-and-contact-buyer-s-agents-with-reverse-prospecting) covers how agents find matching saved searches.
 - [Contacts Page Overview](https://support.perchwell.com/crmls/en/articles/18232916-contacts-page-overview) covers creating a new contact.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291538/337b7eee4f881a66f467651d3820/upload_16731453516493420081.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291538/337b7eee4f881a66f467651d3820/upload_16731453516493420081.png?expires=1793917800&signature=34c9c25d2a8eef4835bdd3a17803263e5a45bfe7f68942f32c6fa145a8b9daf8&req=dicvHst3nIRcUfMW1HO4zeG4MZgIFMp1b6NJZWadfNcI4%2BSxvfWpzGrMfAE%2B%0AWfndk3clMa3LG0rtCyc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291538/337b7eee4f881a66f467651d3820/upload_16731453516493420081.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291538/337b7eee4f881a66f467651d3820/upload_16731453516493420081.png?expires=1796751900&signature=a5ea5bac0e95f1fe294be883734ac220badb7156392e75a7f535796347ea010d&req=dicvHst3nIRcUfMW1HO4zeG4MZ0GEMx0b6NJZWadfNcVcMG2WB0gaGinoTR7%0Ao7pQ7YVYuZU40%2BxHmDg%3D%0A)
 
 # Rename a saved search
 
@@ -121,4 +121,4 @@ Delete a saved search from the Edit Search window. A deleted saved search cannot
 
 The saved search is deleted and no longer appears in the My Searches window.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291631/717fa5827224d853408551f71b68/upload_8011570665005325190.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291631/717fa5827224d853408551f71b68/upload_8011570665005325190.png?expires=1793917800&signature=bf795b7eff394d7fad5209ecb7f623f2febd4fd7042920871d44216409be65e4&req=dicvHst3nIdcWPMW1HO4zeCQjAQrBVtpcUJHNl5e6ByoTCgiV8xq1utoX8xC%0AqTLznvkc88hNAsZreZA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291631/717fa5827224d853408551f71b68/upload_8011570665005325190.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788291631/717fa5827224d853408551f71b68/upload_8011570665005325190.png?expires=1796751900&signature=583773c413082b8d914f5307179f31a9e1ea5dee1b770212ed7e27cdb3feea62&req=dicvHst3nIdcWPMW1HO4zeCQjAElAV1ocUJHNl5e6BxvdgJIGXs8ND61pPoX%0AbCjDAAqALnnFf%2Bn6zBw%3D%0A)

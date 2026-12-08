@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T20:14:26Z
-updated_at: 2026-11-05T00:53:30Z
+updated_at: 2026-12-04T18:42:23Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Create a One Page Report
@@ -44,9 +44,9 @@ Create a One Page Report for one listing from its Listing Detail Page.
 
 Your browser's print window opens with the One Page Report, so check the page before you print it or save it as a PDF (Portable Document Format) file.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104501/299b3d123239a4f7aa11802d8506/upload_5050591802747541027.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104501/299b3d123239a4f7aa11802d8506/upload_5050591802747541027.png?expires=1793917800&signature=945ef63320d257e46a78a044b816bb0d2a2230ad29ba53a0fab2e9c0ff61ae6a&req=dicvHsh%2BmYRfWPMW1HO4zVsRWoAm5QEYzfFr1ZZEIhkOhAUtofQZnS9ugYaa%0AFYOalm4r7Qj8opVZtsE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104501/299b3d123239a4f7aa11802d8506/upload_5050591802747541027.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104501/299b3d123239a4f7aa11802d8506/upload_5050591802747541027.png?expires=1796751900&signature=82c6191c29be1925df280639b7ffc98abdbe3497558d173b50ad2292aa528ff9&req=dicvHsh%2BmYRfWPMW1HO4zVsRWoUo4QcZzfFr1ZZEIhlYwH55Pa4CztBXvZlv%0AMRxE2%2BEyg59vcjqcLeE%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104528/163a6e4498e83859050d15233f2b/upload_14902994313123985818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104528/163a6e4498e83859050d15233f2b/upload_14902994313123985818.png?expires=1793917800&signature=09d693aab64731c99da5217a35e2d9f5d9328c045b2e2153c5a3b573e0dfd1f3&req=dicvHsh%2BmYRdUfMW1HO4zQc31s82G6oVvlEL15tIToDsfzgdMFi91q1KS8z2%0AKdfawbo8gNjZV4%2BmC%2BQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104528/163a6e4498e83859050d15233f2b/upload_14902994313123985818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104528/163a6e4498e83859050d15233f2b/upload_14902994313123985818.png?expires=1796751900&signature=50216456d0de0a846e65f29a7b2fe6f88262787c840273b6bbcfeec570c8a437&req=dicvHsh%2BmYRdUfMW1HO4zQc31so4H6wUvlEL15tIToCJpM%2FrDWdnlfmvudWA%0A7aJ%2B80vqpnCvY8Gl32c%3D%0A)
 
 # Create a One Page Report from your search results
 
@@ -61,7 +61,7 @@ Create a One Page Report for one or more listings from the Search page. The repo
 
 The report window moves to the Customize Report step with your selected listings. To add listings later, create a new One Page Report from the Search page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104552/5200734b9f0bb54fbec73b104e13/upload_5952335628706305019.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104552/5200734b9f0bb54fbec73b104e13/upload_5952335628706305019.png?expires=1793917800&signature=43f5829f92d9e652f94de3bd57d205ddc24093d13b088004709dba4b23a3a246&req=dicvHsh%2BmYRaW%2FMW1HO4zd9SP0l7sOL9PbNLia8OOhTn9NPFVYsQqcyOZzqy%0APeedjyoCfUO88QRTWlA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104552/5200734b9f0bb54fbec73b104e13/upload_5952335628706305019.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104552/5200734b9f0bb54fbec73b104e13/upload_5952335628706305019.png?expires=1796751900&signature=92ef7dbb7c51cf5d50f78097af8417b4ff4c51ba5985da23c8e9d3e2e4e73a6f&req=dicvHsh%2BmYRaW%2FMW1HO4zd9SP0x1tOT8PbNLia8OOhQDE6j5ZWoKF7KKLDIk%0APSKZdl9zCXjCKOS0IXU%3D%0A)
 
 # Choose the agent or client version of the One Page Report
 
@@ -111,4 +111,4 @@ Open your Report library to find saved One Page Reports.
 
 Your Report library opens with your saved reports. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104595/1941b30d2809b0b326dffa3874df/upload_6522196919052951867.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104595/1941b30d2809b0b326dffa3874df/upload_6522196919052951867.png?expires=1793917800&signature=6dc37f33bfaf85452f2f9088f9c2e998bb821c6285b472ad9fb95a3b816846f5&req=dicvHsh%2BmYRWXPMW1HO4zXz1acnA9%2F5N3MbnRwAzdrwZUuv2jtDlJDPRXKdn%0ARt19lZWve5h32Z%2BHH8Q%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104595/1941b30d2809b0b326dffa3874df/upload_6522196919052951867.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788104595/1941b30d2809b0b326dffa3874df/upload_6522196919052951867.png?expires=1796751900&signature=992f54743079fd787782ce9cd3dce6f68c04289ff83f70159028ccb3a500d520&req=dicvHsh%2BmYRWXPMW1HO4zXz1aczO8%2FhM3MbnRwAzdrwFwVZF12kMj89u4DL2%0AP2v9hTwnoQpVDa9tIGw%3D%0A)

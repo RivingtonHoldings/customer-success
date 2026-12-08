@@ -1,6 +1,6 @@
 # Baldwin help center mirror
 
-Read-only mirror of the live Intercom help center (help center ID 4755399). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-12-01T15:19:02Z. Articles: 127 (116 published, 11 draft).
+Read-only mirror of the live Intercom help center (help center ID 4755399). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-12-08T19:12:37Z. Articles: 127 (116 published, 11 draft).
 
 Each file carries frontmatter with the Intercom article ID, the content ID Fin cites, title, public URL, collections, state, author ID, timestamps, and labels. Image links point at Intercom's CDN without the expiring signature, so they may need an Intercom login to open.
 
@@ -74,18 +74,18 @@ Collection ID 19562394. 15 articles.
 
 Collection ID 19737537. 3 articles.
 
-- [Dotloop Integration](dotloop-integration.md), updated 2026-09-01
-- [ListTrac Integration](listtrac-integration.md), updated 2026-11-04
-- [Offer Manager Integration](offer-manager-integration.md), updated 2026-11-04
+- [Dotloop Integration](dotloop-integration.md), updated 2026-12-04
+- [ListTrac Integration](listtrac-integration.md), updated 2026-12-04
+- [Offer Manager Integration](offer-manager-integration.md), updated 2026-12-04
 
 ## Listing Maintenance
 
 Collection ID 17797908. 5 articles.
 
-- [Add and Edit Listings](add-and-edit-listings.md), updated 2026-11-24
+- [Add and Edit Listings](add-and-edit-listings.md), updated 2026-12-04
 - [Delete a Draft Listing](delete-a-draft-listing.md), updated 2026-11-04
-- [Listing Detail Page Overview](listing-detail-page-overview.md), updated 2026-11-04
-- [Manage Listings Page Overview](manage-listings-page-overview.md), updated 2026-11-04
+- [Listing Detail Page Overview](listing-detail-page-overview.md), updated 2026-12-04
+- [Manage Listings Page Overview](manage-listings-page-overview.md), updated 2026-12-04
 - [Write a Listing Description with AI Scribe](write-a-listing-description-with-ai-scribe.md), updated 2026-11-04
 
 ## Manage People
@@ -123,12 +123,12 @@ Collection ID 19693999. 6 articles.
 Collection ID 17797980. 10 articles.
 
 - [Create a CMA with a Subject Property](create-a-cma-with-a-subject-property.md), updated 2026-11-03
-- [Create a Full Report](create-a-full-report.md), updated 2026-11-04
-- [Create a Listing Performance Report](create-a-listing-performance-report.md), updated 2026-11-09
+- [Create a Full Report](create-a-full-report.md), updated 2026-12-04
+- [Create a Listing Performance Report](create-a-listing-performance-report.md), updated 2026-12-04
 - [Create a Listing Report](create-a-listing-report.md), updated 2026-11-04
-- [Create a Market Conditions Addendum Report (1004MC)](create-a-market-conditions-addendum-report-1004mc.md), updated 2026-11-03
+- [Create a Market Conditions Addendum Report (1004MC)](create-a-market-conditions-addendum-report-1004mc.md), updated 2026-12-04
 - [Create a Media Report](create-a-media-report.md), updated 2026-11-04
-- [Create a One Page Report](create-a-one-page-report.md), updated 2026-11-04
+- [Create a One Page Report](create-a-one-page-report.md), updated 2026-12-04
 - [Create a Quick CMA Report](create-a-quick-cma-report.md), updated 2026-11-04
 - [Create a Show Sheet](create-a-show-sheet.md), updated 2026-11-04
 - [Create an Itinerary Report](create-an-itinerary-report.md), updated 2026-11-05
@@ -137,10 +137,10 @@ Collection ID 17797980. 10 articles.
 
 Collection ID 17797953. 5 articles.
 
-- [Add Listings to a Tag](add-listings-to-a-tag.md), updated 2026-11-04
-- [Create and Edit a Tag](create-and-edit-a-tag.md), updated 2026-11-04
-- [Link a Saved Search to a Tag](link-a-saved-search-to-a-tag.md), updated 2026-11-04
-- [Share a Tag with Clients](share-a-tag-with-clients.md), updated 2026-11-04
+- [Add Listings to a Tag](add-listings-to-a-tag.md), updated 2026-12-04
+- [Create and Edit a Tag](create-and-edit-a-tag.md), updated 2026-12-04
+- [Link a Saved Search to a Tag](link-a-saved-search-to-a-tag.md), updated 2026-12-04
+- [Share a Tag with Clients](share-a-tag-with-clients.md), updated 2026-12-04
 - [Tags Page Overview](tags-page-overview.md), updated 2026-11-04
 
 ## Then vs. Now
@@ -169,11 +169,11 @@ Collection ID 19361693. 4 articles.
 
 Collection ID 19652175. 5 articles.
 
-- [August Features](august-features.md) (draft), updated 2026-10-02
-- [July Features](july-features.md) (draft), updated 2026-10-02
-- [June Features](june-features.md) (draft), updated 2026-10-02
+- [August Features](august-features.md) (draft), updated 2026-12-04
+- [July Features](july-features.md) (draft), updated 2026-12-04
+- [June Features](june-features.md) (draft), updated 2026-12-04
 - [May Features](may-features.md), updated 2026-07-02
-- [September Features](september-features.md) (draft), updated 2026-10-02
+- [September Features](september-features.md) (draft), updated 2026-12-04
 
 ## Dashboard / FAQs (under Dashboard)
 
@@ -185,7 +185,7 @@ Collection ID 19644346. 1 articles.
 
 Collection ID 19642611. 1 articles.
 
-- [Search FAQ](search-faq.md), updated 2026-11-04
+- [Search FAQ](search-faq.md), updated 2026-12-04
 
 ## Search / Filters (under Search)
 
@@ -207,11 +207,11 @@ Collection ID 17797941. 14 articles.
 - [Export Listings to a CSV File](export-listings-to-a-csv-file.md), updated 2026-10-23
 - [Filter Your Search by Property Type and Subtype](filter-your-search-by-property-type-and-subtype.md), updated 2026-11-04
 - [Filter Your Search by Status and Price Changes](filter-your-search-by-status-and-price-changes.md), updated 2026-11-04
-- [Manage Your Saved Searches](manage-your-saved-searches.md), updated 2026-11-04
-- [Print or Save Search Results as a PDF](print-or-save-search-results-as-a-pdf.md), updated 2026-10-23
+- [Manage Your Saved Searches](manage-your-saved-searches.md), updated 2026-12-04
+- [Print or Save Search Results as a PDF](print-or-save-search-results-as-a-pdf.md), updated 2026-12-04
 - [Search Page Overview](search-page-overview.md), updated 2026-11-04
-- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-12-01
-- [Share Listings with Clients from Search](share-listings-with-clients-from-search.md), updated 2026-11-04
+- [Set Up Email Alerts for Saved Searches](set-up-email-alerts-for-saved-searches.md), updated 2026-12-04
+- [Share Listings with Clients from Search](share-listings-with-clients-from-search.md), updated 2026-12-04
 - [Share a Saved Search with a Client](share-a-saved-search-with-a-client.md), updated 2026-11-04
 - [Universal Search Bar](universal-search-bar.md), updated 2026-11-04
 
@@ -219,8 +219,8 @@ Collection ID 17797941. 14 articles.
 
 Collection ID 19642616. 2 articles.
 
-- [Listing Detail Page FAQ](listing-detail-page-faq.md), updated 2026-11-03
-- [Listing Maintenance FAQ](listing-maintenance-faq.md), updated 2026-11-04
+- [Listing Detail Page FAQ](listing-detail-page-faq.md), updated 2026-12-04
+- [Listing Maintenance FAQ](listing-maintenance-faq.md), updated 2026-12-04
 
 ## Tags / FAQs (under Tags)
 
@@ -232,19 +232,19 @@ Collection ID 19644367. 1 articles.
 
 Collection ID 19642645. 1 articles.
 
-- [Client Collaboration FAQ](client-collaboration-faq.md), updated 2026-11-30
+- [Client Collaboration FAQ](client-collaboration-faq.md), updated 2026-12-04
 
 ## Reports / FAQ (under Reports)
 
 Collection ID 19642643. 1 articles.
 
-- [Reports FAQ](reports-faq.md), updated 2026-11-03
+- [Reports FAQ](reports-faq.md), updated 2026-12-04
 
 ## Analytics / Analytics Tools (under Analytics)
 
 Collection ID 19585615. 2 articles.
 
-- [Analytics Page Overview](analytics-page-overview.md), updated 2026-11-03
+- [Analytics Page Overview](analytics-page-overview.md), updated 2026-12-04
 - [Analytics Tab Walkthrough](analytics-tab-walkthrough.md), updated 2026-10-08
 
 ## Analytics / FAQs (under Analytics)

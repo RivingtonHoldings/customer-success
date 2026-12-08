@@ -10,12 +10,12 @@ collection: "Then Vs. Now"
 collection_ids: [19802920]
 collections: ["Then Vs. Now"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-05T17:24:24Z
-updated_at: 2026-11-05T17:47:51Z
+updated_at: 2026-12-04T18:42:53Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Review Saved Searches Moved from Matrix
@@ -28,7 +28,7 @@ Click Saved Searches, or the name of the open saved search, in the upper left of
 
 Saved searches moved in a one-time transfer at the start of your Perchwell member training. A saved search created in Matrix after the transfer did not move, so recreate it in Perchwell.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289957/c570127118ce639ac4c946f55067/upload_15434574967623668872.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289957/c570127118ce639ac4c946f55067/upload_15434574967623668872.png?expires=1793917800&signature=c024a7ca2ab730ff130296fb12327e26bb5bcdc2a534e099cc839a1d1e9433c4&req=dicuFst2lIhaXvMW1HO4zSXTk4s4z0TdwGM9v0Gz4CTPYbgghbI%2BdXknKiZc%0AD%2F4N2lCE%2BPf2YLZ3XnI%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289957/c570127118ce639ac4c946f55067/upload_15434574967623668872.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289957/c570127118ce639ac4c946f55067/upload_15434574967623668872.png?expires=1796751900&signature=a825f5feb4b02cfc09bc05b27f80c134a7bddc4e70939863e738b4d1bd3c64e0&req=dicuFst2lIhaXvMW1HO4zSXTk442y0LcwGM9v0Gz4CQ%2BhKiOku47BVsk0GSQ%0A4nA95%2FNb5j3oxVczeBE%3D%0A)
 
 # Find the contacts linked to saved searches moved from Matrix
 
@@ -36,7 +36,7 @@ Saved searches moved from Matrix stay linked to the contacts they had in Matrix.
 - Contacts column: Lists each saved search's contacts in the My Searches window, which opens from Saved Searches on the Search page.
 - Shared Searches tab: Lists every saved search linked to one contact, on the left side of that contact's page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289981/745f26621ab2a7458e07849c9e57/upload_16472504595749657308.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289981/745f26621ab2a7458e07849c9e57/upload_16472504595749657308.png?expires=1793917800&signature=af02bf5665b3e881187aafcad3d2f5e1d3d4b275b1fa653f5f0d66599df5524f&req=dicuFst2lIhXWPMW1HO4zaBP6EPREGhDUCvVTjsbfL5WOkN29sVVjTCdoXXs%0At23ahZov%2BkJ59npW3Nk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289981/745f26621ab2a7458e07849c9e57/upload_16472504595749657308.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790289981/745f26621ab2a7458e07849c9e57/upload_16472504595749657308.png?expires=1796751900&signature=90ae9e061cf105bfc5af6e194b0419f3fc31e590952b8ee8f484004e2a1b3ba0&req=dicuFst2lIhXWPMW1HO4zaBP6EbfFG5CUCvVTjsbfL6%2B%2FMMZH8yRb%2FIhe9xr%0AA%2FeNLOHRspUpD99BkoI%3D%0A)
 
 # Add a missing contact to a saved search moved from Matrix
 

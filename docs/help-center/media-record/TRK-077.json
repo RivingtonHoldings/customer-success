@@ -1,0 +1,71 @@
+{
+  "tracker_id": "TRK-077",
+  "article_name": "Create a Search with Filters",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233998,
+      "title": "Create a Search with Filters",
+      "intercom_updated_at": "2026-12-08T19:11:12Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-04T13:12:26.935Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/9653dda73f66495393522108bfdc582c",
+          "published_as": "https://www.loom.com/embed/9653dda73f66495393522108bfdc582c"
+        },
+        {
+          "position": "Start a new search on the Search page, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:40cd4d36-f50a-4ffd-b337-597e3fb28e29",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027056/3604a58cf34e1f14389604c8e6fd/upload_11705535853405674179.png"
+        },
+        {
+          "position": "Set the minimum bedrooms and bathrooms with Beds and Baths, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:56edf66a-21e9-4434-b5a5-8838c0e238e4",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027112/fe1864cab4c71b2328bd09640dce/upload_12078273847484496719.png"
+        },
+        {
+          "position": "Match an exact number of bedrooms or bathrooms, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:2f1b6578-8607-4cd6-b4a2-5469cab54756",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027165/82dffca9b4fc68f5febbbb23cb64/upload_4348110166015148836.png"
+        },
+        {
+          "position": "Set a price, square footage, or year built range, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:19922cf0-a2e7-4f71-9490-8491989e6758",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027202/c634fbe87667af924e16a673069e/upload_4895465969192907021.png"
+        },
+        {
+          "position": "Find more filters on the Filters tab, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:01214fa6-ad23-47df-b18f-eabfbca4a514",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027249/a29c3895e30054a043d161cf4b81/upload_16731465172023890079.png"
+        },
+        {
+          "position": "Include or exclude filter values with Or, And, or Not, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a38b331a-a85d-4798-a54f-29e01428f156",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027289/a663cbaf6a7a431df35859691a30/upload_61705474823682830.png"
+        },
+        {
+          "position": "Sort your search results by up to three columns, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:bf9f553e-16d7-499a-8273-e9b5b1b4b199",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027325/83ef938c3c3b44ca1cce142862c8/upload_11363396379746191597.png"
+        }
+      ]
+    }
+  }
+}

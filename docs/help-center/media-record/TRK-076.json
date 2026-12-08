@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-076",
+  "article_name": "Share a Saved Search with a Client",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233932,
+      "title": "Share a Saved Search with a Client",
+      "intercom_updated_at": "2026-12-08T17:52:58Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T15:42:24.695Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "unlabeled (caption \"CRMLS: ...\")",
+          "identity": "video:https://www.loom.com/share/a9b994d6edbb426ba2adee515cbd8dc2",
+          "published_as": "https://www.loom.com/embed/a9b994d6edbb426ba2adee515cbd8dc2"
+        },
+        {
+          "position": "Share a saved search with a client, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b4c1f5bd-fa14-4996-968f-3e2a7c257145",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831634/5e71c4b686dd1fbd4f89e6df1bab/upload_15237341745035443083.png"
+        },
+        {
+          "position": "What clients can do, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:0d5e98e4-c63d-47ec-b266-3e7efb3b0ab3",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831679/8b27988052de467353916c59bd2d/upload_11980327817995775756.png"
+        },
+        {
+          "position": "Remove a client, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b73c7e56-4021-4805-b229-b99bbc136262",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831719/73e3d68de5f177e37d9afd340ea7/upload_1115791436256189107.png"
+        }
+      ]
+    }
+  }
+}

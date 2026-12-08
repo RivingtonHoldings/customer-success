@@ -10,12 +10,12 @@ collection: "Then Vs. Now"
 collection_ids: [19802920]
 collections: ["Then Vs. Now"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-05T17:25:24Z
-updated_at: 2026-11-05T17:48:09Z
+updated_at: 2026-12-04T18:42:54Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Find Familiar Features by Their Perchwell Names

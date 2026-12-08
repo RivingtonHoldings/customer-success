@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [17797941]
 collections: ["Search / Search"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-08-10T22:05:48Z
-updated_at: 2026-10-23T21:19:20Z
+updated_at: 2026-12-04T18:41:59Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-10-23T21:19:55Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Print or Save Search Results as a PDF
@@ -60,13 +60,13 @@ Print is available in List and Expanded views. In Tiles view, switch to List or 
 
 Your browser's print window opens with a preview. The printout includes every listing in your search results, regardless of which listings are selected, including any not yet loaded on the page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002651/7d362334bed75d93c7082b5540cc/upload_18015552060938680906.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002651/7d362334bed75d93c7082b5540cc/upload_18015552060938680906.png?expires=1792791900&signature=a175703ed0c31023d0b470ab98d809e749de32262d24b8ffd9c50c4b09d8bded&req=dichFMl%2Bn4daWPMW1HO4zRvubH4SQn80sdVLb%2FXozkdR40NbvpVNaBbMN2pN%0AXpW8%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002651/7d362334bed75d93c7082b5540cc/upload_18015552060938680906.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002651/7d362334bed75d93c7082b5540cc/upload_18015552060938680906.png?expires=1796751900&signature=263b3dd8c4b9870db799bf74cc382e8166ad75b6e30e1d3ae1d6522d4522ef86&req=dichFMl%2Bn4daWPMW1HO4zRvubHoSTn80sdVLdfHux31anBurpU%2FpCObj2SfA%0A%2BwvNZ0eggpnMD5HSuAY%3D%0A)
 
 The header shows Search Results and the search name if the search is saved. The footer shows the result count, page numbers, and the date and time printed.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002753/20b807c1af1e20a7b0204a1d3f1f/upload_6275560351285983556.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002753/20b807c1af1e20a7b0204a1d3f1f/upload_6275560351285983556.png?expires=1792791900&signature=49cdc066a59459b7fd55ee406be2f2009f617c9402498676de09c76ecd5dbab3&req=dichFMl%2Bn4ZaWvMW1HO4zXwFZscZ7hhJRpvyYb%2FcVgRMfy02rl2oKTssegsi%0ACAeu%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002753/20b807c1af1e20a7b0204a1d3f1f/upload_6275560351285983556.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002753/20b807c1af1e20a7b0204a1d3f1f/upload_6275560351285983556.png?expires=1796751900&signature=d3d883814fee0266f2d7a76985402aba0c93f39dfe646ae68a80e0916f66ba71&req=dichFMl%2Bn4ZaWvMW1HO4zXwFZsMZ4hhJRpvye7vaXz6sk7SLH17cHBRWIERP%0A2XXkqDWwY2eQ4YmKhKc%3D%0A)
 
-To share a formatted report instead, such as a CMA or a Listing Report, select Create a Report in the Actions menu. [Create a Listing Report](http://support.perchwell.com/baldwin/en/articles/8955755-create-a-listing-report) explains how.
+To share a formatted report instead, such as a CMA or a Listing Report, select Create a Report in the Actions menu. [Create a Listing Report](http://support.perchwell.com/baldwinhttp://support.perchwell.com/en/articles/8955755-create-a-listing-report) explains how.
 
 # Choose a page layout and print or save search results as a PDF
 
@@ -79,4 +79,4 @@ Choose the page layout and save your search results as a PDF from your browser's
 
 Your search results print, or the PDF saves to your computer.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002868/6255addd5ff0cbc4462006e50de8/upload_15153187209833189701.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002868/6255addd5ff0cbc4462006e50de8/upload_15153187209833189701.png?expires=1792791900&signature=346ddb8efe12884f632b19fa3f159a22a1056bdac8d382e1024ac75d694c3aba&req=dichFMl%2Bn4lZUfMW1HO4zQ6Cx3N99fkIuCdFmeAsAQkFSnKzYbyzx0%2FBVX5d%0AYt1%2F%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002868/6255addd5ff0cbc4462006e50de8/upload_15153187209833189701.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2762002868/6255addd5ff0cbc4462006e50de8/upload_15153187209833189701.png?expires=1796751900&signature=cf28f8da09fae2b1859af0cb85de8038c7d0eb4261913d4d828bd1ed418e7c22&req=dichFMl%2Bn4lZUfMW1HO4zQ6Cx3d9%2BfkIuCdFg%2BQqCDOV510iI1ONnqCBWxeB%0AQujbe6f3efwIkdtbie0%3D%0A)

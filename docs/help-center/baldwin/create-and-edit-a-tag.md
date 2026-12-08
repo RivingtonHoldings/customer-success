@@ -10,12 +10,12 @@ collection: "Tags"
 collection_ids: [17797953]
 collections: ["Tags"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-08-05T17:39:35Z
-updated_at: 2026-11-04T18:10:15Z
+updated_at: 2026-12-04T18:41:56Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T18:42:27Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Create and Edit a Tag
@@ -34,7 +34,7 @@ Create a Tag from the Tags page to collect listings for a client or for your own
 3. *(Optional)* Enter a description in the Description field
 4. Click Create
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587405/dbba81383cc925eeadb3d04717e1/upload_4393386519224202705.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587405/dbba81383cc925eeadb3d04717e1/upload_4393386519224202705.png?expires=1793819700&signature=fa56f97013861add61df593dc3dfc73eba0d3f74e47f70e8b41c569b15b0fc68&req=dicvE8x2moVfXPMW1HO4zTXO%2FHo9Nk%2BR%2BYz0Tykwnn5jp6ecHlJGoC9kTZq6%0ABwlYv2J%2BNUEjD1UL3vs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587405/dbba81383cc925eeadb3d04717e1/upload_4393386519224202705.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587405/dbba81383cc925eeadb3d04717e1/upload_4393386519224202705.png?expires=1796751900&signature=1f055708eb2786a5312ba97a433806c63247d63620952040dae7a62d2a565ab5&req=dicvE8x2moVfXPMW1HO4zTXO%2FH8yMkef%2BYz0Tykwnn5LLC2qsXEAHsnbyHIo%0AizdUdOJ%2BRfZ0dRWWZwQ%3D%0A)
 
 The new Tag appears on the Tags page with My Tag in the Status column until a contact is added. The Tag's name and description appear on its public page.
 
@@ -44,7 +44,7 @@ To create a Tag while sharing listings from Search, click Create New Tag in the 
 
 Create a Tag for a contact while adding them to your contacts. In the Create New Contact window, turn on the Create Tag toggle, then click Create.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587462/c1729f82c4d85219cec30f111f92/upload_17189823045813967154.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587462/c1729f82c4d85219cec30f111f92/upload_17189823045813967154.png?expires=1793819700&signature=667782ab9eb629d7753abcd8705fffa5abf78c716bfc54440c734b768a266457&req=dicvE8x2moVZW%2FMW1HO4zbR0K5%2BmbhV7Z6%2BSmb2HfnsU%2BIjis0SIgSi7uOuZ%0AmxhFIlr2f14lzc%2B3MGw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587462/c1729f82c4d85219cec30f111f92/upload_17189823045813967154.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587462/c1729f82c4d85219cec30f111f92/upload_17189823045813967154.png?expires=1796751900&signature=a15b34203e4cc6d6adf77fe1a7fb25abfce9422cbf39f1011b6994d3bbfa7c4a&req=dicvE8x2moVZW%2FMW1HO4zbR0K5qpah11Z6%2BSmb2HfnvQR8XulVJw0s3MALRu%0A7JqPjmXB0qEFJC8Ko0U%3D%0A)
 
 Perchwell creates a Client Tag named for the contact. The contact's initials appear next to the Tag's name on the Tags page.
 
@@ -58,11 +58,11 @@ Set a Tag's reactions, saved searches, listings, and notifications when you crea
 - Listings and notes: Shows how many listings the Tag holds. Click Edit to add notes, reorder listings, open a full listing, or remove a listing. After removing one, click Save in the Edit Tag window. Add new listings to the Tag from Search or a listing's page.
 - Tag notifications: Turn on Tag notifications to receive emails about listings in the Tag. An email goes out when a listing is added or has a Price Increase, Price Decrease, or Status Change. Tag notifications are on by default, with all three changes selected. Emails go to you, and the Tag's contacts are copied.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587512/146378a0913de7ab39e48dca362a/upload_13677186586174778553.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587512/146378a0913de7ab39e48dca362a/upload_13677186586174778553.png?expires=1793819700&signature=666dcf00902f798a94d7ead52f6a6bb8d63e687610611f0ba82acc755833a689&req=dicvE8x2moReW%2FMW1HO4zU24jEH%2BCK%2FA%2F6WzWqgA0SZcmmvU2maA8E3DZZg7%0AC2SVMEk8mxiJFFPdT1U%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587512/146378a0913de7ab39e48dca362a/upload_13677186586174778553.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587512/146378a0913de7ab39e48dca362a/upload_13677186586174778553.png?expires=1796751900&signature=2ccfa0200539a7acff63539e20d9788fe892937958a5faef534fc3ecbf099f33&req=dicvE8x2moReW%2FMW1HO4zU24jETxDKfO%2F6WzWqgA0Sb%2FdkLAsTDd43lmDj2g%0ANar3AN%2FbT0qnOqrva2Y%3D%0A)
 
 The bell next to each Tag on the Tags page shows whether Tag notifications are on. A crossed-out bell means they are off. The bell only shows the setting; to turn Tag notifications on or off, click the Edit tag pencil icon next to the Tag.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587563/5eb1312c311614717b43ba68d301/upload_13637840195584216702.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587563/5eb1312c311614717b43ba68d301/upload_13637840195584216702.png?expires=1793819700&signature=2f269ad296dcf3b64d38f2e9eaa72cccd1fc84233a19b0d1e15178149f189036&req=dicvE8x2moRZWvMW1HO4zZMagmOnrpj6kaqRCFkR1DK7eK%2FKqybRo29iBM3%2F%0AOLf3W072JDw8xgXzgFM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587563/5eb1312c311614717b43ba68d301/upload_13637840195584216702.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587563/5eb1312c311614717b43ba68d301/upload_13637840195584216702.png?expires=1796751900&signature=e39ba5ce080f96224c1539777a374fb669585305129327e288010dc41bc81f2d&req=dicvE8x2moRZWvMW1HO4zZMagmaoqpD0kaqRCFkR1DI1%2BXUITT4mlLBy4RAu%0AE%2FE5r%2F9lfMVhQeY5w7E%3D%0A)
 
 # Edit a Tag's name, description, or settings
 
@@ -73,7 +73,7 @@ Change a Tag's name, description, or settings from the Edit Tag window on the Ta
 2. Change the name, description, or settings
 3. Click Save
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587612/1436768bad4d1e32ccb07881d739/upload_3383721225003569748.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587612/1436768bad4d1e32ccb07881d739/upload_3383721225003569748.png?expires=1793819700&signature=c29d54f723988cc74e088fb5bbc849d61bdd35fc34325901e39cae021033b489&req=dicvE8x2modeW%2FMW1HO4zRv6CLOuvtlnhh540h9xof07bfLVp9wcMyGt4bmA%0AERE%2BjTetZgr6NsTT%2BiE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587612/1436768bad4d1e32ccb07881d739/upload_3383721225003569748.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587612/1436768bad4d1e32ccb07881d739/upload_3383721225003569748.png?expires=1796751900&signature=85d61f5a6987f5ab15df4811398585f74c13ce3477875a50fa416354631d18ec&req=dicvE8x2modeW%2FMW1HO4zRv6CLahutFphh540h9xof1rcDyv6XvoHc5GI%2Bv7%0AXz7aueWCy9VyE8oAJKw%3D%0A)
 
 Changes to the Tag's name or description also appear on its public page.
 
@@ -87,7 +87,7 @@ Duplicate a Tag on the Tags page to copy its listings and settings into a new Ta
 3. *(Optional)* Change the name, description, or settings in the Duplicate Tag window
 4. Click Duplicate
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587647/7936ad9bbb72ae36dac55a35e305/upload_16418569278510536301.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587647/7936ad9bbb72ae36dac55a35e305/upload_16418569278510536301.png?expires=1793819700&signature=c2e367bd06f3d56eebf9ac8acae54089390b1d4a4143fa32899309440bb5a532&req=dicvE8x2modbXvMW1HO4zX9Z9pJT5GI%2F61RPJn1fvmThDe8ykfV2qgVNAaiJ%0Ag9cnRJ%2BQYMdw66WTMFI%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587647/7936ad9bbb72ae36dac55a35e305/upload_16418569278510536301.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587647/7936ad9bbb72ae36dac55a35e305/upload_16418569278510536301.png?expires=1796751900&signature=9bd830077d468ac4c4e6950823429e751ce16ee1e0fc9b0b9d06f30e7481f889&req=dicvE8x2modbXvMW1HO4zX9Z9pdc4Gox61RPJn1fvmQBZmXErjxCRqek8uPH%0AZp5964keHe3cusf80Sc%3D%0A)
 
 A "Tag duplicated." message appears, and the duplicate is added to the Tags page with My Tag in the Status column. Its name ends in Copy unless you changed it. To add contacts to the duplicate, click Send in the Actions column next to it.
 
@@ -108,7 +108,7 @@ Clear all listings from a Tag on the Tags page to empty it without deleting it.
 2. Click Clear All Listings
 3. Click Clear All to confirm
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587687/b31b2132dde325b6fa2d1953a4c9/upload_14651509093555935364.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587687/b31b2132dde325b6fa2d1953a4c9/upload_14651509093555935364.png?expires=1793819700&signature=86fda496d8b351be0d93b46ad8daf7d14646adddad0ac650495095964816bd2b&req=dicvE8x2modXXvMW1HO4zemzltfMB1zgJy7mvvDUF700sPkcSCqZdZs1v5z9%0ARYgvzn9d7sd2U099h3o%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587687/b31b2132dde325b6fa2d1953a4c9/upload_14651509093555935364.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587687/b31b2132dde325b6fa2d1953a4c9/upload_14651509093555935364.png?expires=1796751900&signature=2cdea5e290d8415ffb6477894592f2f8a775df32f18e7acb7d5d9a9e42bc5bf6&req=dicvE8x2modXXvMW1HO4zemzltLDA1TuJy7mvvDUF70nKQDMLeZIgCNoOGSX%0AMurTszpUPjiioDWxkhE%3D%0A)
 
 An "All listings have been cleared." message appears. The Tag stays on the Tags page with 0 listings and keeps its name, reactions, and notification settings.
 
@@ -123,6 +123,6 @@ Delete a Tag on the Tags page when you no longer need it or want to stop sharing
 2. Click Delete in the lower left of the Edit Tag window
 3. Click Delete again to confirm
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587732/be158852c24b4883401176651fa7/upload_14552471687168717584.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587732/be158852c24b4883401176651fa7/upload_14552471687168717584.png?expires=1793819700&signature=55bced9d9354351491b588a92e1db8f69217418bc2702d59b75359a0e1aa9b47&req=dicvE8x2moZcW%2FMW1HO4zbG4gDF8mtUlx1lZqOQT4geHKL1b3np0odSvo2Pg%0AuyY6bMDhQn%2FcLEHAhIA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587732/be158852c24b4883401176651fa7/upload_14552471687168717584.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785587732/be158852c24b4883401176651fa7/upload_14552471687168717584.png?expires=1796751900&signature=feaa562a90841d59780c782129f0be786758bd996c2d5e418874c696cf103507&req=dicvE8x2moZcW%2FMW1HO4zbG4gDRznt0rx1lZqOQT4gfHdUVQbADnvhomyjJG%0Af1DOTlEODNcPe11dT8M%3D%0A)
 
 The Tag is removed from the Tags page, and its public link stops working. Its listings remain in Perchwell and in any other Tags that contain them.

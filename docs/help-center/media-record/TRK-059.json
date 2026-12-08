@@ -1,0 +1,29 @@
+{
+  "tracker_id": "TRK-059",
+  "article_name": "Workspaces in the Perchwell Mobile App",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234456,
+      "title": "Workspaces in the Perchwell Mobile App",
+      "intercom_updated_at": "2026-12-08T18:32:45Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T16:30:05.857Z",
+      "media": [
+        {
+          "position": "Add listings to a Workspace in the mobile app, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:1d703265-01c9-4e76-9668-b81c918df302",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865927399/0e0db5b0ecca840479df02df315b/upload_15722631826985728028.png"
+        },
+        {
+          "position": "View listings in a Workspace on the My Workspaces screen, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:9ba0b029-52b6-4f79-8f6d-d985f2ca7e79",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865927427/2abc249226fc1d7be71c7bb39ce9/upload_3013152607387269005.png"
+        }
+      ]
+    }
+  }
+}

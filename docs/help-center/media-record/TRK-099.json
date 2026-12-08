@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-099",
+  "article_name": "Add Listings to a Workspace",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233325,
+      "title": "Add Listings to a Workspace",
+      "intercom_updated_at": "2026-12-08T17:23:31Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:39.636Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/97dd90d3e8ad451895c0bed9a208f5e5",
+          "published_as": "https://www.loom.com/embed/97dd90d3e8ad451895c0bed9a208f5e5"
+        },
+        {
+          "position": "Add listings to new or existing Workspaces, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:e7d3edb5-3071-4944-807b-ae2d67f805be",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865768131/2462d02d7f8cd51a77eefe85d1ef/upload_6148968336641559290.png"
+        },
+        {
+          "position": "Add listings to new or existing Workspaces, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:50c65bbb-7935-4279-8406-4a1842364b73",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865768181/f06b3e8f6b881062c59968a3b71a/upload_10957311284759008651.png"
+        },
+        {
+          "position": "Notify the contact associated with a Workspace, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:5be58b92-3a0d-49b6-80e7-5f5cd5865324",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865768220/899742f58c4ed3d531e0cb7b0f64/upload_17866624682587775591.png"
+        }
+      ]
+    }
+  }
+}

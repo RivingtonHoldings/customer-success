@@ -1,0 +1,57 @@
+{
+  "tracker_id": "TRK-058",
+  "article_name": "Search in the Perchwell Mobile App",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234422,
+      "title": "Search in the Perchwell Mobile App",
+      "intercom_updated_at": "2026-12-08T18:32:21Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:22.476Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/ad0c22dea77b4763bf4c0276f6a68463",
+          "published_as": "https://www.loom.com/embed/ad0c22dea77b4763bf4c0276f6a68463"
+        },
+        {
+          "position": "Opening, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:2b80aff6-b4a6-47da-bcc0-06a8b710668d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926132/5183304390d94d6ef227a50414e3/upload_6712642658076996052.png"
+        },
+        {
+          "position": "Set more filters on the Search Filters screen, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:833bc944-2869-4061-a650-5c1d62a2e49b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926163/5a339756d179e833ec3c6ad88532/upload_17409491132448396106.png"
+        },
+        {
+          "position": "Draw a custom boundary on the map, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:650010c5-0af0-4f5d-899f-f05a1cac5ffd",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926228/dee00aa349de28f814f1fd7a9ad3/upload_5325439656021811527.png"
+        },
+        {
+          "position": "Switch between the Map, Listings, and Analytics views, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:de256f1a-a19d-4207-b304-d46eea05c989",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926256/f4c1fcde801de8269a4f5b5a5ded/upload_15556328242786596616.png"
+        },
+        {
+          "position": "Select listings and choose an option from Actions, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:939398b4-3328-4667-a95c-f73e300ee8e6",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865926298/4b39da5943cd8d32113a9289f3c6/upload_4383067797014371738.png"
+        }
+      ]
+    }
+  }
+}

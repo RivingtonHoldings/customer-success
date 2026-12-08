@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T20:06:11Z
-updated_at: 2026-11-05T01:07:49Z
+updated_at: 2026-12-04T18:42:20Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Create a Media Report
@@ -30,7 +30,7 @@ Create a Media Report when you want a visual, presentation-ready packet of listi
 
 Sample Media Report:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086274/d39d415caf095b0e9427b283fc62/upload_8523980552618276252.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086274/d39d415caf095b0e9427b283fc62/upload_8523980552618276252.png?expires=1793988000&signature=e6caee8cc5fe9d1cace5782ab0ac1c89dce155efee6d824658b9b855e9851aec&req=dicvHsl2m4NYXfMW3nq%2BgafLfPekNJ6A2u0%2FPI3nraVk9B83Ee%2FOr%2BMP%2Fbts%0AYYsETzp%2BGUjFJm7G3yI9rwowhdU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086274/d39d415caf095b0e9427b283fc62/upload_8523980552618276252.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086274/d39d415caf095b0e9427b283fc62/upload_8523980552618276252.png?expires=1796751900&signature=d9f863fa6563b990a4226cc970d3e58dcbe848c116fa2e075b7bc00a923d7b91&req=dicvHsl2m4NYXfMW1HO4zSlLf%2Fb7wB4FczT5cNpMdIMFa%2Fn%2FGfGiMHKInfCK%0AXFH0LPmSUN8XjmmxMII%3D%0A)
 
 # Create a Media Report from your search results or a listing
 
@@ -44,19 +44,19 @@ Create a Media Report from the Search page or from a Listing Detail Page. Both o
 
 The report window moves to the Customize Report step with your listings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086302/9c58e9fe5dfa70c43b5338914038/upload_14781697150264690108.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086302/9c58e9fe5dfa70c43b5338914038/upload_14781697150264690108.png?expires=1793988000&signature=19c421091dc9d5c11aaf5fdb06efc07ed25c0c71c0d0cb7b22240edecd61458a&req=dicvHsl2m4JfW%2FMW3nq%2Bge7PuD6zDvR99GVqvOQMkVXf86Fd6OlKJnRyZvxg%0AJWIP2W7AaDiX0CDM92Zz1Jw4ogI%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086302/9c58e9fe5dfa70c43b5338914038/upload_14781697150264690108.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086302/9c58e9fe5dfa70c43b5338914038/upload_14781697150264690108.png?expires=1796751900&signature=53b88c1e6f55a03fc7b44697a9b18f41c66a71d85ae4a1bb45c5dd51f46c9e97&req=dicvHsl2m4JfW%2FMW1HO4zU5rvWk0d9brv9VrxRm8CYuC9t7nXi2QNNvfue80%0AjjrqgyjyA4bgsEclsfk%3D%0A)
 
 # Reorder listings in the Media Report
 
 Reorder listings in the Media Report by dragging each one up or down on the Customize Report step. To add or remove listings, create a new Media Report from the Search page or a Listing Detail Page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086325/949dcce25dae17ce3f40c0eb5880/upload_2550933358233163398.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086325/949dcce25dae17ce3f40c0eb5880/upload_2550933358233163398.png?expires=1793988000&signature=5010008b45f98b07b2133f98f9d6a6a7524452f1e251c4e02f42155184eecc29&req=dicvHsl2m4JdXPMW3nq%2BgTyaNWziejmd8JUty8kz8Ehpk%2BjRjaz2FwwYuyut%0AKjHit66MrZkoERvXf3WuAJfEnps%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086325/949dcce25dae17ce3f40c0eb5880/upload_2550933358233163398.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086325/949dcce25dae17ce3f40c0eb5880/upload_2550933358233163398.png?expires=1796751900&signature=e3b584de4c22463b2f0add755db8437158e2b88104118fb44eabd1bd7cb4ea1d&req=dicvHsl2m4JdXPMW1HO4zbEXr3Tjkbz2mTwzGFUSKvPMp8RAvACGadQdmxzN%0A1bEavIf%2Fr5O%2F2W84SgE%3D%0A)
 
 # Email, print, or download the Media Report
 
 Click Next on the Customize Report step to open the Generate Report step of the report window. Click Previous to change the listing order.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086351/bec49cdec6370bf07d70f4b377d7/upload_4681121126279218066.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086351/bec49cdec6370bf07d70f4b377d7/upload_4681121126279218066.png?expires=1793988000&signature=898beee59b457c08374f50d60755fc5775d9f975fb2bdd78ecaa0b997095dbd5&req=dicvHsl2m4JaWPMW3nq%2BgVsfu9hRB8l1w%2BmdeJXugbTEikj8PNXSLSfiZmr3%0AIMErj1%2BTp0%2FXijf40zOuKKAy7EE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086351/bec49cdec6370bf07d70f4b377d7/upload_4681121126279218066.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086351/bec49cdec6370bf07d70f4b377d7/upload_4681121126279218066.png?expires=1796751900&signature=a52e5bd7c0af72e0c956bd4c06a67b75cf6a086c864f7fff1750230ea2878fa9&req=dicvHsl2m4JaWPMW1HO4zbaxEM7wpr4rd58ITMyp2MU2LxHX0JfZgTWLxN6U%0A1g53XvFvWIxKMpMWEpo%3D%0A)
 
 ## Email the Media Report
 
@@ -93,4 +93,4 @@ Open your Report library to find Media Reports you created earlier.
 
 Your Report library opens with your saved reports. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086382/7a9ef5dd8126a6e54432dd8327a8/upload_12915784620810966089.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086382/7a9ef5dd8126a6e54432dd8327a8/upload_12915784620810966089.png?expires=1793988000&signature=054ead33e2e49cd57517d944f266f6441c37f971aa962819f34b1e633a07643f&req=dicvHsl2m4JXW%2FMW3nq%2BgV6e2vmfS9iwrhuFX%2BF60FGxSzbDXQi6icURPMcp%0AGrC88A6bepYB1GZHiohZ0etXZZg%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086382/7a9ef5dd8126a6e54432dd8327a8/upload_12915784620810966089.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788086382/7a9ef5dd8126a6e54432dd8327a8/upload_12915784620810966089.png?expires=1796751900&signature=6c9e22edba52e9e1c9c5d5dc88144119327e3342c25f4d2cc21c977fd713c98c&req=dicvHsl2m4JXW%2FMW1HO4zUCPLvmJxZuFp2Ie9%2BNJHWZJz9PQ8IUi3chVA3ty%0APZ7Ty75t0lnRlmipyD4%3D%0A)

@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:53:27Z
-updated_at: 2026-11-05T00:06:54Z
+updated_at: 2026-12-04T18:42:31Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Filter Your Search by Status and Price Changes
@@ -32,7 +32,7 @@ Filter listings currently in Coming soon, Active, Active under contract, or Pend
 
 Your search results update to show listings in the selected statuses. Now appears next to each one, which means the search matches the listing's current status. Only these four statuses offer Now.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307546/586ca15476468be1a5ce743fcf4c/upload_4717140562500872511.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307546/586ca15476468be1a5ce743fcf4c/upload_4717140562500872511.png?expires=1793917800&signature=20e7313ca0ec5cd90e8fb8ee4218f3573313bb00790654705654c8130b25bb70&req=dicvHsp%2BmoRbX%2FMW1HO4zVK7fTNZ%2BwxYi7n7oqwPF3%2BNrWWfzswJDOAUa3u3%0ADk537o9sh25R0DhRbbo%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307546/586ca15476468be1a5ce743fcf4c/upload_4717140562500872511.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307546/586ca15476468be1a5ce743fcf4c/upload_4717140562500872511.png?expires=1796751900&signature=65d7bb63c2b8fdaf1f8a215c4ea10c721a095f0c71be57e1733c38c86c356bdd&req=dicvHsp%2BmoRbX%2FMW1HO4zVK7fTZX%2FwpZi7n7oqwPF38csEWj7NpvTDzWtLBC%0Ac0g80dlo8s8%2Bb8ig2zw%3D%0A)
 
 # Find listings that were in any status during a set time
 
@@ -48,7 +48,7 @@ Select Price drop or Price increase under Activity in Status & Activity to find 
 
 Combine a price change with a status to narrow your results. For example, select Active and Price drop. Your results show listings that are currently Active and had a price drop within the last 30 days.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307567/f05cc21c1025d2d56bc1765305a4/upload_6797993999654616135.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307567/f05cc21c1025d2d56bc1765305a4/upload_6797993999654616135.png?expires=1793917800&signature=7bb0109acda74c0e04784fbd5fe7abae63f6df9cca16e79cdff2339570e93d39&req=dicvHsp%2BmoRZXvMW1HO4zZcMB2q%2FKU8MA1HKlSv%2FCP5WRBWbzy105LSTzIqV%0Apk910UW0Vr6AKFVKVSU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307567/f05cc21c1025d2d56bc1765305a4/upload_6797993999654616135.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307567/f05cc21c1025d2d56bc1765305a4/upload_6797993999654616135.png?expires=1796751900&signature=d033b6fdf8d469747b68cdddfe8b0e7f5f723e630ac66a0c2ca4fd3b3a5ecdb6&req=dicvHsp%2BmoRZXvMW1HO4zZcMB2%2BxLUkNA1HKlSv%2FCP6t4i5GE45Xla3xjL64%0A46R40PwTbF33av%2BwJ3w%3D%0A)
 
 # Change the date window for a status or price change
 
@@ -65,7 +65,7 @@ A rolling window counts back a set number of days from today and moves forward e
 
 Your search results update to the new window. Window end defaults to 0, which includes today. Click 30, 60, 180, or 365 days to set Window start to that number of days ago.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307581/2023428e0578ba2e40db55b08aad/upload_447194609427660653.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307581/2023428e0578ba2e40db55b08aad/upload_447194609427660653.png?expires=1793917800&signature=c24bd5ef46ebc314386926adb6ffc2d0399554b5102cb8594e034add517c4e11&req=dicvHsp%2BmoRXWPMW1HO4zZomrMVzvr8j6QmXdTT3HQmUElruTubqInF%2F%2BLjb%0AM4M7UjacCLjhYUSvI7A%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307581/2023428e0578ba2e40db55b08aad/upload_447194609427660653.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307581/2023428e0578ba2e40db55b08aad/upload_447194609427660653.png?expires=1796751900&signature=dc5bb024de77087f48294e594f1eb033419c7606da78a9e7b0608c20a73fb55a&req=dicvHsp%2BmoRXWPMW1HO4zZomrMB9urki6QmXdTT3HQkgcDH3%2FIAK72fGw9fA%0AQViATrdN4ANdT%2FDmlYY%3D%0A)
 
 ## Select a date range
 
@@ -79,7 +79,7 @@ A date range covers fixed dates on the calendar and does not move forward each d
 
 Your search results update to the selected date or date range. Click 30, 60, or 180 days to select a range ending today.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307641/9268d788fff7b9b111049569aa9c/upload_4970681044260212855.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307641/9268d788fff7b9b111049569aa9c/upload_4970681044260212855.png?expires=1793917800&signature=7634ee7e241a21ee4545f4d99a16e8e5fb79d0a174e5d370b671b9124e07ee82&req=dicvHsp%2BmodbWPMW1HO4zehQ07Db6ZYsIIxulobS%2FAfJy7zo0NpvoyvwLqh%2B%0ATu4n0kBWn0pHkts5MUk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307641/9268d788fff7b9b111049569aa9c/upload_4970681044260212855.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307641/9268d788fff7b9b111049569aa9c/upload_4970681044260212855.png?expires=1796751900&signature=2ef172f6558647f81f4b80233cde63dfb834a92c1d4308c82b305489cbcd7838&req=dicvHsp%2BmodbWPMW1HO4zehQ07XV7ZAtIIxulobS%2FAeSE1R8A%2BUt%2F87KpHdE%0A6bixPxuKPz815J9%2Bebg%3D%0A)
 
 ## Set a reporting period
 
@@ -94,7 +94,7 @@ A reporting period starts on a fixed date and runs through today, such as month-
 
 Your search results update to show that status or price change from the selected start date through today. Click 30, 60, 180, or 365 days to start the period that number of days before today.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307688/5a95d098bfc230796ba7ca8c6ad3/upload_624743902327433433.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307688/5a95d098bfc230796ba7ca8c6ad3/upload_624743902327433433.png?expires=1793917800&signature=821f320824bef177a4ffd017d581c8ed2fabb3eb7b0ca05e2c7b7314c2879e82&req=dicvHsp%2BmodXUfMW1HO4zVTp%2FtaINEaTaSl4rgqmGCOzeVGox4JkjD85tr%2Bs%0A0jbug4eE%2FF8WIzxaW8A%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307688/5a95d098bfc230796ba7ca8c6ad3/upload_624743902327433433.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788307688/5a95d098bfc230796ba7ca8c6ad3/upload_624743902327433433.png?expires=1796751900&signature=324a0c23bdea074cc05d09503922d252daaac9ed6d50f68f384fea3f4bc25b46&req=dicvHsp%2BmodXUfMW1HO4zVTp%2FtOGMECSaSl4rgqmGCN5EswZqIf64fzPQG4m%0AumaPgmgIKKQpIE8EJ%2Bc%3D%0A)
 
 # Get alerts for status changes, price changes, and open houses
 

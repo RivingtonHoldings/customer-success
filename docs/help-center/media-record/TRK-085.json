@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-085",
+  "article_name": "Actions Menu Options on the Search Page",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234078,
+      "title": "Actions Menu Options on the Search Page",
+      "intercom_updated_at": "2026-12-08T17:56:45Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T15:42:33.778Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "unlabeled (caption \"CRMLS: ...\")",
+          "identity": "video:https://www.loom.com/share/740e219513d44eb68d9d9bc451146c25",
+          "published_as": "https://www.loom.com/embed/740e219513d44eb68d9d9bc451146c25"
+        },
+        {
+          "position": "Select listings, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:aaa035bc-f73a-4ffd-bac9-b3077fce6276",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838077/96c66ffa58c5e9797b1d6603f486/upload_5330302910159528199.png"
+        },
+        {
+          "position": "Select listings, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:3c572651-a8eb-4d34-8e8a-9cac0a24c199",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838125/26285cde0519f50be3ac87fdb0f9/upload_14756276602157843655.png"
+        },
+        {
+          "position": "Contact Agent, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:662f2de6-a924-4bd4-9f8a-a7009bb3012e",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838143/3c6391afc03ab1768498cd2e605c/upload_11847140734208320940.png"
+        }
+      ]
+    }
+  }
+}

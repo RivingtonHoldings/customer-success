@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T20:02:05Z
-updated_at: 2026-11-05T17:55:03Z
+updated_at: 2026-12-04T18:42:19Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Create a CMA with a Subject Property
@@ -35,7 +35,7 @@ Run a comps search for a subject property from its Listing Detail Page with CMA 
 
 CMA Subject Property Sample:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077617/9c2189b94d46ce58c202cb09047b/upload_7381221673058584038.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077617/9c2189b94d46ce58c202cb09047b/upload_7381221673058584038.png?expires=1793917800&signature=1c58fd9027b4733e5459232866ef06710e752d310130e821b23e35f8f08fdd28&req=dicvHsl5modeXvMW1HO4zcI%2BVOMr0vhwqoSqH06mUfo4QCDUbujmvBpg3Fdr%0AeTiYzvJ8WKemxrnHwws%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077617/9c2189b94d46ce58c202cb09047b/upload_7381221673058584038.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077617/9c2189b94d46ce58c202cb09047b/upload_7381221673058584038.png?expires=1796751900&signature=1058887ad69bab7c6cc88d4930323f44739df06f545b5830dfc79aefda4ef18d&req=dicvHsl5modeXvMW1HO4zcI%2BVOYl1v5xqoSqH06mUfrTse643InymESxh7xW%0A5DIZ9lb0wrCstOcktZ4%3D%0A)
 
 ## Steps:
 1. Enter the property's address in the Search field in the top navigation
@@ -49,7 +49,7 @@ The Search page opens with the matching listings. Your subject property is pinne
 
 CMA Subject Property starts from the Listing Detail Page only. In a listing preview on the Search page, click Actions, then select Quick CMA to create a Quick CMA instead. [Create a Quick CMA Report](https://support.perchwell.com/crmls/en/articles/18247092-create-a-quick-cma-report) covers that path.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077644/c85b6e29832236eac11fb72f0954/upload_566916662339994074.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077644/c85b6e29832236eac11fb72f0954/upload_566916662339994074.png?expires=1793917800&signature=55b10e9fb22801ae5eec930561c5c8677fcdbd1176e47b9b6668256f81e06a16&req=dicvHsl5modbXfMW1HO4zc9N1TlPThpqjPpAZJKVN9SPygWLIP%2FHHmKTYSZR%0Ayy9V3fLKImJk3d5WwoY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077644/c85b6e29832236eac11fb72f0954/upload_566916662339994074.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077644/c85b6e29832236eac11fb72f0954/upload_566916662339994074.png?expires=1796751900&signature=e91e2343bb24c0b4aa260148d073b4eaf12812ef5dec529f0d24f2aceb43c3c4&req=dicvHsl5modbXfMW1HO4zc9N1TxBShxrjPpAZJKVN9Qds9DkA7AelQpe1mOu%0ATTCWv%2Bv%2Bj99FmrKXdHo%3D%0A)
 
 # Adjust the CMA Subject Property search criteria
 
@@ -82,7 +82,7 @@ Select comps for your CMA from the comps search results on the Search page.
 
 The report window opens on the Customize Report step. Your subject property is added at the top automatically, and your comps are grouped by status, such as Active and Sold.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077708/4360218f5b0d5d7aef3f3ab901b5/upload_6816529147125007034.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077708/4360218f5b0d5d7aef3f3ab901b5/upload_6816529147125007034.png?expires=1793917800&signature=abf96ab22d6916017e1d06a4ec7410f2b4856c1e1d065be57d823539984eb539&req=dicvHsl5moZfUfMW1HO4zeMTr%2FGP2%2Fk%2FfZuONiZZQ5ny9jBtctR14gXCkqJ4%0ADv%2BLmjyh8TZBwYfWUGc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077708/4360218f5b0d5d7aef3f3ab901b5/upload_6816529147125007034.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788077708/4360218f5b0d5d7aef3f3ab901b5/upload_6816529147125007034.png?expires=1796751900&signature=6c0ad5e509bb924fd8f814490c3478cc99222947210ea5caaa086c175d91e8f7&req=dicvHsl5moZfUfMW1HO4zeMTr%2FSB3%2F8%2BfZuONiZZQ5lnVg%2Byu6rbOpqaTa8G%0AoCTJmHum09Qf8iQ9ZEU%3D%0A)
 
 # Customize and share your CMA with a subject property
 

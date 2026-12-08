@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T19:41:26Z
-updated_at: 2026-11-05T00:31:14Z
+updated_at: 2026-12-04T18:42:15Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Contacts Page Overview
@@ -32,7 +32,7 @@ Click Contacts in the top navigation to open the Contacts page. The page has two
 
 Invited clients do not see the MLS tab.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026452/a479e4b5a1060068ba92becc1c7d/upload_13764149946406079936.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026452/a479e4b5a1060068ba92becc1c7d/upload_13764149946406079936.png?expires=1793917800&signature=ed0c5852f66d24b390df7aa4a327f2d9c607b5502e458cf6c46b9348a8810a9a&req=dicvHsl8m4VaW%2FMW1HO4zRcYRv7wqpbcWWBA%2FOWSjOuURDL26WMMJym%2FH77Q%0A2hsgtv%2FvPAZ%2BTC68HSg%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026452/a479e4b5a1060068ba92becc1c7d/upload_13764149946406079936.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026452/a479e4b5a1060068ba92becc1c7d/upload_13764149946406079936.png?expires=1796751900&signature=fd4517f0bc8e257ace73de7d66f561a4141f72771eaa6f9b39dd0bfcbe78119b&req=dicvHsl8m4VaW%2FMW1HO4zRcYRvv%2BrpDdWWBA%2FOWSjOtZE5uuzDqOl%2B5GiKto%0AFIbw32ldGhv2Cuo0TNU%3D%0A)
 
 # What the Group, Last Shared, and Status columns show
 
@@ -59,7 +59,7 @@ Click Add New in the upper right of the Contacts page to open the Create new con
 
 Click Create to save the contact. To add multiple contacts from a CSV (comma-separated values) file, click Upload in the upper right of the Contacts page. To assign a group or add details such as a job title, company, or address, open the saved contact's profile and edit their information.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026482/41ad149b14e594f44c6340d286ff/upload_477273857213680438.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026482/41ad149b14e594f44c6340d286ff/upload_477273857213680438.png?expires=1793917800&signature=64ae1d4eb9ed6bdcf6483e4391e76d8c2ca1019625fdeb58ce97123cd568093b&req=dicvHsl8m4VXW%2FMW1HO4zbUjGqHZ5IUM0c4wuJZ%2BV97mfsmowmwjvCht0ztf%0AMVRSEYyVAsYT1Uiig6k%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026482/41ad149b14e594f44c6340d286ff/upload_477273857213680438.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026482/41ad149b14e594f44c6340d286ff/upload_477273857213680438.png?expires=1796751900&signature=7d9ffd7bf53379f436051c5bcedf0c54b6796faa5b796254364ad1d51cd57be8&req=dicvHsl8m4VXW%2FMW1HO4zbUjGqTX4IMN0c4wuJZ%2BV97%2Fk6igolOY6U0ABZ%2Bf%0AbtIFd8mltN1DPEPvHnU%3D%0A)
 
 > **Important:** After you invite a contact to Perchwell, the contact's first name, last name, email, and phone number are locked. To change a locked field, contact Perchwell Support.
 
@@ -104,7 +104,7 @@ The Actions menu offers these options for the selected contacts:
 
 > **Important:** Deleting contacts cannot be undone.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026521/7fab47eb357e606ca0d17083fe0f/upload_14419596874242676272.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026521/7fab47eb357e606ca0d17083fe0f/upload_14419596874242676272.png?expires=1793917800&signature=79920ea0532f61f50415d2c8f90b86ee7442b14a8b3cbc0b210cc957158ef941&req=dicvHsl8m4RdWPMW1HO4zQPynfzW4HwG9HdsMVBWx7a4hF814DrNX%2FCwcMOq%0A2oQ6An9q58GZXyZhpjM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026521/7fab47eb357e606ca0d17083fe0f/upload_14419596874242676272.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026521/7fab47eb357e606ca0d17083fe0f/upload_14419596874242676272.png?expires=1796751900&signature=8f5155024d9c2ed77193ed9bbc124dbf9bcc3ea97de1ff673be46868ae1c13c5&req=dicvHsl8m4RdWPMW1HO4zQPynfnY5HoH9HdsMVBWx7YG%2FetQT329Rr5Qo%2B9H%0AQaime1xgk2J0lF%2BsKEU%3D%0A)
 
 To send one client a personal message with their invitation, invite them from their profile instead. [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) walks through it.
 
@@ -120,9 +120,9 @@ The contact profile includes four tabs:
 - Shared Searches: Saved searches the contact is added to.
 - Shared Reports: Reports you emailed to the contact.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026554/ac2e13cf81d23742ea9ff84ff174/upload_10321714008772643716.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026554/ac2e13cf81d23742ea9ff84ff174/upload_10321714008772643716.png?expires=1793917800&signature=0065ef57dc9f67dd633240ed84bed9e713f7b864d9ae96b0941c54375f1ab32a&req=dicvHsl8m4RaXfMW1HO4zTEeX7847SpEnl9MIsvoyhl%2BYJecJVHcJo8G2Yx6%0A58SFCOo%2B9cpUaiB6th0%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026554/ac2e13cf81d23742ea9ff84ff174/upload_10321714008772643716.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026554/ac2e13cf81d23742ea9ff84ff174/upload_10321714008772643716.png?expires=1796751900&signature=0ef2890a022f5dfa18f935c68b09347fe55e8694e041c844b81a1cd901209a09&req=dicvHsl8m4RaXfMW1HO4zTEeX7o26SxFnl9MIsvoyhmUPiFiBXX1v30Lic7t%0ABjRltB%2FCdRYOZDZXG%2FE%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026570/b89c6ddcccc63f7aa6f7970f8f2d/upload_11741334228813951168.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026570/b89c6ddcccc63f7aa6f7970f8f2d/upload_11741334228813951168.png?expires=1793917800&signature=47864d55262c12ea97b5ff025a36090c4bc2782ec360069903815881d4ea2ef2&req=dicvHsl8m4RYWfMW1HO4zatLlKJxC95PictdZzSum7Vr1%2B9yusCao%2B5WZf9y%0AZYKsCKPfudnW8CDDR2w%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026570/b89c6ddcccc63f7aa6f7970f8f2d/upload_11741334228813951168.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026570/b89c6ddcccc63f7aa6f7970f8f2d/upload_11741334228813951168.png?expires=1796751900&signature=afe48c706cf88ff91d49e1e9e0c53c545cb46de38ebac7978cd86319110937e3&req=dicvHsl8m4RYWfMW1HO4zatLlKd%2FD9hOictdZzSum7UG%2FbO1GqMGBgyNDy0q%0Afem%2Bx3jOIX5l58IuyB0%3D%0A)
 
 The Reverse Prospecting toggle on the Contact Details tab controls whether the contact's Saved Searches are included in Reverse Prospecting. Turn it off to exclude the contact's Saved Searches.
 
@@ -146,4 +146,4 @@ The MLS tab is your MLS roster: it lists members of your MLS and their brokerage
 
 The roster displays members with matching names. The Search field searches by name only.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026593/8f7baac4628a0c8d02ef8d9a871d/upload_7595147490726593463.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026593/8f7baac4628a0c8d02ef8d9a871d/upload_7595147490726593463.png?expires=1793917800&signature=26f84ae68a4d3a1df1421f195dcd1becb06cd314e03928648ba8b0ec3ab96853&req=dicvHsl8m4RWWvMW1HO4zfLZE6J0mqwHDikr8sXzLg3jB4hhFy%2F2HmcWhcBZ%0AlbyaXZB3HefBpd58exs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026593/8f7baac4628a0c8d02ef8d9a871d/upload_7595147490726593463.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788026593/8f7baac4628a0c8d02ef8d9a871d/upload_7595147490726593463.png?expires=1796751900&signature=43acf5ed6b9dfc9458ae8b2538472542fe42ed1d08f5cdf4a7bdfb514827c860&req=dicvHsl8m4RWWvMW1HO4zfLZE6d6nqoGDikr8sXzLg3eS2lGEodG%2FAwxwsnD%0AtD8AeTwX%2F0L1qO2RgF4%3D%0A)

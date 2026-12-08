@@ -10,17 +10,19 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T21:36:38Z
-updated_at: 2026-11-05T00:09:19Z
+updated_at: 2026-12-08T19:11:12Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:12:39Z
 ---
 
 # Create a Search with Filters
 
 Use this article to create and refine a listing search with filters on the Search page.
+
+[Embedded video](https://www.loom.com/embed/9653dda73f66495393522108bfdc582c)
 
 # Start a new search on the Search page
 
@@ -30,13 +32,13 @@ If you have a Template Search, Start New applies its saved filters, columns, and
 
 You do not need to name a search until you save it. [Manage Your Saved Searches](https://support.perchwell.com/crmls/en/articles/18234059-manage-your-saved-searches) explains how to reopen, rename, and update your searches.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268825/606c4830a922bd95a0a1bc9ba6d8/upload_12582143540702134979.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268825/606c4830a922bd95a0a1bc9ba6d8/upload_12582143540702134979.png?expires=1793917800&signature=8918f9fd99774577858c71b8044bcbd84b328b5e18f855fa38b816e20bc65d95&req=dicvHst4lYldXPMW1HO4zbDIBLCOvKM%2FMwC3KAAxTndiRfefYelrYO52lm5D%0AZtykJMGqatkJ0Z1kLN4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027056/3604a58cf34e1f14389604c8e6fd/upload_11705535853405674179.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027056/3604a58cf34e1f14389604c8e6fd/upload_11705535853405674179.png?expires=1796759100&signature=1771d3cc7b69505fa26ff0ea29f14b5771c03d993bc4f1e17a9f5b6b8290a597&req=dighEMl8moFaX%2FMW1HO4zUm7R49DipKPcUQvEiLrunCEjiT6y3dRHrwuzYml%0A8Xza%0A)
 
 # Filter by beds, baths, price, and more with the Quick Filters
 
 The Quick Filters appear across the upper left of the Search page: Property Type, Price, Beds, Baths, Sqft, and Year Built. After you set a Quick Filter, the button shows your selection, such as 3+, and an x to clear the filter.
 
-[Filter Your Search by Property Type and Subtype](https://support.perchwell.com/baldwin/en/articles/13922158-filter-your-search-by-property-type-and-subtype) explains how to filter by Property Type and subtype.
+Filter Your Search by Property Type and Subtype explains how to filter by Property Type and subtype.
 
 ## Set the minimum bedrooms and bathrooms with Beds and Baths
 
@@ -55,7 +57,7 @@ Baths opens on Type for a new search. When you reopen a saved search, Baths open
 
 Your search results update to show listings with at least that number of bedrooms or bathrooms. To clear the filter, click the selected number again or click the circular arrows icon.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268851/ba780a39f9044a64d9da8834aa43/upload_13567727541008467964.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268851/ba780a39f9044a64d9da8834aa43/upload_13567727541008467964.png?expires=1793917800&signature=cd8aa8d72aab16a5c2d646dba08ab51bf223605bcdc1c2bcb6ef29a3270aa46c&req=dicvHst4lYlaWPMW1HO4zRJcHCAQLTdyxa3jcs7D9X3kbV97jpY0%2BZ5FVGQ0%0Aq3mpAgftA2svkDKn%2BR4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027112/fe1864cab4c71b2328bd09640dce/upload_12078273847484496719.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027112/fe1864cab4c71b2328bd09640dce/upload_12078273847484496719.png?expires=1796759100&signature=0f639550b78d0968eca34b574f0c3e0e2ec1b622cce6ffc36ee912c9fb2c60c9&req=dighEMl8moBeW%2FMW1HO4zbjZxsERuCspP2I7wEsnFQ6Tm%2FcAjb2EPLugPCFy%0ATW0R%0A)
 
 ## Match an exact number of bedrooms or bathrooms
 
@@ -68,7 +70,7 @@ Match an exact number of bedrooms or bathrooms, rather than a minimum, with Exac
 
 Your search results update to show listings with the exact numbers you selected. For example, select 2 and 3 under Beds to show listings with two or three bedrooms. To remove one number, click it again. To clear them all, click the circular arrows icon.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268884/70757b0be1c20a2c388b074051ce/upload_5747061421425026737.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268884/70757b0be1c20a2c388b074051ce/upload_5747061421425026737.png?expires=1793917800&signature=912526a6f00636b72a1660cdfe7d3fce3d2ba2f5517e5e30e7c69d1604557f81&req=dicvHst4lYlXXfMW1HO4zcnEjUA45lu74Xm6rhFFHwCE6tH%2BfY8BJahLb6zn%0Af0EaMVWoHhRBmdpVhPY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027165/82dffca9b4fc68f5febbbb23cb64/upload_4348110166015148836.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027165/82dffca9b4fc68f5febbbb23cb64/upload_4348110166015148836.png?expires=1796759100&signature=9e4a238c09afb82ccb636c92c72ec1417b44649f247dc86847802814eb47abfb&req=dighEMl8moBZXPMW1HO4zZRYJczN3vRT3kM3VF5KGdJ9ESWQ0HeMCwWv8hXJ%0AYp0B%0A)
 
 ## Set a price, square footage, or year built range
 
@@ -83,7 +85,7 @@ Your search results update to show listings within the range. To clear both fiel
 
 > **Tip:** In the Price fields, enter k for thousand or m for million, such as 450k or 2m. Both uppercase and lowercase letters work.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268931/9e51bcad8317fff2ab048ebccb88/upload_10064280847505224745.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268931/9e51bcad8317fff2ab048ebccb88/upload_10064280847505224745.png?expires=1793917800&signature=8c055e72c5523c4299146b8f7ddb9607f642f73911eb893e327d9b271505e727&req=dicvHst4lYhcWPMW1HO4zcGqHed39dlOA%2BKJBr6cn0MN2hFnpUpzvnQk8PJe%0AWHdXrjNhREKzMbUJGC8%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027202/c634fbe87667af924e16a673069e/upload_4895465969192907021.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027202/c634fbe87667af924e16a673069e/upload_4895465969192907021.png?expires=1796759100&signature=a9fc34c3bbd442a8676cf33d9c88c65f4168daf077884b2bd723e2a116b68bc1&req=dighEMl8moNfW%2FMW1HO4zSmzDtBpzrUJN2XWD28YyX6kQHbKG1WPhmJMiays%0AblWU%0A)
 
 # Find more filters on the Filters tab
 
@@ -98,7 +100,7 @@ Your search results update to match the filter, and the filter appears under App
 
 [Filter Your Search by Status and Price Changes](https://support.perchwell.com/crmls/en/articles/18234102-filter-your-search-by-status-and-price-changes) explains how to search by listing status or activity within a timeframe. [Filter Your Search by Keyword](https://support.perchwell.com/crmls/en/articles/18234053-filter-your-search-by-keyword) covers finding words or phrases in listing descriptions and addresses.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268973/406a21da3b5c4aeef586cd5252bc/upload_14160985681422602798.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268973/406a21da3b5c4aeef586cd5252bc/upload_14160985681422602798.png?expires=1793917800&signature=720439e6ce763f1d070fc415463efab800b92a1193931412cdc29008a077d0c0&req=dicvHst4lYhYWvMW1HO4zRLlH5zBbwRws8bB8HI3ZkUAsHQciVEs47o8xIXQ%0A7FLl1xkTK4IoR0mdIHo%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027249/a29c3895e30054a043d161cf4b81/upload_16731465172023890079.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027249/a29c3895e30054a043d161cf4b81/upload_16731465172023890079.png?expires=1796759100&signature=87df3c4027a8cec783edcb7519b428c4ee6a5953c31a1555d2baecdf71a800a5&req=dighEMl8moNbUPMW1HO4zfUx7qc5hUshITMTKvNS8PKhkoMnMjTj%2FZ%2Bb9cj%2B%0AnhzV%0A)
 
 # Include or exclude filter values with Or, And, or Not
 
@@ -113,7 +115,7 @@ Or, And, and Not apply only to values within the same filter. When you set multi
 
 Members who came from a legacy platform may know a single Features field that matched any selected feature. In Perchwell, each feature category, such as Lot Description, has its own filter and its own dropdown.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268994/2a679d68ad208f0c11b42cf4dfd6/upload_2241738467859148579.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788268994/2a679d68ad208f0c11b42cf4dfd6/upload_2241738467859148579.png?expires=1793917800&signature=e4d7a77948985ce0306e3c847e0640fa75ed29499469685b851c456c35136990&req=dicvHst4lYhWXfMW1HO4zW06QNqeHnXiwO2vye70kDiDNGqCjGtnD6fQHlAx%0A6Ir8yA0a1RbxWzihrDw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027289/a663cbaf6a7a431df35859691a30/upload_61705474823682830.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027289/a663cbaf6a7a431df35859691a30/upload_61705474823682830.png?expires=1796759100&signature=ef79b205ebb0faabb8e0c5727b20867d738811176dd7c910ce398f6e410879f4&req=dighEMl8moNXUPMW1HO4zdX9zQD%2BunEvIh%2FlP2OZRJJt%2BRVko83wMwBQtnP%2B%0AgikG%0A)
 
 # Draw an area on the search map
 
@@ -127,7 +129,7 @@ Click a column header, such as Price, to sort in ascending order. Click it again
 
 A green numbered badge shows each column's place in the sort order, with an up arrow for ascending or a down arrow for descending. The sort order is saved with the search when you click Save.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788269040/d5f851049e7e56181cdb856d1ec9/upload_12493293105654258570.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788269040/d5f851049e7e56181cdb856d1ec9/upload_12493293105654258570.png?expires=1793917800&signature=2f22b783dcc36e1d96a78d6c708052f895829a50e23408c0b62df02b8dc4b6b8&req=dicvHst4lIFbWfMW1HO4zTJbHMW%2Bo%2F8FmUVkMKpTNPvIB8eppQS%2FbtfGGWj1%0Avm4tlS3UCJqLIG7PEMo%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027325/83ef938c3c3b44ca1cce142862c8/upload_11363396379746191597.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866027325/83ef938c3c3b44ca1cce142862c8/upload_11363396379746191597.png?expires=1796759100&signature=594f42b35849051eb68d39a862d8a458b8ceced1069cd8086efcdc35f0ed461e&req=dighEMl8moJdXPMW1HO4zbSK%2FVS0INyC%2B0refML71mzZESyk8A%2BD%2B3uqMfDU%0AQIrI%0A)
 
 ## Change the priority of sorted columns
 

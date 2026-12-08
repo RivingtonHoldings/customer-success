@@ -1,0 +1,57 @@
+{
+  "tracker_id": "TRK-122",
+  "article_name": "Search FAQ",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18247089,
+      "title": "Search FAQ",
+      "intercom_updated_at": "2026-12-08T18:50:21Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:26:19.412Z",
+      "media": [
+        {
+          "position": "Can I search by school zone?, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b87f9d9f-2dd2-4759-8795-8eabe11252b2",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966148/629f19841b709b43a3348fcee7a9/upload_17214609715969833959.png"
+        },
+        {
+          "position": "How do I search for a listing agent or selling agent?, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a96ca269-aac3-4c93-9c6a-caf210d09264",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966180/d6ae06da048e61c61a1f580ef476/upload_14037477063098501830.png"
+        },
+        {
+          "position": "How do I search for a listing agent or selling agent?, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "url:/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png",
+          "published_as": "https://downloads.intercomcdn.com/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png"
+        },
+        {
+          "position": "How do I search for waterfront properties?, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:32e68728-8c5c-4a94-b4a7-cf834e8833ec",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966201/37bb53616375a7a33c6129b009fb/upload_4488159710134475506.png"
+        },
+        {
+          "position": "How do I unhide listings in my search results?, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a343e3a4-16b1-4b8d-bdf3-7efda6d6fa17",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966220/d213a12bda110200fc1ee29015b5/upload_11821483250414238762.png"
+        },
+        {
+          "position": "Why is Driving Directions greyed out?, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:8d4b476d-611a-4d03-a608-8f3ade3109b9",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966342/841d6e1629de5d8c1c1c39463e1e/upload_12818213041536267162.png"
+        }
+      ]
+    }
+  }
+}

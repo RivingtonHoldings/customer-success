@@ -10,12 +10,12 @@ collection: "Reports / FAQ"
 collection_ids: [19642643]
 collections: ["Reports / FAQ"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-05-21T04:27:08Z
-updated_at: 2026-11-03T19:45:09Z
+updated_at: 2026-12-04T18:41:55Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-03T20:41:26Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Reports FAQ
@@ -64,7 +64,7 @@ With Include exact address selected, each address in the PDF (Portable Document 
 - Open links externally with your branding: Opens the listing on a page with your branding.
 - Open links in Perchwell (clients must log in): Opens the listing in Perchwell after the client logs in.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785579395/92817990559a05d4cc5069df6a78/upload_12192135180242143818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785579395/92817990559a05d4cc5069df6a78/upload_12192135180242143818.png?expires=1793740500&signature=92448768b56ee527d7ef17c32871200d3bb8fa8339b3a6399077309d941142cb&req=dicvE8x5lIJWXPMW1HO4zb5dq%2FwNPMTGuWXUts7wNC7AxMunVYiWrGHtfxRy%0AsHswvVu%2FHARCtZUUSP0%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785579395/92817990559a05d4cc5069df6a78/upload_12192135180242143818.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785579395/92817990559a05d4cc5069df6a78/upload_12192135180242143818.png?expires=1796751900&signature=bb2d24e5b6f3e5b99108ccb452a423fa3ed141f04de269de6ee0c554e2695dfa&req=dicvE8x5lIJWXPMW1HO4zb5dq%2FkNPcXKuWXUts7wNC7Gu5H7yljCM0q3AV0z%0AZ5gErL4v5D1Imjo4uuE%3D%0A)
 
 # Can I create a Quick CMA for lease listings?
 
@@ -94,7 +94,7 @@ Share a report with a client from the Generate Report step of the report window.
 - Print: Opens your browser's print dialog.
 - Download: Saves the report to your computer as a PDF file.
 
-[Create a Quick CMA Report](https://support.perchwell.com/baldwin/en/articles/13959293-create-a-quick-cma-report) and [Create a Full Report](http://support.perchwell.com/baldwin/en/articles/12816757-create-and-share-full-reports) explain the email fields for each report.
+[Create a Quick CMA Report](https://support.perchwell.com/baldwin/en/articles/13959293-create-a-quick-cma-report) and [Create a Full Report](http://support.perchwell.com/baldwinhttp://support.perchwell.com/en/articles/12816757-create-and-share-full-reports) explain the email fields for each report.
 
 # Where do I find a report I already created?
 

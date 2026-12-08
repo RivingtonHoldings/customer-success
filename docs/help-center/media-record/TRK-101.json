@@ -1,0 +1,36 @@
+{
+  "tracker_id": "TRK-101",
+  "article_name": "Workspaces Page Overview",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233327,
+      "title": "Workspaces Page Overview",
+      "intercom_updated_at": "2026-12-08T17:14:46Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T17:13:20.041Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/43f6530a709f42e9b96a591a29a9a6d7",
+          "published_as": "https://www.loom.com/embed/43f6530a709f42e9b96a591a29a9a6d7"
+        },
+        {
+          "position": "Workspace statuses, My Workspaces, and Client Workspaces, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:f252c24f-8b27-4993-b78f-f5c82fda467d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865743521/a4eb523f03ba02f176330e3c5484/upload_9249670552312668679.png"
+        },
+        {
+          "position": "Add listings to a Workspace and find Workspaces across Perchwell, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6b872608-3f20-4979-8337-5f4ee0282f8e",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865743593/b450066659486938f8eae96b0de4/upload_11135440092586829692.png"
+        }
+      ]
+    }
+  }
+}

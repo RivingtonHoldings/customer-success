@@ -10,12 +10,12 @@ collection: "Listing Maintenance / FAQs"
 collection_ids: [19642616]
 collections: ["Listing Maintenance / FAQs"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-05-21T02:07:42Z
-updated_at: 2026-11-04T18:42:37Z
+updated_at: 2026-12-04T18:41:53Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T20:39:25Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Listing Maintenance FAQ
@@ -60,7 +60,7 @@ Add a video or Matterport tour to a listing by entering its link, not a video fi
 
 Submit updates sends your changes to the MLS, and the tour link goes live right away.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306276/01120e57e599218c4064eca5f964/upload_738224252313284521.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306276/01120e57e599218c4064eca5f964/upload_738224252313284521.png?expires=1793826000&signature=c7198971aafdeac4a1bc0c1c10f25b60984e661681132f4207a6496de4ebf87c&req=dicvE8p%2Bm4NYX%2FMW1HO4zZihOY0wk7xgrc4%2Fc94dBJw5OZ6imtqPoD5Q526B%0AasvnQLxnDFu%2Fz0znOIs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306276/01120e57e599218c4064eca5f964/upload_738224252313284521.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306276/01120e57e599218c4064eca5f964/upload_738224252313284521.png?expires=1796751900&signature=10ecfdac33b2e8b5dbe53853ad79ce7ea08b6345caf837d8999f47716044b227&req=dicvE8p%2Bm4NYX%2FMW1HO4zZihOYg%2FlLtprc4%2Fc94dBJz5Lr%2FC4vhOtFWpL%2BOg%0Ary2WVtFv75Mu2hEynEE%3D%0A)
 
 # Can an owner list a property in the MLS as For Sale By Owner (FSBO)?
 
@@ -78,7 +78,7 @@ Each copy appears as a draft on the Manage Listings page. Click the pencil icon 
 
 Members who came from a legacy platform may know Duplicate as Copy or Clone.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306316/fdca09cadefa9da273186bef52ce/upload_12799474372500256138.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306316/fdca09cadefa9da273186bef52ce/upload_12799474372500256138.png?expires=1793826000&signature=4b10161003402850a77dbc901f77c94d97f1a885d51d390e4f89d68a2efb3c91&req=dicvE8p%2Bm4JeX%2FMW1HO4zWdsnMDnSEPLVhNFBAlC4A%2B0J73ixy1ngKb4WO0i%0AH01IOvwyFUkvNLy7ZCE%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306354/2f6b2f4aeff76364556a89fdf82d/upload_9764399612555457050.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306354/2f6b2f4aeff76364556a89fdf82d/upload_9764399612555457050.png?expires=1793826000&signature=d345b0e612744cd76e91cde12583362beac2bb9c53e719307598119caaa7cd9b&req=dicvE8p%2Bm4JaXfMW1HO4zdTqGxEpZSFe7gZGOr1rfo5FmKpQMQ1EfptqYX8Y%0A%2B1PArjRT4cQWVCO7kuc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306316/fdca09cadefa9da273186bef52ce/upload_12799474372500256138.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306316/fdca09cadefa9da273186bef52ce/upload_12799474372500256138.png?expires=1796751900&signature=f1cd165465785c25d07cf7f94c57bd7921b9e12a0dd5b587f2c12e4576fb0d58&req=dicvE8p%2Bm4JeX%2FMW1HO4zWdsnMXoT0TCVhNFBAlC4A9hPug4XptUwn1STRTK%0AGX%2FdqwUdudqH%2FZhDKag%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306354/2f6b2f4aeff76364556a89fdf82d/upload_9764399612555457050.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306354/2f6b2f4aeff76364556a89fdf82d/upload_9764399612555457050.png?expires=1796751900&signature=14fe01b49f830da6d5390d0df7f640d596443274a3334f1ba6de4b4b6c24b3a1&req=dicvE8p%2Bm4JaXfMW1HO4zdTqGxQmYiZX7gZGOr1rfo6RaUYAomK%2B5UtgnTzW%0A8IzEmnbeoh4t8u755lg%3D%0A)
 
 # Where did my open house remarks come from, and how do I edit them?
 
@@ -91,7 +91,7 @@ Open house remarks carried over from the legacy platform for open houses schedul
 
 Add saves the open house with the updated remarks.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306378/76fada75e3eb3a5b8fdc82c5e5cd/upload_13775158806465685039.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306378/76fada75e3eb3a5b8fdc82c5e5cd/upload_13775158806465685039.png?expires=1793826000&signature=786d951d188768c079fe71cf79b665d06df75ded1f78f911c938ca0c33484e32&req=dicvE8p%2Bm4JYUfMW1HO4zRuJhU7QL6gaEHGtZQptxmfyTV02ayLwXodMKc6T%0AMAByi%2BD%2FtjGb3%2FV7fdw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306378/76fada75e3eb3a5b8fdc82c5e5cd/upload_13775158806465685039.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785306378/76fada75e3eb3a5b8fdc82c5e5cd/upload_13775158806465685039.png?expires=1796751900&signature=c3cab5a4333d1e4fa2769cf3d237e670cfb1b5bb17189f412969e05c447b2f23&req=dicvE8p%2Bm4JYUfMW1HO4zRuJhUvfKK8TEHGtZQptxmf%2F6d57XjCFiSgCp%2Bo%2F%0AFn%2Bkc40P20CTffce0y0%3D%0A)
 
 Open house remarks are visible to agents only. The [Listing Detail Page FAQ](https://support.perchwell.com/baldwin/en/articles/15200541-listings-faq) explains who sees them.
 

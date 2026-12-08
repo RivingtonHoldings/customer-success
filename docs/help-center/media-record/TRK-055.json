@@ -1,0 +1,22 @@
+{
+  "tracker_id": "TRK-055",
+  "article_name": "Message Clients in the Perchwell Mobile App",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234364,
+      "title": "Message Clients in the Perchwell Mobile App",
+      "intercom_updated_at": "2026-12-08T18:40:45Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:26:00.667Z",
+      "media": [
+        {
+          "position": "Start or continue a conversation in Messages, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:78088e88-3809-4a8e-b1af-0a0a4708a2aa",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865946112/1649d5f0749d85ce776a620f50fa/upload_1857230878889936394.png"
+        }
+      ]
+    }
+  }
+}

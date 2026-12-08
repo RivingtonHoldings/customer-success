@@ -5,30 +5,30 @@
     "crmls": {
       "intercom_article_id": 18247092,
       "title": "Create a Quick CMA Report",
-      "intercom_updated_at": "2026-11-19T03:46:04Z",
-      "published_on": "2026-11-18",
-      "notion_last_edited": "2026-11-19T03:40:01Z",
+      "intercom_updated_at": "2026-12-08T18:49:45Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:26:11.331Z",
       "media": [
-        {
-          "position": "Create a Quick CMA from your search results or a listing, 1",
-          "kind": "video",
-          "caption_label": "CRMLS:",
-          "identity": "video:https://www.loom.com/share/b25778928c1744d281a4a1db2a355134",
-          "published_as": "https://www.loom.com/embed/b25778928c1744d281a4a1db2a355134"
-        },
         {
           "position": "Create a Quick CMA from your search results or a listing, 1",
           "kind": "image",
           "caption_label": "CRMLS",
-          "identity": "file:911f53af-c777-4209-9667-130a3f21523c",
-          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790235966/9d3c996c08931f94d2bc6bcb5714/upload_5108493813422138274.png"
+          "identity": "file:4476d6d1-f6e7-44b2-9a87-b75b2c941efd",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962517/9793007fd57456e32a2204246e6d/upload_17212851265145661543.png"
+        },
+        {
+          "position": "Create a Quick CMA from your search results or a listing, 2",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/b25778928c1744d281a4a1db2a355134",
+          "published_as": "https://www.loom.com/embed/b25778928c1744d281a4a1db2a355134"
         },
         {
           "position": "Reorder or remove listings in the Quick CMA, 1",
           "kind": "image",
           "caption_label": "CRMLS",
-          "identity": "file:70ef4ded-d9ce-4aa0-838d-8b7ddb2b38dc",
-          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236000/945f888342ae829703854c77863e/upload_15274298954268633313.png"
+          "identity": "file:93942e6a-0854-4805-a298-976454e057d1",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962566/b962ace169fb5635d518df036b3b/upload_17989905193732999805.png"
         },
         {
           "position": "Choose the fields in the Quick CMA, 1",

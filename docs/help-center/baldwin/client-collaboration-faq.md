@@ -10,12 +10,12 @@ collection: "Client Collaboration / FAQs"
 collection_ids: [19642645]
 collections: ["Client Collaboration / FAQs"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-05-21T04:32:46Z
-updated_at: 2026-11-30T22:52:54Z
+updated_at: 2026-12-04T18:41:55Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-30T22:53:20Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Client Collaboration FAQ

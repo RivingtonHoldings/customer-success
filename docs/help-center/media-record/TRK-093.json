@@ -1,0 +1,64 @@
+{
+  "tracker_id": "TRK-093",
+  "article_name": "Share Listings with Clients from Search",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234131,
+      "title": "Share Listings with Clients from Search",
+      "intercom_updated_at": "2026-12-08T17:54:28Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:26.274Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "unlabeled (caption \"CRMLS: ...\")",
+          "identity": "video:https://www.loom.com/share/e765e0c6fcb744a595eefcae6ac0db1f",
+          "published_as": "https://www.loom.com/embed/e765e0c6fcb744a595eefcae6ac0db1f"
+        },
+        {
+          "position": "Select listings, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6d58328a-9370-4dbf-bf18-d3e5f7600b6b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834487/a04dd07a56858d24bab590a92f97/upload_1423250100102236521.png"
+        },
+        {
+          "position": "Select listings, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6e430931-0002-48cd-8149-e60e5c01fd03",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834514/f947b556fe54e7a690e24e45f89e/upload_4299664684385771671.png"
+        },
+        {
+          "position": "Email listings, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:70e0ab58-6163-4863-b6d7-dbea8c9b8a8b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834541/a36ce673054da4f2e79153b8e58b/upload_15970116420162092405.png"
+        },
+        {
+          "position": "Text listings, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b76b36e8-1420-4d9e-ae7c-843b1a2a9018",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834557/bd7fb3661a0c19836233c521f65a/upload_12527289403538174284.png"
+        },
+        {
+          "position": "Text listings, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:ea796ff6-e85b-4a86-ac83-f84029fb8c50",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834572/f7612b1df23ff9f93b4022886347/upload_7256821257029308773.png"
+        },
+        {
+          "position": "What clients see, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:1d7b8ab5-4df3-42e9-995b-42f4abca0186",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865834605/97be987aed01514c955e4fe2cf74/upload_14987960555237190437.png"
+        }
+      ]
+    }
+  }
+}

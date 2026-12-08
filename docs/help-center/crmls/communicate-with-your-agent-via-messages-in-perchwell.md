@@ -10,12 +10,12 @@ collection: "Client Experience"
 collection_ids: [19802003]
 collections: ["Client Experience"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T17:54:52Z
-updated_at: 2026-11-05T01:28:58Z
+updated_at: 2026-12-04T18:42:07Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Communicate with Your Agent via Messages in Perchwell
@@ -35,7 +35,7 @@ Chat with your agent from Messages in your client portal, your workspace for col
 
 Your agent sees your message in your conversation and receives an email notification.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750347/fe4c1cc1b15c3c42b2865e181fd9/upload_9660143998095080604.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750347/fe4c1cc1b15c3c42b2865e181fd9/upload_9660143998095080604.png?expires=1793917800&signature=5735d11b17111d113b3b7fc3e9191d96c058725c78d27578908415180fe296e3&req=dicvEc57nYJbXvMW1HO4zQZJcTARnZePjOuDpVEy4jkZWZEOiQ4woWJzEMP5%0ARusPp4z8QoqEveM9fYY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750347/fe4c1cc1b15c3c42b2865e181fd9/upload_9660143998095080604.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750347/fe4c1cc1b15c3c42b2865e181fd9/upload_9660143998095080604.png?expires=1796751900&signature=ff454c751597c8efb3948da697258fb551b63a05bb2543aebfb6812810709c16&req=dicvEc57nYJbXvMW1HO4zQZJcTUfmZGOjOuDpVEy4jnL78pNycCVp3KTAtLK%0ABcDLfiVMaAArTrR8zU4%3D%0A)
 
 To send your agent a listing in Messages, follow the steps in [Share Listings with Your Agent](https://support.perchwell.com/crmls/en/articles/18232061-share-listings-with-your-agent).
 
@@ -54,7 +54,7 @@ React to the listings your agent shares with you in Shared properties, inside yo
 
 Your agent sees the reaction on the listing in Shared properties right away. To change a reaction, click a different icon on the listing.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750383/e79d945b84777970f98524f71cd1/upload_1632775022226823627.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750383/e79d945b84777970f98524f71cd1/upload_1632775022226823627.png?expires=1793917800&signature=7987f93b3e0eedde3b23f2c8ae50ba13e6b0f1b178c988a38f215a7a7785ba47&req=dicvEc57nYJXWvMW1HO4zcWkGZoH4tenZ0sqM9cF7xV7UJp3Asql1ZGUrfkp%0APORXpxlYtEPyRuMTLwk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750383/e79d945b84777970f98524f71cd1/upload_1632775022226823627.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750383/e79d945b84777970f98524f71cd1/upload_1632775022226823627.png?expires=1796751900&signature=006383ee1c40bd08143b6e8157e511af9024c40e3270f017e6225d47c76208a4&req=dicvEc57nYJXWvMW1HO4zcWkGZ8J5tGmZ0sqM9cF7xVYCxPiDUMKi3shUgj0%0AKivnfdx4hYzrxTmpbuI%3D%0A)
 
 > **Note:** Perchwell does not notify your agent when you react to a listing. Send your agent a message when you want them to follow up.
 

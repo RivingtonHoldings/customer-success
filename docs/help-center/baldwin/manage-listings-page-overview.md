@@ -3,19 +3,19 @@ intercom_id: "13623016"
 content_id: "15694685"
 title: "Manage Listings Page Overview"
 description: "See the listings you manage in one list on the Manage Listings page, and keep their details, open houses, and drafts up to date."
-url: "http://support.perchwell.com/en/articles/13623016-manage-listings-page-overview"
+url: "https://support.perchwell.com/en/articles/13623016-manage-listings-page-overview"
 help_center: baldwin
 help_center_id: 4755399
 collection: "Listing Maintenance"
 collection_ids: [17797908]
 collections: ["Listing Maintenance"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-02-04T22:50:42Z
-updated_at: 2026-11-04T04:17:36Z
+updated_at: 2026-12-04T18:41:50Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T04:22:31Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Manage Listings Page Overview
@@ -32,7 +32,7 @@ Click a column heading with an arrow, such as Price or Updated, to sort the list
 
 Members who came from a legacy platform may know Manage Listings as Maintain Listings, and editing a listing as Listing Maintenance.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271033/fc9317c9763db7620802aea8925f/upload_4697096319692364744.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271033/fc9317c9763db7620802aea8925f/upload_4697096319692364744.png?expires=1793767500&signature=07ce41847c581656906bf05b6625411b07d04be782f11972795b3d3af8bee2ed&req=dicvEMt5nIFcWvMW1HO4zYYVu9nGRs29dXrqPwvWejGDpZS4QyWkF1ECOnTj%0AwEX%2B%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271033/fc9317c9763db7620802aea8925f/upload_4697096319692364744.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271033/fc9317c9763db7620802aea8925f/upload_4697096319692364744.png?expires=1796751900&signature=689a0fc69baba316abedb248a77fcfd5765bc5fa2f926e2ab235dde245fda06f&req=dicvEMt5nIFcWvMW1HO4zYYVu9zGRcuxdXrqJQ%2FQcwsK4bgbCpa9Rp6CtNBC%0Ax3YanY8QR8b6kQ6RbJY%3D%0A)
 
 # Add, edit, or duplicate a listing in Manage Listings
 
@@ -64,7 +64,7 @@ The open house is added to the list at the bottom of the Open Houses window. Pub
 
 > **Note:** Open house remarks are visible to agents only. Other agents see them on the Listing Detail Page. Clients and contacts do not see them, even on a shared listing.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271038/adf36c7d2e7a5bfe1b74af7e9dc8/upload_874811281128723392.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271038/adf36c7d2e7a5bfe1b74af7e9dc8/upload_874811281128723392.png?expires=1793767500&signature=0984399819f49ecd1653ade6d85939dd7c22fb2e734a60f62936a069fe6e0d3f&req=dicvEMt5nIFcUfMW1HO4zfV9EfFvtQkQCp2RYjZujk9U187%2FmuvjYut8TMDe%0AV2uZ%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271038/adf36c7d2e7a5bfe1b74af7e9dc8/upload_874811281128723392.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271038/adf36c7d2e7a5bfe1b74af7e9dc8/upload_874811281128723392.png?expires=1796751900&signature=239956da6dc6cd6ef584d384aa8c951ad962beb626f4dfa05309c1cae6215cac&req=dicvEMt5nIFcUfMW1HO4zfV9EfRvtg8cCp2ReDJoh3UMyvfs7PZIWpz%2B6Fxn%0ABo1%2FlJENKdwKshPc6aU%3D%0A)
 
 # Delete an open house from Manage Listings
 
@@ -93,7 +93,7 @@ Click Filters in the upper right of the Manage Listings page to open the Search 
 
 Click Reset filters at the top of the Search filters panel to return every filter to its default.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271045/2ce7346782e1dd03e3224b598861/upload_8108564010798320365.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271045/2ce7346782e1dd03e3224b598861/upload_8108564010798320365.png?expires=1793767500&signature=a3641b3e010a14fe0be7535c3575238a4e2967d69de05d6f352997b15830f8f1&req=dicvEMt5nIFbXPMW1HO4zRnDRQdxM7QQ%2BRxwuvS8bdXeKuKcV9hbCh%2FhEj2B%0AvLhc%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271045/2ce7346782e1dd03e3224b598861/upload_8108564010798320365.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271045/2ce7346782e1dd03e3224b598861/upload_8108564010798320365.png?expires=1796751900&signature=589835647c7662c46b2bc4ca37e36b938275eb467260cfe2dc20929741d15789&req=dicvEMt5nIFbXPMW1HO4zRnDRQJxMLIc%2BRxwoPC6ZO%2BzUCsiAdg8VjT2Rqi7%0AY2DBGixfyW8sk0yBOH4%3D%0A)
 
 # Find your draft listings in Manage Listings
 
@@ -105,4 +105,4 @@ Find listings you saved as drafts with the Publication status filter on the Mana
 
 The list narrows to your draft listings. Each draft carries a Draft label under its status in the list.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271055/064212de802a94ed6563c139fefe/upload_535796835455382470.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271055/064212de802a94ed6563c139fefe/upload_535796835455382470.png?expires=1793767500&signature=6c6bc4c65c7ca29e29988cc8d1e576197a2725b84f9b92513a73bfa0117f76e2&req=dicvEMt5nIFaXPMW1HO4zTKQx3DVm4ioC0s05R5z4q62Obz8EBA5dQMXn08z%0A%2FH91%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271055/064212de802a94ed6563c139fefe/upload_535796835455382470.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786271055/064212de802a94ed6563c139fefe/upload_535796835455382470.png?expires=1796751900&signature=8d0ed818b6cc86ba9e2cce161d5f2362eced80299a67ea3f0057716fa0afdbf7&req=dicvEMt5nIFaXPMW1HO4zTKQx3XVmI6kC0s0%2Fxp165QSjWksponcRYyl0gxM%0As%2BqTWlh6fBNofhJepwo%3D%0A)

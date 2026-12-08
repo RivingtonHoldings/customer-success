@@ -10,12 +10,12 @@ collection: "Then Vs. Now"
 collection_ids: [19802920]
 collections: ["Then Vs. Now"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-05T17:23:29Z
-updated_at: 2026-11-05T17:47:40Z
+updated_at: 2026-12-08T19:02:52Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Review Your Data Moved from Matrix
@@ -35,7 +35,7 @@ These items from Matrix did not move to Perchwell:
 - Client reactions to listings, such as Favorite and Not For Me
 - The history of what you shared with clients
 - Market Watch settings. Add a Hot Sheet to your Dashboard to track new and updated listings, as explained in [Add a Hot Sheet to the Dashboard](https://support.perchwell.com/crmls/en/articles/18232986-add-a-hot-sheet-to-the-dashboard).
-- Carts. Create a Tag to save and share listings with clients, as explained in [Create and Edit a Tag](https://support.perchwell.com/crmls/en/articles/18233266-create-and-edit-a-tag).
+- Carts. Create a Workspace to save and share listings with clients, as explained in [Create and Edit a Workspace](https://support.perchwell.com/crmls/en/articles/18233266-create-and-edit-a-workspace).
 
 > **Important:** Matrix email alerts keep sending after your saved searches move to Perchwell. Turn them off in Matrix.
 
@@ -53,7 +53,7 @@ Review each saved search moved from Matrix to check its filters before you turn 
 
 The saved search keeps your changes. Its name still starts with [From Matrix: Unreviewed] until you rename it, and its alerts stay off until you turn them on.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790287601/aa3821681b47b8c76e8d29c2a52a/upload_16327872241987107581.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790287601/aa3821681b47b8c76e8d29c2a52a/upload_16327872241987107581.png?expires=1793917800&signature=c3f2d6ba1e45ce42112ea110472f9d7fcef1f70ef533b26ea5d4bd92b0ecec9c&req=dicuFst2modfWPMW1HO4zQqCJZ1n0qGMAFWWDmbXjcyZPwRuJzzIcMAMTKYc%0AdLasUr3IRpDL6s7aQiU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866001619/397f6b7ac5423e04eaa46b17b899/upload_13879624292955513784.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866001619/397f6b7ac5423e04eaa46b17b899/upload_13879624292955513784.png?expires=1796758200&signature=c4b9b1919912229fc838e72d8e254b4c3ca096df43e8b1def5677d5965bb38a8&req=dighEMl%2BnIdeUPMW1HO4zTfGML6MtkyDEJ72bC6NeAmgKlq09E%2B%2BwiEMbCVp%0Ai5gY%0A)
 
 Check the Contacts column in the My Searches window to confirm each saved search is linked to the right contacts.
 
@@ -79,4 +79,4 @@ Check the contacts that moved from Matrix before you share with them. They arriv
 
 For more information:
 - [Find and Update Contacts Moved from Matrix](https://support.perchwell.com/crmls/en/articles/18247278-find-and-update-contacts-moved-from-matrix) explains how to find your contacts and add a missing email address.
-- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/baldwin/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a contact from their profile.
+- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a contact from their profile.

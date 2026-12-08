@@ -1,0 +1,57 @@
+{
+  "tracker_id": "TRK-008",
+  "article_name": "Create and Manage Your Contacts in Perchwell",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18232928,
+      "title": "Create and Manage Your Contacts in Perchwell",
+      "intercom_updated_at": "2026-12-08T18:31:48Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:33.676Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/ad05e3b794774cfa87002dd1cf78a92d",
+          "published_as": "https://www.loom.com/embed/ad05e3b794774cfa87002dd1cf78a92d"
+        },
+        {
+          "position": "Create a contact on the Contacts page, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:fd0da47f-5404-4889-a3a4-9f05e8881a77",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922734/f58914c1c8a0887f28557757b750/upload_10765075471152457514.png"
+        },
+        {
+          "position": "Add, rename, reorder, or delete contact groups, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:dbcab6ac-a6c2-4b18-a528-c77929b87a5b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922756/4c645079aebf54e3d72621436306/upload_14048381148216115379.png"
+        },
+        {
+          "position": "Add, rename, reorder, or delete contact groups, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b19b0f29-5c5e-4029-95be-e91561293b0d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922776/429fd1ae4d747a31d43081b2f98a/upload_13983487926989491412.png"
+        },
+        {
+          "position": "Edit a contact's details, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6f1729aa-062c-4613-a742-e617ce15e42b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922801/ed625627a928c0f8daf24e219a85/upload_17754964809955571040.png"
+        },
+        {
+          "position": "Delete a contact, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:7dc24a3d-d9dd-45d7-a388-4426e061a3c9",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865922809/10d133206cbe4eff704fdc3d4c2d/upload_14107782469503139680.png"
+        }
+      ]
+    }
+  }
+}

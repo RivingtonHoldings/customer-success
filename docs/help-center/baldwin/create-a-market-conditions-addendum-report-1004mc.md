@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [17797980]
 collections: ["Reports"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-08-14T14:39:21Z
-updated_at: 2026-11-03T19:42:17Z
+updated_at: 2026-12-04T18:42:00Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-03T20:41:26Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Create a Market Conditions Addendum Report (1004MC)
@@ -30,7 +30,7 @@ Create a Market Conditions Addendum Report when you need 1004MC market metrics c
 
 Sample 1004MC Report:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571713/822ce9eb58c3039d97368e355717/upload_17184188245041476213.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571713/822ce9eb58c3039d97368e355717/upload_17184188245041476213.png?expires=1793740500&signature=f47e25c5dea6046be6ad255578c5b669e2860b72a0ba429ec6c86f8079be7d6e&req=dicvE8x5nIZeWvMW1HO4zesDdmhhVNqzX2Px2aq9%2BMcbJuzY%2F8X9od8SpTOK%0Ae%2FO6hBslepb1jrFGOLw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571713/822ce9eb58c3039d97368e355717/upload_17184188245041476213.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571713/822ce9eb58c3039d97368e355717/upload_17184188245041476213.png?expires=1796751900&signature=40879a095f6009ffec68bb90a4750e9e6cca021bb33bf6ccfcc14caf7896f107&req=dicvE8x5nIZeWvMW1HO4zesDdm1hVdu%2FX2Px2aq9%2BMflVi%2BVjzDqLthirflo%0A0fsrM8ekRFWmhwu5Xp4%3D%0A)
 
 # Create a 1004MC report from your search results
 
@@ -52,7 +52,7 @@ The Market Conditions Addendum Report supports up to 500 listings. If your searc
 
 Set up the Market Conditions Addendum Report on the Customize Report step of the report window. Selected Listings at the top shows how many listings the report includes.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571750/508b6f677551b17ff81b344542c8/upload_3637764378982514932.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571750/508b6f677551b17ff81b344542c8/upload_3637764378982514932.png?expires=1793740500&signature=9ee39283a41f259fdffd2ed2db255325eae47a8ff2aca30ae8e2d87eda637d13&req=dicvE8x5nIZaWfMW1HO4zThvVucuU8W0BZuzOtZzhdIqIQFA12KWV5Q2VpxP%0AGEmcWL5TsKlGNHHaQcw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571750/508b6f677551b17ff81b344542c8/upload_3637764378982514932.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785571750/508b6f677551b17ff81b344542c8/upload_3637764378982514932.png?expires=1796751900&signature=67d1678c64e48e63d2a098f0738c58b09dc46270c9ff7ae249c9bdef99e1c3a8&req=dicvE8x5nIZaWfMW1HO4zThvVuIuUsS4BZuzOtZzhdKzV5hYy4ZHgPrwuDr%2B%0ABn4igx4MCjIwze51qUE%3D%0A)
 
 ## Choose the 1004MC report orientation
 

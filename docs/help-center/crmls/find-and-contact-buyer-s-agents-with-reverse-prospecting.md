@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T19:39:32Z
-updated_at: 2026-11-05T00:33:42Z
+updated_at: 2026-12-08T19:10:47Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:12:39Z
 ---
 
 # Find and Contact Buyer's Agents with Reverse Prospecting
@@ -32,13 +32,13 @@ Open Reverse Prospecting for any of your listings to see which buyer's agents ha
 
 The listing's Reverse Prospecting page opens, with activity counts at the top and the matching saved searches below.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022760/9595c609f1a93bbdef084be88263/upload_8763470124226268633.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022760/9595c609f1a93bbdef084be88263/upload_8763470124226268633.png?expires=1793917800&signature=c47e47741901ae40986ada443d328d968cafc3b2d366c7c544d9d6c69979bd2b&req=dicvHsl8n4ZZWfMW1HO4zVEWywfuagpyyCtLFm4y%2FcPTP33i95kYvASrlWH5%0AWhJWHMr4nU0yp2BQmTw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022405/6eb4a57ff7261e746c3c0f372f2a/upload_4359958008177390998.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022405/6eb4a57ff7261e746c3c0f372f2a/upload_4359958008177390998.png?expires=1796759100&signature=c51bca142aff469a13724037ca096556b7a74035d3fd49740cc5072fc5f06868&req=dighEMl8n4VfXPMW1HO4zZsSu7GSQhflg%2B3Ye5C3iGwpLQZo56tke6MZ5%2Fse%0AJ2EM%0A)
 
 # Track activity on your listing in Reverse Prospecting
 
 Track activity on your listing with the counts at the top of its Reverse Prospecting page:
 - Saved Searches: The number of saved searches that match your listing.
-- Tagged: How many times your listing has been added to a Tag.
+- Added to Workspace: How many times your listing has been added to a Workspace.
 - Shared: How many times your listing has been shared.
 - Agent Views: How many buyer's agents have viewed your listing.
 - Client Views: How many times clients have viewed your listing.
@@ -51,7 +51,7 @@ The other columns show:
 - Listings in search: How many listings match the buyer's agent's saved search. A lower number means your listing is more relevant to their client's search criteria.
 - Modified: When the saved search was last changed.
 - Shared with client: When the buyer's agent shared your listing with their client. Two dashes mean they have not shared it.
-- Last Contacted: When you last emailed the buyer's agent from Reverse Prospecting. It reads Not contacted until you send an email.
+- Last Outreach: When you last emailed the buyer's agent from Reverse Prospecting. It reads Not contacted until you send an email.
 
 # Email buyer's agents from Reverse Prospecting
 
@@ -64,11 +64,11 @@ Email the buyer's agents behind matching saved searches from the saved searches 
 4. Edit the pre-filled message template in the Message field
 5. Click Send
 
-Perchwell sends your message as a regular email to each buyer's agent you selected. The Last Contacted column updates for those saved searches. To reach more than 10 buyer's agents, send another email
+Perchwell sends your message as a regular email to each buyer's agent you selected. The Last Outreach column updates for those saved searches. To reach more than 10 buyer's agents, send another email
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022805/a1f18cb505764fa2e9385e5ef249/upload_2979231088883801893.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022805/a1f18cb505764fa2e9385e5ef249/upload_2979231088883801893.png?expires=1793917800&signature=4614b88acea8ae51681193fe2446b2d711d0ef62b5b38ee95b9e47e2033f120f&req=dicvHsl8n4lfXPMW1HO4zS1MSi%2Fb7x2m7lD5gTLpkhlE5%2Bl0naxzUdlK%2BXeN%0AzeWCDgP8qZAQQJfWOcY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022461/67916d30e94730dbbee8adba7f00/upload_18133342865210996219.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022461/67916d30e94730dbbee8adba7f00/upload_18133342865210996219.png?expires=1796759100&signature=ead26de67e7ae6e700b033b92e403ba26e9b75c4394bf780a6d5c62bcbbfef8b&req=dighEMl8n4VZWPMW1HO4zWxCnIVNEjBdIzDDqZWcN12viGR%2Bay%2F3jYzB2tmH%0AOHPF%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022848/52cc19b005f07228c55d064e4be6/upload_5315815249762295944.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022848/52cc19b005f07228c55d064e4be6/upload_5315815249762295944.png?expires=1793917800&signature=06493040afb41c70f366bbb4fbe85e870d386c1ea4ac880fe0329be7b33862fc&req=dicvHsl8n4lbUfMW1HO4zdSPw5JOHPLXS41UnRGAEQz9UWhICVxzuOY9E9Zp%0AZiXi9mFhhC%2Btpi8vSyY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022500/4b391a3b0021be142271fddf79e8/upload_9873837364229891353.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022500/4b391a3b0021be142271fddf79e8/upload_9873837364229891353.png?expires=1796759100&signature=5f1d11e7d6300772a8a02cf42e8b031141da50e1e14f63b4d329583eda1ee8e6&req=dighEMl8n4RfWfMW1HO4zY%2FqAhpxf1XQZCjWYjvEchng0Suu1J5Dky6K6ss3%0A4%2F8y%0A)
 
 # Turn off Reverse Prospecting for a saved search or client
 
@@ -82,8 +82,8 @@ Turn off Reverse Prospecting for a saved search from the Edit Search window. Rev
 
 Listing agents no longer see the saved search in Reverse Prospecting. The saved search itself works the same way as before.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022877/784bd8f0e26bc5b329ffe3149527/upload_17479513421872461121.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022877/784bd8f0e26bc5b329ffe3149527/upload_17479513421872461121.png?expires=1793917800&signature=0eaf6ddc838ee3e3eb5eeea43c9558049ddf99e26bd2644f7bd1efe31a49f94c&req=dicvHsl8n4lYXvMW1HO4zTohCFLsZveYrpKfu5U%2B6x%2FehQ3TINr5Z6t1g6jl%0A%2FejijIfoCSOxU2tnNyI%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022535/b98efebff826701d0800230bda7c/upload_3190115731797921134.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022535/b98efebff826701d0800230bda7c/upload_3190115731797921134.png?expires=1796759100&signature=eff43003164ea7b3ac3a20d119d8444db98aeb00318e6a675c7b6369610a5523&req=dighEMl8n4RcXPMW1HO4zXLptM%2FtFVrwNB0ChUl2G9DuLb4rcnWe8BO72LSJ%0AkYL0%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022903/24de73a71eb5c23002291c664177/upload_10606165400767860134.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788022903/24de73a71eb5c23002291c664177/upload_10606165400767860134.png?expires=1793917800&signature=20eb9eaacb98ccb9e661591a3fef1e4150b2c5bb2bca6bc50887bc1caf9d6f93&req=dicvHsl8n4hfWvMW1HO4zU62nHy2lmAGnORBhq2n5%2Fa9mkFwfqjIctvNFZeI%0Af95elKtAcEJW6fmQ7wc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022566/26ea093650f641dbd18d3bb86ca8/upload_7494592318936006815.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2866022566/26ea093650f641dbd18d3bb86ca8/upload_7494592318936006815.png?expires=1796759100&signature=b4339f81c0959d1c67f99b3ec5cea49bc8accb12717dba2bb5db2e7a0ec785d0&req=dighEMl8n4RZX%2FMW1HO4zTf8SYL2TBm2ydGJaLguGG5FBPsitdqrkgfkGSfP%0Ajy7w%0A)
 
 To turn off Reverse Prospecting for every saved search tied to a client, turn off the Reverse Prospecting toggle on the client's Contact Details tab. [Contacts Page Overview](https://support.perchwell.com/crmls/en/articles/18232916-contacts-page-overview) explains how to open a contact's profile.

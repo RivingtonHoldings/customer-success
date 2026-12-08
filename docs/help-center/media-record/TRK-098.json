@@ -1,0 +1,50 @@
+{
+  "tracker_id": "TRK-098",
+  "article_name": "Share a Workspace with Clients",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233319,
+      "title": "Share a Workspace with Clients",
+      "intercom_updated_at": "2026-12-08T17:35:38Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:45.800Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/10b727426a3c4a8e9d585a3da1b3c610",
+          "published_as": "https://www.loom.com/embed/10b727426a3c4a8e9d585a3da1b3c610"
+        },
+        {
+          "position": "Image 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:f45be669-85e1-4d71-b402-9df976561963",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865792958/b22fb171f0ba47030433ad23c598/upload_15081181988896628490.png"
+        },
+        {
+          "position": "Image 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6ae0e2ba-2aac-4fa9-9e1c-2d3ef4450e2f",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865793000/580937631e00c5d4b68dbc10028a/upload_7208275040262875799.png"
+        },
+        {
+          "position": "Image 3",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:dbd6757d-e3d9-4acb-a1ca-b84455352bd5",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865793060/15be135373578bc67dfb43949daa/upload_16328191491071857581.png"
+        },
+        {
+          "position": "Image 4",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:d0265651-e752-49a0-ac7e-ac6e99da4856",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865793104/e7a67c0a05868d4bfe3a34a3d938/upload_8825620601083228244.png"
+        }
+      ]
+    }
+  }
+}

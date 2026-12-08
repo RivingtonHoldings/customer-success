@@ -10,12 +10,12 @@ collection: "What's New in Perchwell"
 collection_ids: [19652175]
 collections: ["What's New in Perchwell"]
 state: draft
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-10-02T14:23:15Z
-updated_at: 2026-10-02T14:23:15Z
+updated_at: 2026-12-04T18:42:04Z
 labels: []
 body_source: intercom-api
-synced_at: 2026-10-23T19:40:37Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # September Features

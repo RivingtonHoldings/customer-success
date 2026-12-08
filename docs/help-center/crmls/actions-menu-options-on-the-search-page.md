@@ -10,17 +10,19 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T21:49:14Z
-updated_at: 2026-11-05T00:07:40Z
+updated_at: 2026-12-08T17:56:45Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Actions Menu Options on the Search Page
 
 Use this article to select listings in your search results and choose an option from the Actions menu.
+
+[Embedded video](https://www.loom.com/embed/740e219513d44eb68d9d9bc451146c25)
 
 # Select listings and open the Actions menu on the Search page
 
@@ -32,16 +34,16 @@ Select listings on the Results tab of the Search page to access all options in t
 
 The count next to Actions shows how many listings are selected, such as 3 of 29. The column header checkbox selects only the listings on the page so far, and results load 30 at a time as you scroll.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299020/2b0d231623008d1db0b2571a44a4/upload_3381786699227796179.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299020/2b0d231623008d1db0b2571a44a4/upload_3381786699227796179.png?expires=1793917800&signature=e6e5075f2b0dbf343cf0b6d4d2463466650e324b1c16e38ab3c9b292b6ffbc1e&req=dicvHst3lIFdWfMW1HO4zXQI3Cnllb9rKDqlrkh%2FFtYylTL7SPPsb7SpIkTK%0ApPpYI%2FENI1XrQjBFEZg%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838077/96c66ffa58c5e9797b1d6603f486/upload_5330302910159528199.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838077/96c66ffa58c5e9797b1d6603f486/upload_5330302910159528199.png?expires=1796758200&signature=0a8b1460030877db70d5f8a1c35b81c40f3193580b1dad1a190edf0e87e36693&req=dighE8F9lYFYXvMW1HO4zUekFI47m6DgZDl4En4IBrvVpL7MBI53LNYpoUhN%0AQ8YGIMaeg%2FvexeweTzA%3D%0A)
 
 With no listings selected, only Export CSV is available. Choose at least one listing to turn on the other options.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299045/702a7626b5ab7102edf7632487e3/upload_1411580676669457528.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299045/702a7626b5ab7102edf7632487e3/upload_1411580676669457528.png?expires=1793917800&signature=eaffe236408aacdd2b8800aa2dd335d97a2eb3fdad1fe76dd791b40ad63466d8&req=dicvHst3lIFbXPMW1HO4zQfnhbN0Y5OhO7Jc%2FyTc1Rpj5cduLDz9d4lWJMDJ%0ACLRt4Y7rhh3KWJ%2FwjEg%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838125/26285cde0519f50be3ac87fdb0f9/upload_14756276602157843655.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838125/26285cde0519f50be3ac87fdb0f9/upload_14756276602157843655.png?expires=1796758200&signature=9cdfd62f766586fe1102ffa539f99559c50118ed2c77743965a86433936d680c&req=dighE8F9lYBdXPMW1HO4zfwn1M8jkxha7GeTm0QYIxWnCXW3RKLy%2FjKJfKmM%0AJDiV%2BiFWw80Few29mUs%3D%0A)
 
 # Share listings from the Actions menu
 
 Share selected listings with clients from the Actions menu:
-- Share: Opens the Share window to add the listings to a Tag, or share a public link by copying it, sending it by email or text, or posting it to Facebook, LinkedIn, or X.
+- Share: Opens the Share window to add the listings to a Workspace, or share a public link by copying it, sending it by email or text, or posting it to Facebook, LinkedIn, or X.
 - Share via Message: Opens a separate window to send the listings to a contact with a message. Invited clients receive them in Messages and by email, and contacts you have not invited by email only.
 - Share via Text: Opens the Text tab of the Share window to text the listings to a contact.
 
@@ -66,7 +68,7 @@ The Contact Agent window also includes these options:
 
 > **Tip:** Enter {listing} in the subject or message to include each listing's address in its email.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299065/ed81f9f8ef9d32473239279c0e80/upload_12828501587823894865.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788299065/ed81f9f8ef9d32473239279c0e80/upload_12828501587823894865.png?expires=1793917800&signature=eadf9031295d48c61f77e828deb474f197f62d3607b6173fc8c8d7c9706ae195&req=dicvHst3lIFZXPMW1HO4zVM6Sse2v7JNIyH9QQATYTcBdM4ywOYlzMfloaQ9%0ArbtD47VbPcDbTR6hHcs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838143/3c6391afc03ab1768498cd2e605c/upload_11847140734208320940.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865838143/3c6391afc03ab1768498cd2e605c/upload_11847140734208320940.png?expires=1796758200&signature=0767c2e82465ab9b9e66a50d6728c0836f92c094066c6e812789846d6d5c927a&req=dighE8F9lYBbWvMW1HO4zXtVEJdLmyfCwTUas%2BoezouakiKfU7iunst7beWP%0Af%2FencLL%2B67fka3j5Yxs%3D%0A)
 
 # Create reports, export, or print listings from the Actions menu
 
@@ -85,7 +87,7 @@ For more information:
 
 Select Schedule a Showing in the Actions menu to open the ShowingTime integration and schedule showings for the selected listings.
 
-[Schedule Showings for Listings](https://support.perchwell.com/baldwin/en/articles/16392791-schedule-showings-for-listings) shows how to book showing times with listing agents in a short video.
+Schedule Showings for Listings shows how to book showing times with listing agents in a short video.
 
 # Get driving directions to selected listings
 

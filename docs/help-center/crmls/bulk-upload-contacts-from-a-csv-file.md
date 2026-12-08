@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-11-04T19:26:48Z
-updated_at: 2026-11-19T20:44:08Z
+updated_at: 2026-12-04T18:42:10Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-19T20:44:43Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Bulk Upload Contacts from a CSV File
@@ -34,7 +34,7 @@ Members who joined Perchwell from a legacy platform may already have their conta
 
 To open the Bulk Upload window, click Upload in the upper right of the Contacts page. Bulk upload works in Perchwell in a web browser, not in the Perchwell mobile app.
 
-[![The Contacts page with the Upload button highlighted in the upper right.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992217/493ed20621797ab358e2c65b7430/upload_18389703819877904429.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992217/493ed20621797ab358e2c65b7430/upload_18389703819877904429.png?expires=1795122900&signature=e19434098084cbe10d9290a2e050c71d8331677c44e452679a3ccab3153a1389&req=dicvEcB3n4NeXvMW1HO4zf6icTCvjqILfgWdDb2JTLli7gZppZngfqxVh08E%0AvOn5%0A)
+[![The Contacts page with the Upload button highlighted in the upper right.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992217/493ed20621797ab358e2c65b7430/upload_18389703819877904429.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992217/493ed20621797ab358e2c65b7430/upload_18389703819877904429.png?expires=1796751900&signature=f928e449a43128d5c536e1d6c0a13e30f45fcc3bc13422d3e170921739a29239&req=dicvEcB3n4NeXvMW1HO4zf6icTOpiaELfgWdF7mPRYNwz4Nbp9OK%2BUtP3nih%0A12KFX6XUMoMHH1%2BrJ7Y%3D%0A)
 
 # Download and fill in the CSV template
 
@@ -48,7 +48,7 @@ Download the CSV template from the Bulk Upload window, then add your contacts to
 
 Your CSV file is ready to upload in the Bulk Upload window.
 
-[![The Bulk Upload window with the Download CSV Template button, the Upload .CSV file here area, and the Cancel and Upload buttons.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992261/97823c1e71920ac547df6a7ee72d/upload_8453483178607672024.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992261/97823c1e71920ac547df6a7ee72d/upload_8453483178607672024.png?expires=1795122900&signature=a417fc4191387a8ad0ac91946e92de6c5a144ed05793294a903c084c4ec2cd83&req=dicvEcB3n4NZWPMW1HO4zaQlvzW0%2BH8RAtzX3VZTNG5do5%2FoG4bRLDZw3Owa%0Axj%2B2%0A)
+[![The Bulk Upload window with the Download CSV Template button, the Upload .CSV file here area, and the Cancel and Upload buttons.](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992261/97823c1e71920ac547df6a7ee72d/upload_8453483178607672024.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787992261/97823c1e71920ac547df6a7ee72d/upload_8453483178607672024.png?expires=1796751900&signature=af01f8fe2481da94041ec77329e8ee6e9feb868ae4797ac1816af120f30b3630&req=dicvEcB3n4NZWPMW1HO4zaQlvzay%2F3wRAtzXx1JVPVSh17jdF3RqnKXiZ%2Bu9%0Ac41eXjep4t6I0CDFVaw%3D%0A)
 
 ## CSV template requirements for bulk upload
 

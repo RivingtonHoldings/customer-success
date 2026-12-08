@@ -10,12 +10,12 @@ collection: "Frequently Asked Questions"
 collection_ids: [16867037]
 collections: ["Frequently Asked Questions"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-05T17:03:02Z
-updated_at: 2026-11-05T17:49:19Z
+updated_at: 2026-12-08T18:50:21Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Search FAQ
@@ -28,7 +28,7 @@ Use this article to find quick answers to common questions about the Search page
 
 Search by school with the Elementary School, Middle School, and High School filters under Schools on the Filters tab.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232090/704b571e0499114205eeb8edd0d0/upload_11164379558927542575.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232090/704b571e0499114205eeb8edd0d0/upload_11164379558927542575.png?expires=1793917800&signature=379dde500a0eeb421c6a1a3bd38dfc94550938c286b9e48418e6823aff799838&req=dicuFst9n4FWWfMW1HO4zdYbrDOpkIKGof1vuktnyABaKaBP79oNABjahvwF%0AT3E2QrMSyGoQIdsJMx4%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966148/629f19841b709b43a3348fcee7a9/upload_17214609715969833959.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966148/629f19841b709b43a3348fcee7a9/upload_17214609715969833959.png?expires=1796758200&signature=4bcef1952c9f39b7e4b6dc5e8de571ed252fd5f37401367d77acb0f6ff6bc513&req=dighE8B4m4BbUfMW1HO4zSWNb9Il7v%2FyoXkPD4AOn0EpAXYyoazVVH4gDzW5%0AQ04YTy%2BMuUEQ5GgQ32I%3D%0A)
 
 ## How do I search for a specific street name?
 
@@ -38,11 +38,11 @@ Enter part of the street name in the Street name field under Location on the Fil
 
 Search by agent with the Agent filter under Listing Details on the Filters tab. To find the filter, enter Agent in the Search filters and values field.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232140/dab5af7f31300445b5ef053996ea/upload_6451867906794598476.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232140/dab5af7f31300445b5ef053996ea/upload_6451867906794598476.png?expires=1793917800&signature=08bfafb5a46ba82eb171c51f05cf25530151961ccfe616a76a79e891709de599&req=dicuFst9n4BbWfMW1HO4zajT5ZogdYPJnPxiiGkVbTMao7ciPFfsu7qxfGNg%0AB0YmPpJdIUfJhv%2FuiHw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966180/d6ae06da048e61c61a1f580ef476/upload_14037477063098501830.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966180/d6ae06da048e61c61a1f580ef476/upload_14037477063098501830.png?expires=1796758200&signature=3e1aa97254cc29dde5e7d2d0c6694483dd90e17dc75b6d1b1b980321d57b3bde&req=dighE8B4m4BXWfMW1HO4zfdVdnAVY6NDbv8R1fu0Zs0d5oYBy8KqzrAoCsGz%0AymbKOTUvpIcH9%2Bsm47Y%3D%0A)
 
 Enter the agent's name, then select Listing, Buy-side, or both to choose which side of the transaction the agent represented.
 
-[![image](https://downloads.intercomcdn.com/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png)](https://downloads.intercomcdn.com/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png?expires=1793917800&signature=574d8f36b21c1579662a24156962cf6ecc6ed98664bc5944adbfc7933f6ca78d&req=dicvFM1%2Bm4VfWPMW1HO4zYDlIAdxylILcx4B8QCvUkL%2FBWNS0ekuJA%2FfXUk2%0AK5hDDim2M09kT6YD8ek%3D%0A)
+[![image](https://downloads.intercomcdn.com/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png)](https://downloads.intercomcdn.com/i/o/trq7czv5/2782406401/fa51c4c37357e5b70881a90ec9d2/Screenshot+2026-11-02+at+9_49_01%E2%80%AFAM.png?expires=1796758200&signature=f8bd5ea558056cfbb57d12d0e263edd1cc0a24b50be4aa3e892d9c578ec77b2f&req=dicvFM1%2Bm4VfWPMW1HO4zYDlIAJ%2Fzl0Bcx4B8QCvUkJV9xfaA7WzwWbbCSYw%0AjmSLr14bVAYesBf9fVw%3D%0A)
 
 ## How do I search for acreage?
 
@@ -59,7 +59,7 @@ Yes. Enter the neighborhood or subdivision name in the Community filter on the F
 Search for waterfront properties under the Exterior filter.
 Select the Waterfront features dropdown to see a list of available waterfront properties.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232170/cb892577cc90f0776fd2058db678/upload_8521803595364745405.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232170/cb892577cc90f0776fd2058db678/upload_8521803595364745405.png?expires=1793917800&signature=835dbc31a6639a654a566b76dc051fd852783c755e65e70b73291c100580a7b7&req=dicuFst9n4BYWfMW1HO4zVAY3j%2FKzlT4rUEMIO9IYrnMnkxiJcq68S6jDxib%0A74CrPr6FyUYy8mkvPCQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966201/37bb53616375a7a33c6129b009fb/upload_4488159710134475506.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966201/37bb53616375a7a33c6129b009fb/upload_4488159710134475506.png?expires=1796758200&signature=760828a23916a2bf75b57888741ffdfba88660a53980d6b461d098d28b753885&req=dighE8B4m4NfWPMW1HO4zcgQFjjF9soenzhXtoiZKuXKqiGVsOqxaq3bbUn0%0AlNCU8JNtXlosZZmkm7s%3D%0A)
 
 ## How do I search for listings with an open house?
 
@@ -120,7 +120,7 @@ Hidden listings stay hidden after you leave the search only if you save the sear
 
 [Search Page Overview](https://support.perchwell.com/crmls/en/articles/18234118-search-page-overview) explains how Keep and Hide work.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232197/65ea2b9c4c6aecb5f025e083b701/upload_11717545335053616881.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232197/65ea2b9c4c6aecb5f025e083b701/upload_11717545335053616881.png?expires=1793917800&signature=629aa94676ec9bae633d92f5484bafc942e43c3998cc9819149c055a66fd53fe&req=dicuFst9n4BWXvMW1HO4ze9Fh4%2B0ugSv1bRjhyBIvfFupaToc5A9FUJmZWgd%0AXj9u16%2Fp336Lwhe%2BmAM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966220/d213a12bda110200fc1ee29015b5/upload_11821483250414238762.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966220/d213a12bda110200fc1ee29015b5/upload_11821483250414238762.png?expires=1796758200&signature=2ac371f33b528b0557001ef1879a26b074fd1db0df331eb94e88423c13cacbdb&req=dighE8B4m4NdWfMW1HO4zc0G25nnhtjDwv%2BVpv8o%2BtUKLp%2FbmA%2B7bv3DtSE4%0AWZ5zfWsgsdWTr51fA5I%3D%0A)
 
 ## Can I run multiple searches at the same time?
 
@@ -132,17 +132,17 @@ To return to a search later, save it. [Manage Your Saved Searches](https://suppo
 
 Driving Directions in the Actions menu is greyed out when your browser is not sharing your location with Perchwell. Turn on location access for Perchwell in your browser settings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232410/0f29ff3887eca17e50183f943f05/upload_10682517623993426106.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790232410/0f29ff3887eca17e50183f943f05/upload_10682517623993426106.png?expires=1793917800&signature=fef65449652bbac3359fb5b9b30daf428a312a0955682e339661761d667f5871&req=dicuFst9n4VeWfMW1HO4zR%2BxE7qqRwTUWOoFKnDp5GktCbbryxZ6jBDC4c6F%0A6vXz6TjqvQMpOLRunME%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966342/841d6e1629de5d8c1c1c39463e1e/upload_12818213041536267162.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865966342/841d6e1629de5d8c1c1c39463e1e/upload_12818213041536267162.png?expires=1796758200&signature=a2842437c577fede1e44c597fb69edf5375efee1bcaecc547c596fcc40cf14db&req=dighE8B4m4JbW%2FMW1HO4zf%2FH7Sc0Ig3ngik3LdBG5GdZBXA%2F%2FnYu9AFFfZ%2Fz%0A1Q1iM4jTrkt4fqK3W7I%3D%0A)
 
 # Sharing and exporting questions
 
 ## Is a public link the only way to send multiple listings at once?
 
 No. Select the listings in your search results, click Actions, then select one of these options:
-- Share: Email or text the listings, copy a public link, or add the listings to a Tag.
+- Share: Email or text the listings, copy a public link, or add the listings to a Workspace.
 - Share via Message: Send the listings to a contact. Invited clients receive them in Messages and by email. Contacts who have not been invited receive them by email only.
 - Share via Text: Text the listings to a contact directly.
-- Share via Tag: Add listings to a client tag.
+- Share via Workspace: Add listings to a client workspace.
 
 [Share Listings with Clients from Search](https://support.perchwell.com/crmls/en/articles/18234131-share-listings-with-clients-from-search) explains each sharing option step by step.
 

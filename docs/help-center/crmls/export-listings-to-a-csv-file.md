@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:43:06Z
-updated_at: 2026-11-05T00:08:20Z
+updated_at: 2026-12-04T18:42:28Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Export Listings to a CSV File
@@ -35,7 +35,7 @@ Export selected listings, or every listing in your search results, to a CSV file
 
 The CSV file downloads to your computer with the listings you selected, or every listing in your search results if none were selected. Open the downloaded file in your spreadsheet app, such as Microsoft Excel or Apple Numbers.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283233/88cc7f45ee31c662c2ac5ea76248/upload_8865594444766171123.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283233/88cc7f45ee31c662c2ac5ea76248/upload_8865594444766171123.png?expires=1793917800&signature=9f417d4e1ed5e4f108d724812fb452c7b43074d0d7c934706537d820eef6bdde&req=dicvHst2noNcWvMW1HO4zbp2WlL2AnJknSTmEjLUwma3iwTpz5OCK4Gv2m77%0AnhcmXyPaN6EVxv87DVs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283233/88cc7f45ee31c662c2ac5ea76248/upload_8865594444766171123.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283233/88cc7f45ee31c662c2ac5ea76248/upload_8865594444766171123.png?expires=1796751900&signature=a0ae64627a59a6271fc936ba7322efcd80b9d58f98fa359eac2fba04c65646f4&req=dicvHst2noNcWvMW1HO4zbp2Wlf4BnRlnSTmEjLUwmb477VKxMIlscinj95G%0A%2BPeqvVw4KBSnlD7dsDY%3D%0A)
 
 # Choose Quick export or an export template
 
@@ -44,7 +44,7 @@ Select Quick export or a template in the Export window to choose which fields ap
 - MLS Template: Includes the export fields set by your MLS and is marked Master. To customize it, copy the template and edit your copy.
 - Your export templates: Select a template you created to export its saved fields and field order.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283262/1753756aff9001dd4caeca034882/upload_9925398652612888877.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283262/1753756aff9001dd4caeca034882/upload_9925398652612888877.png?expires=1793917800&signature=9d18ee6b7569ad8f9c2bfed0080edcb01447382ad9abc238bd0feba79ae62b10&req=dicvHst2noNZW%2FMW1HO4zSd6a44cqOkL0Wm43JK%2FI11pvETIiHg3i5olNXON%0AV5RiEfFQdEy8qbPg8Sc%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283262/1753756aff9001dd4caeca034882/upload_9925398652612888877.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788283262/1753756aff9001dd4caeca034882/upload_9925398652612888877.png?expires=1796751900&signature=3f0d096a6d04267462706c3b8612fde7e1b1607476c6f38c7d64233de7f8d384&req=dicvHst2noNZW%2FMW1HO4zSd6a4sSrO8K0Wm43JK%2FI11XdcZzhwKCMRid2qid%0APtObwFH9CtFVg%2BRcVGA%3D%0A)
 
 # Create an export template
 

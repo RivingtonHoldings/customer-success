@@ -10,12 +10,12 @@ collection: "Frequently Asked Questions"
 collection_ids: [16867037]
 collections: ["Frequently Asked Questions"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T22:56:40Z
-updated_at: 2026-11-05T17:56:28Z
+updated_at: 2026-12-04T18:42:40Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Dashboard FAQ
@@ -46,7 +46,7 @@ Off-market activity in a Hot Sheet counts listings that moved to an off-market s
 
 For status definitions, see [What Each Listing Status Means](https://support.perchwell.com/crmls/en/articles/18247070-what-each-listing-status-means).
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788408217/9ee40689c270af9c1e1deeeb799a/upload_7264712032443493689.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788408217/9ee40689c270af9c1e1deeeb799a/upload_7264712032443493689.png?expires=1793917800&signature=4f034df60ad15c3bd43c5f89aa55954a6e3ec6bdff31e9da49d211730eb4f899&req=dicvHs1%2BlYNeXvMW1HO4zYQXZuqZsZRWcHU2h6nXkM%2B5W%2FJmr30y6kd5DFuf%0A7aJTu4U0QWJs0CuozjM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788408217/9ee40689c270af9c1e1deeeb799a/upload_7264712032443493689.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788408217/9ee40689c270af9c1e1deeeb799a/upload_7264712032443493689.png?expires=1796751900&signature=acd55ad243ba8996d217fbdf0380d79ea5b5e63b5dd40eefdd0a8e34abd25fb3&req=dicvHs1%2BlYNeXvMW1HO4zYQXZu%2BXtZJXcHU2h6nXkM%2BDynMyj6YOQz4h41mB%0AvenrW7vmoxdJNFQbJrQ%3D%0A)
 
 # Can I view the Dashboard and Hot Sheets in the Perchwell mobile app?
 

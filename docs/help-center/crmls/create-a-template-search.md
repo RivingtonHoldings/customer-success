@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:38:06Z
-updated_at: 2026-11-05T00:09:06Z
+updated_at: 2026-12-04T18:42:27Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Create a Template Search
@@ -58,7 +58,7 @@ Set any saved search as your Template Search from the My Searches window.
 
 The star turns green, and new searches start with the settings saved in your Template Search.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273174/b70d2395a4df46130a54693635da/upload_9001174875867456155.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273174/b70d2395a4df46130a54693635da/upload_9001174875867456155.png?expires=1793917800&signature=82b8bfcc344a6afeed9ff0e7f69b55a5de392e1ee53544a68dc43566c2c46495&req=dicvHst5noBYXfMW1HO4zf8UfgQI0MgNoh6UzBdLYMnkoInjT7z2dKyh4h47%0Ahe6YU7SPiP1qe1xFv%2Bk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273174/b70d2395a4df46130a54693635da/upload_9001174875867456155.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273174/b70d2395a4df46130a54693635da/upload_9001174875867456155.png?expires=1796751900&signature=1d7f0f422528a54e17576424ee8091f1ec23a3aeb11421111efbe43257b6b747&req=dicvHst5noBYXfMW1HO4zf8UfgEG1M4Moh6UzBdLYMl1NpT5DBMgFI%2Fm0g0G%0AhJ8etb%2FO4BwvZVywfU0%3D%0A)
 
 Only one saved search can be your Template Search at a time. Click the star next to another saved search to make it your Template Search instead.
 
@@ -74,7 +74,7 @@ The new search opens with the settings saved in your Template Search. Changing o
 
 To save the new search, click Save, enter a name in the New Search window, then click Save. An orange dot on the Save button indicates unsaved changes.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273186/9a67350d3ae76fa6c6d23a3f46e4/upload_8590267555458531878.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273186/9a67350d3ae76fa6c6d23a3f46e4/upload_8590267555458531878.png?expires=1793917800&signature=e760a7400a7a6b384a646a351cea8e3e03f4eb3f624451d73b262dd9348193ad&req=dicvHst5noBXX%2FMW1HO4zZPZq2mlZBkJW78AJOl0QSc1S64XzNBvRTy5MzlK%0A1aItXZcVIoHOq%2FVTxHM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273186/9a67350d3ae76fa6c6d23a3f46e4/upload_8590267555458531878.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273186/9a67350d3ae76fa6c6d23a3f46e4/upload_8590267555458531878.png?expires=1796751900&signature=30944039c1f16580ffdc735ab9ae2e66d795aa2197798a5f5cc67280a9142a66&req=dicvHst5noBXX%2FMW1HO4zZPZq2yrYB8IW78AJOl0QScjNpm%2BswuvI9NUpeSZ%0AOKEEVsXl3rkCU4wwhpo%3D%0A)
 
 # Change or turn off your Template Search
 
@@ -93,7 +93,7 @@ Open your Template Search and change the settings you want new searches to start
 
 New searches start with the updated Template Search settings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273220/9ee59f9e39d0a6615002398542c9/upload_3002700914298676949.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273220/9ee59f9e39d0a6615002398542c9/upload_3002700914298676949.png?expires=1793917800&signature=742eab7facfc8daedaae61ad3cd9af3a3a32e05c20f2871086df8e5fbf641b0f&req=dicvHst5noNdWfMW1HO4zXTpDkz3gR6h%2FAOLzxj3Vhu3y2fjhJWrQ5aktEXw%0AhNXqS9Pf3gUdxKgbCfk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273220/9ee59f9e39d0a6615002398542c9/upload_3002700914298676949.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788273220/9ee59f9e39d0a6615002398542c9/upload_3002700914298676949.png?expires=1796751900&signature=a6d1c6e38789c83ea54be045cfd57da6e9220ade4ca8e9e61470ee9aa6af9fe5&req=dicvHst5noNdWfMW1HO4zXTpDkn5hRig%2FAOLzxj3VhtmvUwAuSQVMJJJgmzs%0AKlCyyqcDGSlLeV9Eg5Y%3D%0A)
 
 ## Turn off your Template Search
 

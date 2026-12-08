@@ -10,12 +10,12 @@ collection: "Mobile"
 collection_ids: [19802008]
 collections: ["Mobile"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T22:22:30Z
-updated_at: 2026-11-05T01:31:46Z
+updated_at: 2026-12-08T18:40:45Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Message Clients in the Perchwell Mobile App
@@ -37,7 +37,7 @@ Start from where you are viewing the listing:
 
 The listings are sent to the client in Messages.
 
-To share listings saved to a Tag, open the Tag and view its listings first. [Tags in the Perchwell Mobile App](https://support.perchwell.com/crmls/en/articles/18234456-tags-in-the-perchwell-mobile-app) explains how.
+To share listings saved to a Workspace, open the Workspace and view its listings first. [Workspaces in the Perchwell Mobile App](https://support.perchwell.com/crmls/en/articles/18234456-workspaces-in-the-perchwell-mobile-app) explains how.
 
 # Invite a client before messaging them
 
@@ -59,7 +59,7 @@ The conversation opens with your message. To start from a contact instead, tap M
 
 To continue a conversation, tap the client's name on the Messages tab. The General tab shows your messages and shared listings, with the time each message was sent.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788348153/59a5411b3a705995dd9c2dddf66e/upload_11658210032793816857.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788348153/59a5411b3a705995dd9c2dddf66e/upload_11658210032793816857.png?expires=1793917800&signature=73f73a4ed54e2b115a25bbf0ad2c9d64cbe5df59f2b1e8c2ed2db79f757cf597&req=dicvHsp6lYBaWvMW1HO4zU0WyL9gQRcR5d3ebrpKBW0DSgb%2FK3TtORUlw0z9%0ARP4WMwFR%2B9VKhsvL%2F5U%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865946112/1649d5f0749d85ce776a620f50fa/upload_1857230878889936394.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865946112/1649d5f0749d85ce776a620f50fa/upload_1857230878889936394.png?expires=1796758200&signature=e0184c8979ba044c58b98a514fa18b531584ee5b43a6d67210f48bd7317378a3&req=dighE8B6m4BeW%2FMW1HO4zeFhL8al9N1eBmm5SftSFu2PZqCH17%2FyDvfeN0T9%0AVM7XiRWfGp7dXz%2FuLVg%3D%0A)
 
 Members who came from a legacy platform may know Messages as part of the Collaboration Center.
 

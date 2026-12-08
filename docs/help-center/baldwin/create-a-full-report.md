@@ -3,19 +3,19 @@ intercom_id: "12816757"
 content_id: "14457971"
 title: "Create a Full Report"
 description: "Print a Full Report from a listing or create one from your search results, choose the agent or client version, and share it."
-url: "http://support.perchwell.com/en/articles/12816757-create-a-full-report"
+url: "https://support.perchwell.com/en/articles/12816757-create-a-full-report"
 help_center: baldwin
 help_center_id: 4755399
 collection: "Reports"
 collection_ids: [17797980]
 collections: ["Reports"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2025-11-12T03:48:00Z
-updated_at: 2026-11-04T18:01:58Z
+updated_at: 2026-12-04T18:41:49Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T18:42:27Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Create a Full Report
@@ -37,7 +37,7 @@ For a one-page summary with a QR code, see [Create a One Page Report](http://sup
 ​
 Sample Full Report:
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184932/c339862f4e2586b30f287109ddf3/upload_16599639083568326267.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184932/c339862f4e2586b30f287109ddf3/upload_16599639083568326267.png?expires=1793819700&signature=2596745235b47e062735c3cf64fd15dbd5aa73d765cada69ac12338f0e554dfc&req=dicvEMh2mYhcW%2FMW1HO4zUy7tKfu3YXGJkVDE2n0MSGYJ9f30u%2F2HlxRoOEu%0AQbZwefw7MBA1TJhdHhg%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184957/a4c838cbea6b9732c7ed5cac8615/upload_9459903367789582905.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184957/a4c838cbea6b9732c7ed5cac8615/upload_9459903367789582905.png?expires=1793819700&signature=81216035f4a8323db54375df0a4164d7740421a28dad847f4a16a6291be89b71&req=dicvEMh2mYhaXvMW1HO4zQ6%2FKyC9E%2F9CpL5fYKMN8QdwlPF9S2IFRIblJlnl%0Ax4WrLanPwxYKtsI74RI%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184979/cc4cc6b84e4544356d707f96c2c3/upload_17215759072197666630.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184979/cc4cc6b84e4544356d707f96c2c3/upload_17215759072197666630.png?expires=1793819700&signature=8aab0c677a5f0d25fd5dcf9f97b3c5eba7cfb80eb8db4d8ddc2152b984d5aaab&req=dicvEMh2mYhYUPMW1HO4zRvJPK%2BaTRRt%2Bp6o391iqcEICWBZ3AneX6%2FK9Z9N%0A0KE2Av79H43%2FwNHiiBk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184932/c339862f4e2586b30f287109ddf3/upload_16599639083568326267.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184932/c339862f4e2586b30f287109ddf3/upload_16599639083568326267.png?expires=1796751900&signature=df501a9f5c1a5d0308c0ebce10856ed7d8081761836b2693a1ece9e18273359d&req=dicvEMh2mYhcW%2FMW1HO4zUy7tKLh2Y3IJkVDE2n0MSF2f9N%2B7cqZ4jxdPxQh%0AfzzZ7f53VCp1pA5y2ew%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184957/a4c838cbea6b9732c7ed5cac8615/upload_9459903367789582905.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184957/a4c838cbea6b9732c7ed5cac8615/upload_9459903367789582905.png?expires=1796751900&signature=5d47c7d3f521b70052c4ed5b75573b3233832cafe097747ea59a1d0fe673089a&req=dicvEMh2mYhaXvMW1HO4zQ6%2FKyWyF%2FdMpL5fYKMN8QfyxBUdFCRuc%2BIUwat3%0AJoFrkzICYaZydqEP7lc%3D%0A)[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184979/cc4cc6b84e4544356d707f96c2c3/upload_17215759072197666630.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786184979/cc4cc6b84e4544356d707f96c2c3/upload_17215759072197666630.png?expires=1796751900&signature=700abb61bd3bae2604e8d286c1d7c11579eaa560570eec7a91594bd0746315d0&req=dicvEMh2mYhYUPMW1HO4zRvJPKqVSRxj%2Bp6o391iqcEx0sb5X%2FLtZk972rrY%0A42KGHz97K4TlFSs9En4%3D%0A)
 
 # Print a Full Report from a Listing Detail Page
 
@@ -53,7 +53,7 @@ Print a Full Report for one listing from its Listing Detail Page.
 
 The Full Report opens in a print preview window, where you print it or save it as a PDF (Portable Document Format) file. Any section you collapsed on the Listing Detail Page is also collapsed in the Full Report.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185001/880fef9cd737e325dbb1ffc80955/upload_7937491893603415272.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185001/880fef9cd737e325dbb1ffc80955/upload_7937491893603415272.png?expires=1793819700&signature=501403e773cb5f85e26d07a214910c51a9998d2bcc169c9a8651076998be72ac&req=dicvEMh2mIFfWPMW1HO4zd7Rj%2Bev%2Fd2Ja7VTqhhcbX%2Bh7XWY1IdCTaTS1Mx2%0Apie9ttP1wV0RbTAT6CU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185001/880fef9cd737e325dbb1ffc80955/upload_7937491893603415272.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185001/880fef9cd737e325dbb1ffc80955/upload_7937491893603415272.png?expires=1796751900&signature=2dcdd5596e02e5764ed5b1db97fb917ac9c1ffdf7c4fabc46c61055382d73d6f&req=dicvEMh2mIFfWPMW1HO4zd7Rj%2BKg%2BdWHa7VTqhhcbX%2BsqsrVV0CfWfE4WvIC%0AG8hB6Yn85afdVZK2rBc%3D%0A)
 
 # Create a Full Report from your search results
 
@@ -68,7 +68,7 @@ Create a Full Report for one or more listings from the Search page.
 
 The report window moves to the Customize Report step with your selected listings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185027/0a412023c88a42ee40eeed4424e8/upload_12083026521108955742.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185027/0a412023c88a42ee40eeed4424e8/upload_12083026521108955742.png?expires=1793819700&signature=f70953e6dd73a913f0c53a32cce82aa518031a005c2a4491b02f5e3336dd674e&req=dicvEMh2mIFdXvMW1HO4zRDiFp9FaEY3wYNj56nbaSHY9ZOLTNVAGybAwqOm%0A0989olB6fmkKVIWbj7c%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185027/0a412023c88a42ee40eeed4424e8/upload_12083026521108955742.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185027/0a412023c88a42ee40eeed4424e8/upload_12083026521108955742.png?expires=1796751900&signature=725fa165965b7367d7bf9fda7e762f97f098fff4c90423b7b2e1da115bd2d19d&req=dicvEMh2mIFdXvMW1HO4zRDiFppKbE45wYNj56nbaSE2x6HK%2FxcSd%2BgAQJA3%0AHaTnaAQogaonfQ04VRk%3D%0A)
 
 # Choose the agent or client version of the Full Report
 
@@ -79,7 +79,7 @@ Choose who the Full Report is for in the Print report window or on the Customize
 
 Include Listing History adds the listing's History section to the Full Report, which means status and price changes print with the listing. Include Listing History is selected by default.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185047/6600d8d5b9b67f5da17b0341ea8b/upload_1433753377522353348.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185047/6600d8d5b9b67f5da17b0341ea8b/upload_1433753377522353348.png?expires=1793819700&signature=638fb4af8229381e815f81cc97b2ac77923bc8063dede7057ae3191215cbdd40&req=dicvEMh2mIFbXvMW1HO4zX%2BSPbpYuYt8AGcAcnEqV1kN5SkIuamhg8ZBUODi%0Asawg43LQrlblV5TfpWo%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185047/6600d8d5b9b67f5da17b0341ea8b/upload_1433753377522353348.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185047/6600d8d5b9b67f5da17b0341ea8b/upload_1433753377522353348.png?expires=1796751900&signature=3c51dc0d66db343084848b72e2cdca330585bbed203187c071e96bd785e7775f&req=dicvEMh2mIFbXvMW1HO4zX%2BSPb9XvYNyAGcAcnEqV1ml%2Byq0S7CKYwcR30UD%0AJtU37%2B4dCLhQL1CpSko%3D%0A)
 
 # Reorder or remove listings in the Full Report
 
@@ -131,4 +131,4 @@ Open your Report library to find saved Full Reports.
 
 Your Report library opens with your saved reports, including Full Reports printed from a Listing Detail Page. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185075/d8d53610b928d65d2b57e1666c72/upload_7866291879402032807.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185075/d8d53610b928d65d2b57e1666c72/upload_7866291879402032807.png?expires=1793819700&signature=ce7f18700d5f846122f36bb5c0449191ce7f29b8c09d3b2cbdababbc09550bcf&req=dicvEMh2mIFYXPMW1HO4zeq7sstdsK7p%2FsR%2FqLXyVdai9a3xB5u7HOk%2BiM%2F6%0ASbrZVDzECabmYZYQYA0%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185075/d8d53610b928d65d2b57e1666c72/upload_7866291879402032807.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2786185075/d8d53610b928d65d2b57e1666c72/upload_7866291879402032807.png?expires=1796751900&signature=6a0e8529754e584d506e00a8c4bc0f46a7030ae19756011e7ba70c85061eb9bf&req=dicvEMh2mIFYXPMW1HO4zeq7ss5StKbn%2FsR%2FqLXyVdZVVkW8K2uzQLD%2FSrzm%0AVp848zM3YTuo3t96%2FRE%3D%0A)

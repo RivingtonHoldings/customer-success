@@ -10,12 +10,12 @@ collection: "Listing Maintenance / FAQs"
 collection_ids: [19642616]
 collections: ["Listing Maintenance / FAQs"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-05-21T02:50:33Z
-updated_at: 2026-11-03T17:51:49Z
+updated_at: 2026-12-04T18:41:54Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-03T20:41:26Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Listing Detail Page FAQ
@@ -28,7 +28,7 @@ The Listing Detail Page shows HOA fees both ways. At the top of the page, the fe
 
 The two numbers look different when the HOA fee is not charged every month. For example, a fee of $355 charged once a year shows as $355 in the Overview section. The top of the page spreads that same fee across 12 months and shows it as $30/mo.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785310924/324ae4795a9909b78d44c9adba1f/upload_10873738674474344275.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785310924/324ae4795a9909b78d44c9adba1f/upload_10873738674474344275.png?expires=1793740500&signature=0b60a8daaface13945732a8ee20d5a7f7f349638a7682a4fd35db42c02660fd5&req=dicvE8p%2FnYhdXfMW1HO4zT8kA2WRZMs0WX%2B2mcvtrN0WrkEfbkeOdYXUMnlc%0ASFPoMrO6OsAyfNpFhAs%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785310924/324ae4795a9909b78d44c9adba1f/upload_10873738674474344275.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785310924/324ae4795a9909b78d44c9adba1f/upload_10873738674474344275.png?expires=1796751900&signature=9c993e3d059e63bcc5c26392a339ef13fe50fa261c3dbf80f2fa287a76c52a82&req=dicvE8p%2FnYhdXfMW1HO4zT8kA2CRZco4WX%2B2mcvtrN2TGMGP5xjymav%2FLDxz%0ACffZ3UaQ%2BDCsd52CtRY%3D%0A)
 
 # Where does the QR code on a One Page Report take someone?
 

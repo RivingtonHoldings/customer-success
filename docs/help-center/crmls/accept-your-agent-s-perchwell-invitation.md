@@ -10,12 +10,12 @@ collection: "Client Experience"
 collection_ids: [19802003]
 collections: ["Client Experience"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T17:53:30Z
-updated_at: 2026-11-05T01:28:37Z
+updated_at: 2026-12-04T18:42:06Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Accept Your Agent's Perchwell Invitation
@@ -30,7 +30,7 @@ Look in your inbox for your Perchwell invitation email, with the subject Start y
 
 If the Perchwell invitation is not in your inbox, check your Promotions, Spam, or Junk folders. If you still cannot find it, ask your agent to resend it.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750260/81169d316850ab7a7cb152fa2bb1/upload_298311338424558913.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750260/81169d316850ab7a7cb152fa2bb1/upload_298311338424558913.png?expires=1793917800&signature=968aa5b00710690ae267af6dc8870ba7badfaf0983a660e45ab54c41f4fd7d13&req=dicvEc57nYNZWfMW1HO4zYG%2BLPZ01KfGq7OxrxsnQcVD1CZzfCokWyWeP9FC%0AioTqvgJ%2FO2VZ%2BWXDFAE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750260/81169d316850ab7a7cb152fa2bb1/upload_298311338424558913.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750260/81169d316850ab7a7cb152fa2bb1/upload_298311338424558913.png?expires=1796751900&signature=1285c7295c9d891ac4462a999ae78c49410038c526a383abe69590a2ec58f3f0&req=dicvEc57nYNZWfMW1HO4zYG%2BLPN60KHHq7OxrxsnQcXkXSCg7fNHHhHV0y9N%0A88RnclEwCioQiqgKe5U%3D%0A)
 
 # Accept the invitation and create your Perchwell password
 
@@ -49,7 +49,7 @@ Accept your agent's invitation and create your Perchwell password from the email
 
 Your Perchwell client account is active.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750299/9f8d5831f45db5ac93bf25ba7df4/upload_18181028255150799403.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750299/9f8d5831f45db5ac93bf25ba7df4/upload_18181028255150799403.png?expires=1793917800&signature=3948bd62e7f6cfba013548aa6a5dae82093c8b6315ce3313485b8824083d8f8f&req=dicvEc57nYNWUPMW1HO4zfeMyo1Za60ZVJt%2F%2FnEBMdmUVUxNNRX%2Fk4dyxj2C%0AmWRt6fgjd18zhEWI910%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750299/9f8d5831f45db5ac93bf25ba7df4/upload_18181028255150799403.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750299/9f8d5831f45db5ac93bf25ba7df4/upload_18181028255150799403.png?expires=1796751900&signature=c6087cd06dc19924fca16e476b447c84202da0c5cfe890ec3945ab34f6da7cb8&req=dicvEc57nYNWUPMW1HO4zfeMyohXb6sYVJt%2F%2FnEBMdmd%2BlGxyCDkQ3nGMncB%0AeHfHlZVXfjplgTOsP7U%3D%0A)
 
 # Sign in to Perchwell on a computer
 

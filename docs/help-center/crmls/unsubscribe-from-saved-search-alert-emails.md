@@ -10,12 +10,12 @@ collection: "Client Collaboration"
 collection_ids: [16866981]
 collections: ["Client Collaboration"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T19:31:56Z
-updated_at: 2026-11-05T00:32:22Z
+updated_at: 2026-12-08T18:40:28Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Unsubscribe from Saved Search Alert Emails
@@ -35,9 +35,9 @@ Unsubscribe from saved search alert emails with the link at the bottom of any al
 
 Perchwell stops sending saved search alert emails from your agent for all of your saved searches, not only the search named in that email.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788004916/3f02552c1f6bb80a08eee9c5604b/upload_4068343745442004037.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788004916/3f02552c1f6bb80a08eee9c5604b/upload_4068343745442004037.png?expires=1793917800&signature=51d23210105f3ed3f8989a2cef4294ec64353e57ca051f1653dcafab94b55085&req=dicvHsl%2BmYheX%2FMW1HO4zU62%2FpoeT6liARc7l%2Fa5W6hVC%2FKfcxUNy2UDZl9I%0ASfb1QEYAH5gX3xMb0bY%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945335/f750861eb9f1f6c6c12c87249862/upload_5512225712895454700.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945335/f750861eb9f1f6c6c12c87249862/upload_5512225712895454700.png?expires=1796758200&signature=c479325c3f8ef63b074c1e2ebbb434de758785c38ab89cec311e9c670a46a64e&req=dighE8B6mIJcXPMW1HO4zZDG1J3UG1XT%2Fi%2FsEhkyH7p3v8huee928vZUa%2BAz%0An24u7HCpBX53ryXbwnI%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788004974/68dc0e72786c872695799fa83d38/upload_14435209904994913928.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788004974/68dc0e72786c872695799fa83d38/upload_14435209904994913928.png?expires=1793917800&signature=bd97ec395b7a867788853c92f5fb89a36cba960e7c1d67808396a0d924bf8e70&req=dicvHsl%2BmYhYXfMW1HO4zQDlDj1VB8nP%2BNMywws5qd5W2LTAm25ijtXRJZ%2FB%0AumC2A9nqTlmITdJbqDQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945387/2f0cbc527231dc050c159dfba0c2/upload_2624519798621427020.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865945387/2f0cbc527231dc050c159dfba0c2/upload_2624519798621427020.png?expires=1796758200&signature=ac63c0c2496f8eae48ba6c937fab4cfee3163e7e507020463254aefdb273f38f&req=dighE8B6mIJXXvMW1HO4zZtNYq5JHThzLH6K22%2FuIhejaCEmyBC3%2FePWxgpF%0ANF9Sc09qetahzO5kmmo%3D%0A)
 
 # Get saved search alerts again after unsubscribing
 
@@ -47,5 +47,5 @@ Get saved search alerts again by asking your agent to re-share the saved search 
 
 # Things to Know
 - Unsubscribing from saved search alerts does not stop other Perchwell emails, such as message notifications from your agent.
-- Tag alerts go to agents only. Invited clients do not receive them.
+- Workspace alerts go to agents only. Invited clients do not receive them.
 - To have your Perchwell account removed, contact your agent.

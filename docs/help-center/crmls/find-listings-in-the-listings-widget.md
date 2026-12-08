@@ -12,10 +12,10 @@ collections: ["Dashboard"]
 state: published
 author_id: 5472692
 created_at: 2026-11-04T19:56:22Z
-updated_at: 2026-11-18T20:14:15Z
+updated_at: 2026-12-08T18:11:53Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-18T20:15:13Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Find Listings in the Listings Widget
@@ -30,7 +30,7 @@ To find the Listings widget, click Dashboard in the top navigation bar from anyw
 
 > **Note:** The Listings widget cannot be removed or moved to a different position on the Dashboard.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223687/a30ba0f761f18045af0e5c21f22b/upload_1316646998670379399.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223687/a30ba0f761f18045af0e5c21f22b/upload_1316646998670379399.png?expires=1795034700&signature=4cd8b8b84320910dcfae6e2048080d24970014e7d96e228317f1d96a37700bcb&req=diglFst8nodXXvMW1HO4zYzFO%2Fkj0MRJuu4EqZgrW4t0CzDYeatqjuGa3fw5%0Axztx%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873610/8ef8dd38d9174162a9e495bdaaf5/upload_2588835932062356318.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873610/8ef8dd38d9174162a9e495bdaaf5/upload_2588835932062356318.png?expires=1796758200&signature=d8de7922e27ba38a9678cec326956e46564b5821b3176fb784357d184be4f776&req=dighE8F5nodeWfMW1HO4zSPf8gEZmtXoFRNwgD2qWrT4O39wE5Eigw4%2Fto6J%0ARnleitNkpC8ZTqHu34c%3D%0A)
 
 # Narrow the listings in the Listings widget
 
@@ -68,9 +68,9 @@ Listings appear from most recent to least recent. For example, with Active selec
 
 If some status and activity filters are hidden, click the arrow at the end of the row to see the next set.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223765/548b7fe277511a16783e7c4e517e/upload_3223179120253416399.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223765/548b7fe277511a16783e7c4e517e/upload_3223179120253416399.png?expires=1795034700&signature=1bc15a08017b499b48b6682fc1e263fece979ccb210a1e52ea03eb134a6383cf&req=diglFst8noZZXPMW1HO4zSvgOy611ltKHzzypClMplZ%2F9dT67HNtkWpcaZ3W%0A0%2B4K%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873640/493fbd3802751c298ed27c3dd2bd/upload_11039826561071017931.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873640/493fbd3802751c298ed27c3dd2bd/upload_11039826561071017931.png?expires=1796758200&signature=1e3e40b7cbeabad395c8108065c125e94731a45081f0092d3eb179d49a6b38db&req=dighE8F5nodbWfMW1HO4zU8LEvgB9BX%2BYlJGPKJq9HY0taiIlL4aPwvuszaj%0A7m%2FqEEa5fTLBjjIRomg%3D%0A)
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223846/8bceb54cbe13d748efba40b1a3bd/upload_17475288308057337429.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2820223846/8bceb54cbe13d748efba40b1a3bd/upload_17475288308057337429.png?expires=1795034700&signature=af2ee8e1c31ea90787420a0a9efed483cbe2eef0326469535f600992076f4c0b&req=diglFst8nolbX%2FMW1HO4zXG5bTEMsnptgGGtj5AXziEVe0ArnvKxLIjRRHxg%0A6DFD%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873670/774d8bd6c69dc2b67e97dc0491dc/upload_16228826828253648646.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865873670/774d8bd6c69dc2b67e97dc0491dc/upload_16228826828253648646.png?expires=1796758200&signature=fbc262dcced027f786d6523584ce559c4e14f2be534fac8e5b4450703a10e45c&req=dighE8F5nodYWfMW1HO4zWdHuZoRxEHTzjeaBM2Ue8xPlPvHB3fTz2zgMpQ7%0AA86tfZlVjxyLNe8ZpiE%3D%0A)
 
 ## Search within the Listings widget
 
@@ -89,7 +89,7 @@ If a listing you expect does not appear in the Listings widget, check the two se
 Take action on a listing directly from the Listings widget. The icons next to each listing depend on whose listings you chose to see:
 - Pencil icon: If your MLS uses Perchwell for listing entry and the widget is set to My Listings, click the pencil icon next to a listing to open it in Add/Edit in a new tab. The Dashboard stays open in the original tab
 - ShowingTime icon: When the widget is set to My Listings and your MLS connects ShowingTime, click the ShowingTime icon to manage showing details for that listing, including availability, access instructions, appointment requests, and feedback
-- Tag icon: When the widget is set to MLS Listings, Brokerage Listings, or Office Listings, click the tag icon next to a listing to add it to a Tag
+- Workspace icon: When the widget is set to MLS Listings, Brokerage Listings, or Office Listings, click the workspace icon next to a listing to add it to a Workspace
 
 # Things to Know
 - The Dashboard is not available in the Perchwell mobile app, so the Listings widget opens on desktop only

@@ -1,0 +1,78 @@
+{
+  "tracker_id": "TRK-096",
+  "article_name": "Create and Edit a Workspace",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233266,
+      "title": "Create and Edit a Workspace",
+      "intercom_updated_at": "2026-12-08T17:40:54Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:41.641Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/b1f51093dcfc43cbb624213cdcd140a4",
+          "published_as": "https://www.loom.com/embed/b1f51093dcfc43cbb624213cdcd140a4"
+        },
+        {
+          "position": "Image 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:bd023e06-94dd-4c2c-b176-50ef64abf6a1",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797280/c317b932c9a4df2ec7df7bef253e/upload_7608100791087136629.png"
+        },
+        {
+          "position": "Image 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:7ce2822c-563a-4f5a-86d9-2ee9862086cb",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797316/9f4222da8073dd6bb1f80451c502/upload_7633387999502977472.png"
+        },
+        {
+          "position": "Image 3",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:0504fb46-a39e-4ab5-9864-f01ae7152d80",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797349/e318f730aff332c325aa5fbf7cb8/upload_1894713003899464952.png"
+        },
+        {
+          "position": "Image 4",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a40f2780-79e1-4637-8147-8e182fc9c110",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797389/5453c771132f865f9144e8ce22e6/upload_14847611583100917046.png"
+        },
+        {
+          "position": "Image 5",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:92c9bc85-3c89-4992-bb25-d4b32ebee715",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797430/9902a0a65bd698551e81dac06e52/upload_17107518502534695268.png"
+        },
+        {
+          "position": "Image 6",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:8618d006-d209-441d-9ea5-36e85173e529",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797458/03dc6335b9ec28ef9e373674df63/upload_2507332521060157964.png"
+        },
+        {
+          "position": "Image 7",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:ced33d3f-6f0d-42c9-954b-d29204a9fba3",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797486/0546511b7f690ef52d0e35687984/upload_8313329119499770651.png"
+        },
+        {
+          "position": "Image 8",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:9509f889-a9f9-497f-abad-92e524ca71d8",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865797515/3a0012b72b756eb48de53e05fe73/upload_7181047267316783667.png"
+        }
+      ]
+    }
+  }
+}

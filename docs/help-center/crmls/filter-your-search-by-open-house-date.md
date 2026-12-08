@@ -10,12 +10,12 @@ collection: "Search / Filters"
 collection_ids: [16866944]
 collections: ["Search / Filters"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:54:26Z
-updated_at: 2026-11-05T00:19:49Z
+updated_at: 2026-12-04T18:42:32Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Filter Your Search by Open House Date
@@ -36,7 +36,7 @@ The Open house filter under Listing Details finds listings with an open house on
 
 Your search results update to show listings with an open house on that date or within that range. To remove a selected date, click it again.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309147/64a859c44e24ccc35d19e73ffc6b/upload_2711289659317349437.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309147/64a859c44e24ccc35d19e73ffc6b/upload_2711289659317349437.png?expires=1793917800&signature=b77921cdf5d1a07e2f89a78adaca8c335010bbad62a95a4caa8358e49ee17120&req=dicvHsp%2BlIBbXvMW1HO4zXMVmAg99Wn1D7FMhpdVzFLAXdltqFHel20XLfjJ%0AMTbiE3zLaKOKqhsRNik%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309147/64a859c44e24ccc35d19e73ffc6b/upload_2711289659317349437.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309147/64a859c44e24ccc35d19e73ffc6b/upload_2711289659317349437.png?expires=1796751900&signature=b3dc95fdf41c9e16b0b2bb3a1bd7c5b0abb68dd28f98283aaa7771eb58416a38&req=dicvHsp%2BlIBbXvMW1HO4zXMVmA0z8W%2F0D7FMhpdVzFIDM1xW%2FlKuXx2C1uOl%0A4G0cdSYAeuZwfPEW2fs%3D%0A)
 
 # Find upcoming open houses within a set number of days
 
@@ -53,7 +53,7 @@ Add the Open house column to filter by date from your search results and see whe
 
 Your search results update as soon as you click a date. The same Open house filter appears under Applied Filters on the Filters tab.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309169/56eb8d7b6b43bd3ff13e7298e160/upload_1575893034741095750.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309169/56eb8d7b6b43bd3ff13e7298e160/upload_1575893034741095750.png?expires=1793917800&signature=0b39ae2888b950e7e7a797d35151914f8c5d8719b16b205074023eca73007e69&req=dicvHsp%2BlIBZUPMW1HO4zfuHDnWW4B2jZYy2WzvHn0df2K5JeTrgbTKQ%2BPt2%0AkWHsRVUb4CiB52TZ1eA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309169/56eb8d7b6b43bd3ff13e7298e160/upload_1575893034741095750.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788309169/56eb8d7b6b43bd3ff13e7298e160/upload_1575893034741095750.png?expires=1796751900&signature=e6b417d1c24fc85df10208a9b8ec863338297d57f1ce3d2f2dfbd272288b15c6&req=dicvHsp%2BlIBZUPMW1HO4zfuHDnCY5BuiZYy2WzvHn0cMk%2FMBbsSjJFE3ILCS%0A5bIHQpitobaLhnuao9Y%3D%0A)
 
 # Remove the Open house filter from your search
 

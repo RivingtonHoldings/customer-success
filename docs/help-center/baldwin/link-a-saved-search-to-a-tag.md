@@ -10,12 +10,12 @@ collection: "Tags"
 collection_ids: [17797953]
 collections: ["Tags"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-08-05T18:00:48Z
-updated_at: 2026-11-04T18:40:48Z
+updated_at: 2026-12-04T18:41:57Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T18:42:27Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Link a Saved Search to a Tag
@@ -38,7 +38,7 @@ Save a search first, then link it to a new or existing Tag from the Tags page. T
 5. Click Add again
 6. Click Create for a new Tag, or Save for an existing Tag
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594585/b066f0c3c8e3240b533b9adf4ef1/upload_16773049731673225925.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594585/b066f0c3c8e3240b533b9adf4ef1/upload_16773049731673225925.png?expires=1793819700&signature=0b36b01e3e3eb54a8fa19822df7b12b3e0d2ed642f80f02aebf328ba4dc031d5&req=dicvE8x3mYRXXPMW1HO4zecmShOYu%2BbkdszBug9XkCr2k5doESb4SvhltZun%0AIWfj%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594585/b066f0c3c8e3240b533b9adf4ef1/upload_16773049731673225925.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594585/b066f0c3c8e3240b533b9adf4ef1/upload_16773049731673225925.png?expires=1796751900&signature=00e057b929c11af9f383cc31158f948003ab77c43b689d0382026ab4008e44b4&req=dicvE8x3mYRXXPMW1HO4zecmShaXv%2B7qdszBoAtRmRA%2BwA6cJWST5YPElOuA%0Af6XrpoKb6tnZix4EMOY%3D%0A)
 
 The Tag includes the listings from each linked saved search right away.
 
@@ -58,7 +58,7 @@ Check the label under each listing on the Tag's public page to see whether it ca
 
 In the Edit Tag window, click Edit next to Listings and notes. Listings added individually appear under Added by you, and listings from each saved search are grouped under the search's name.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594620/d9576e8ccbd8bd52d03cdae5cbe0/upload_11287858420713355103.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594620/d9576e8ccbd8bd52d03cdae5cbe0/upload_11287858420713355103.png?expires=1793819700&signature=f976b6d364f7eb5ec688339ec332e28e4ec91c459db53f12e6a3e7468095b51f&req=dicvE8x3mYddWfMW1HO4zel9BvSKM9mk6fCFbq6CnnokE2hyEYrxn2GQXDxy%0AEJsT%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594620/d9576e8ccbd8bd52d03cdae5cbe0/upload_11287858420713355103.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594620/d9576e8ccbd8bd52d03cdae5cbe0/upload_11287858420713355103.png?expires=1796751900&signature=7d9108203efd12a5b686883cc96b8ede710552e13cfac1c526bf1a49167da033&req=dicvE8x3mYddWfMW1HO4zel9BvGFN9Gq6fCFdKqEl0DbSYaLqY5bV%2BPKRcwv%0AT6jttX2x1bSNXgqBL7w%3D%0A)
 
 # Remove one saved search listing from a Tag
 
@@ -75,6 +75,6 @@ Unlink a saved search in the Edit Tag window to remove listings added from that 
 2. Click the x next to the saved search's name under Saved searches
 3. Click Save
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594653/b53f4b47f993360f2bc67762e190/upload_6345626477768873538.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594653/b53f4b47f993360f2bc67762e190/upload_6345626477768873538.png?expires=1793819700&signature=2ea5e4fd703fd4bd1ff54da05b5b5c82cfccd49e976311e3ea995535ff3f6b65&req=dicvE8x3mYdaWvMW1HO4zRWgnsd9JxyjSn2QN7BtAs0%2B4ER1VdtJvttwJuq3%0Amza7%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594653/b53f4b47f993360f2bc67762e190/upload_6345626477768873538.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785594653/b53f4b47f993360f2bc67762e190/upload_6345626477768873538.png?expires=1796751900&signature=92327c7bbddf560d05f244512e4ef7f19e7259769fecea808d21bb5826e76cab&req=dicvE8x3mYdaWvMW1HO4zRWgnsJyIxStSn2QLbRrC%2Fc1cxcl5lg2JVs2oSFb%0AssdIvwAY1KsSfvgglUI%3D%0A)
 
 A "Tag updated." message appears, and listings added from the saved search are removed from the Tag. Listings a contact liked or disliked remain.

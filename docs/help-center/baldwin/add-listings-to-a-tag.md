@@ -10,12 +10,12 @@ collection: "Tags"
 collection_ids: [17797953]
 collections: ["Tags"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-08-05T17:53:05Z
-updated_at: 2026-11-04T17:53:12Z
+updated_at: 2026-12-04T18:41:56Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T18:08:00Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # Add Listings to a Tag
@@ -32,14 +32,14 @@ Add listings to new or existing Tags from the Share window. Open it from any of 
 - Listing Detail Page: Click Actions in the upper right, then select Share.
 - Dashboard: Click the tag icon next to a listing in the Listings widget. The icon appears when the widget is set to MLS Listings, Brokerage Listings, or Office Listings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603604/aca9726c42ad9a01afa3c2c38883/upload_10029168364729525964.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603604/aca9726c42ad9a01afa3c2c38883/upload_10029168364729525964.png?expires=1793817000&signature=b2bf2eff40298dfedb4c8afee3ecce1614bafb76fafc9298a1dd14552ebdd106&req=dicvE89%2BnodfXfMW1HO4zaWbJVdgrwHHlYTbYoRVbrvExc6lvC90E3BtZntL%0AtO3H%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603604/aca9726c42ad9a01afa3c2c38883/upload_10029168364729525964.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603604/aca9726c42ad9a01afa3c2c38883/upload_10029168364729525964.png?expires=1796751900&signature=fad7dc6395829b73893833106e73fe4b902ea03d2664955c4b23a76cfc253971&req=dicvE89%2BnodfXfMW1HO4zaWbJVJvqwfOlYTbeIBTZ4EKUyqehWawFq3k8Mgo%0AKGIsKronhBs8deSJC6c%3D%0A)
 
 ## Steps:
 1. Select one or more Tags from the Select a Tag menu under via Tag
 2. Click Next
 3. Click Add Listings, or Add Listings | Send if any selected Tag is under Invited
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603639/49744f68cd8e3f19de2fe221c129/upload_2902785698002015727.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603639/49744f68cd8e3f19de2fe221c129/upload_2902785698002015727.png?expires=1793817000&signature=bd07692be9ad30afe33d81197d9701c36c24049b0b0ecda9095540711b8340ad&req=dicvE89%2BnodcUPMW1HO4zZp8LY1RTVqaKfeb97BlZFlfcFQTR%2BPj%2FZlul0T5%0AKVHw%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603639/49744f68cd8e3f19de2fe221c129/upload_2902785698002015727.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603639/49744f68cd8e3f19de2fe221c129/upload_2902785698002015727.png?expires=1796751900&signature=9a1cc42bd51a2a07415dda31d93a023d1d4481fd6ac95fa3a1d14ed09649d033&req=dicvE89%2BnodcUPMW1HO4zZp8LYheSVyTKfeb7bRjbWOp7oxlIEJPdAKI201K%0ADEOkf5HrFbTRiFNZIpc%3D%0A)
 
 The listings are added to each selected Tag. A confirmation window shows the number of listings and a link to each Tag.
 
@@ -53,7 +53,7 @@ Contacts on a Tag are notified about new listings only after they have been invi
 - Invited: The contacts on these Tags receive your message. Edit the required Subject and Message fields or select a template from the Template menu, then click Add Listings | Send.
 - Uninvited: The listings are added without notifying the contacts on these Tags. Select Invite contacts to Tag and notify to send each contact a Welcome to Your Tag email with a View Tag button.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603671/d1ef2fc040da4460aa63449e3623/upload_2265626153506133226.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603671/d1ef2fc040da4460aa63449e3623/upload_2265626153506133226.png?expires=1793817000&signature=b248bca255ae0f0f1e00f0649c50182a8424407a7aa945c5a3db34e855045f7c&req=dicvE89%2BnodYWPMW1HO4zeIdeJyOfJH21r3w2KlVszHPGsMZPGn7jmA5sbJ9%0AN%2Bcu%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603671/d1ef2fc040da4460aa63449e3623/upload_2265626153506133226.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2785603671/d1ef2fc040da4460aa63449e3623/upload_2265626153506133226.png?expires=1796751900&signature=5dd0f5e62d447721da7a3fae360462e8b4b2df77dda8ea0ae68f201f49add826&req=dicvE89%2BnodYWPMW1HO4zeIdeJmBeJf%2F1r3wwq1Tugs7QWvgxC9cvWaE12sm%0Ap5b5Q46x6AiKwkiMGaw%3D%0A)
 
 If a "Listings were added, but no eligible clients could be notified." message appears, every selected Tag was under Uninvited, so no contacts were notified.
 

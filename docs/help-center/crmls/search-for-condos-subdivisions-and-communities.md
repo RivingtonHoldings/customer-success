@@ -10,12 +10,12 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: draft
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-05T17:02:04Z
-updated_at: 2026-11-05T17:02:04Z
+updated_at: 2026-12-04T18:42:46Z
 labels: []
 body_source: intercom-api
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Search for Condos, Subdivisions, and Communities

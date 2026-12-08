@@ -10,12 +10,12 @@ collection: "Client Experience"
 collection_ids: [19802003]
 collections: ["Client Experience"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T17:58:03Z
-updated_at: 2026-11-05T01:29:32Z
+updated_at: 2026-12-04T18:42:08Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Share Listings with Your Agent
@@ -30,7 +30,7 @@ Share listings with your agent by email from the Share window. Open it from wher
 
 The Share window opens on the Email tab.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750564/1031a0374b76f358b6d59bfce9c3/upload_5718333669130804291.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750564/1031a0374b76f358b6d59bfce9c3/upload_5718333669130804291.png?expires=1793917800&signature=9c2a73b371c8c7b93bca72f49dd434fab23b08012905dd152a1c833ed73f0667&req=dicvEc57nYRZXfMW1HO4zQoBaxNQn%2BbE5abbMv6FxJRFLkto20QYI%2BosHLR6%0AFlRkAFxP5zZFSwVbdAU%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750564/1031a0374b76f358b6d59bfce9c3/upload_5718333669130804291.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2787750564/1031a0374b76f358b6d59bfce9c3/upload_5718333669130804291.png?expires=1796751900&signature=2141fe486ac02de5272ab331c3b545f2fb84fb8ad7310f8c47f460edcc1c4be4&req=dicvEc57nYRZXfMW1HO4zQoBaxZem%2BDF5abbMv6FxJQhcylb4UtuthJXGBUd%0AmU4K1p4Ad8FraM9GuF0%3D%0A)
 
 ## Steps:
 1. Select your agent in the To field

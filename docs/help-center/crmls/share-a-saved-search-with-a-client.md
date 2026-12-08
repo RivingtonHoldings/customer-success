@@ -10,23 +10,25 @@ collection: "Search / Search"
 collection_ids: [16866865]
 collections: ["Search / Search"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T21:34:35Z
-updated_at: 2026-11-05T00:11:51Z
+updated_at: 2026-12-08T17:52:58Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Share a Saved Search with a Client
 
 Use this article to share a saved search with clients, manage their access and alerts, and remove them from the search.
 
+[Embedded video](https://www.loom.com/embed/a9b994d6edbb426ba2adee515cbd8dc2)
+
 # Share a saved search with a client
 
 Share a saved search with one or more clients from the Edit Search window. Clients open shared searches in their client portal, their workspace for collaborating with you.
 
-The Contacts dropdown lists only people already in your contacts. Clients must accept their invitation to Perchwell before they can open a shared saved search. [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) explains how to invite them.
+The Contacts dropdown lists only people already in your contacts. Clients must accept their invitation to Perchwell before they can open a shared saved search. [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations) explains how to invite them.
 
 ## Steps:
 1. Click Saved Searches, or the name of the open saved search, in the upper left of the Search page
@@ -41,7 +43,7 @@ The client receives an email that you added them to the saved search. The email 
 
 To also email the client about new matches, turn on Alerts and choose a Recipient option that includes contacts. [Set Up Email Alerts for Saved Searches](https://support.perchwell.com/crmls/en/articles/18234126-set-up-email-alerts-for-saved-searches) explains how.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265689/e9bf27d6e1cc29bcd49b4bf9408d/upload_11145218648587203693.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265689/e9bf27d6e1cc29bcd49b4bf9408d/upload_11145218648587203693.png?expires=1793917800&signature=7109791bb68d7ba621b7427a6c169a4107ea6793acc161f236119a8a1d09b86a&req=dicvHst4mIdXUPMW1HO4zWKQf7oA%2FzF%2BgbYMuJGT0J7JA7tYAVoAKyzJhvPB%0AcjK9tFNeMgruMJ%2BWhdA%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831634/5e71c4b686dd1fbd4f89e6df1bab/upload_15237341745035443083.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831634/5e71c4b686dd1fbd4f89e6df1bab/upload_15237341745035443083.png?expires=1796758200&signature=536f734e45da0399975dcb6643b0156b944f6f6b7882834d94b1584b52b71688&req=dighE8F9nIdcXfMW1HO4zWiruF7CMgypFygSAHor%2BXgOOVhUHbioXb7hyaoh%0A0LTOPeYonFAzel4CW8g%3D%0A)
 
 # What clients can do in a shared saved search
 
@@ -49,9 +51,9 @@ With the Allow added contacts to see and edit this search toggle on, clients ope
 
 Turning the toggle off removes the saved search from the client portal. Clients added to the search can still receive its alerts.
 
-In the saved search, clients do not see Tags you have added to listings, whether the Tags are for them or another client. Tags do not show on the listing detail page, and the Tag Search column shows NA.
+In the saved search, clients do not see Workspaces you have added to listings, whether the Workspaces are for them or another client. Workspaces do not show on the listing detail page, and the Workspace Search column shows NA.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265716/9c0b39a8cf7f70722271b2f0cec6/upload_9041110480700720947.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265716/9c0b39a8cf7f70722271b2f0cec6/upload_9041110480700720947.png?expires=1793917800&signature=2c3884520bcdf1c827105a2d0fcd307f8819442f627b2e4d7c423266085c6b04&req=dicvHst4mIZeX%2FMW1HO4zWtGRgHSXAjv1PgRi7v64WvWsK8q5am4pbJfHy1P%0AFPlQf3b158UOR8OxGqQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831679/8b27988052de467353916c59bd2d/upload_11980327817995775756.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831679/8b27988052de467353916c59bd2d/upload_11980327817995775756.png?expires=1796758200&signature=7dbdf505fa4e1a89ee548fe8192d2bc5e7b9f5805b6fab0e9705119fed314e2f&req=dighE8F9nIdYUPMW1HO4zY3m0K224iEbHyW31XZzZvzzJc9z4QMJ8ArRW7Mq%0ARUdNbMAW8WFo4mQvXJo%3D%0A)
 
 # Remove a client from a saved search
 
@@ -65,4 +67,4 @@ Remove a client from a shared saved search through the Contacts field in the Edi
 
 The saved search is removed from the client portal, and the client no longer receives its alerts.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265737/fb78ae4b329839e19de7a0ad2670/upload_8996545708158509993.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788265737/fb78ae4b329839e19de7a0ad2670/upload_8996545708158509993.png?expires=1793917800&signature=4803e9cec647bd3c08fb943ee5521129583b8e5aa5d861a57ccce8c93b7ab5f5&req=dicvHst4mIZcXvMW1HO4zSm4MvPcl7TMclcppNFyPHEWK2MJUHacckdNPEDi%0A%2FTkFdBOdcuKh7xaTHUQ%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831719/73e3d68de5f177e37d9afd340ea7/upload_1115791436256189107.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865831719/73e3d68de5f177e37d9afd340ea7/upload_1115791436256189107.png?expires=1796758200&signature=d50f1d0f5208e7c21932166454ff68555afd40a602e9297497791ecbf91faf8a&req=dighE8F9nIZeUPMW1HO4zdij6qZWm0YBijQPeMliXgvOXS%2BDinkgTA9W%2F8mf%0AlRKuYZsEzh1NUlGhIdc%3D%0A)

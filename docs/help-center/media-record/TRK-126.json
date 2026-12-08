@@ -1,0 +1,43 @@
+{
+  "tracker_id": "TRK-126",
+  "article_name": "Listing Detail Page in the Perchwell Mobile App",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18247081,
+      "title": "Listing Detail Page in the Perchwell Mobile App",
+      "intercom_updated_at": "2026-12-08T18:56:33Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:26:33.841Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/313d1395644b40768ee9a0c0c85b4ee0",
+          "published_as": "https://www.loom.com/embed/313d1395644b40768ee9a0c0c85b4ee0"
+        },
+        {
+          "position": "Review listing details, photos, and agent contacts, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:a11fb2e6-f1b7-4aae-8bc7-35aaf4155ea0",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865982924/d59462179a29547e08203f680f79/upload_11023691458380968008.png"
+        },
+        {
+          "position": "Actions tab options, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:6e389808-ee6d-43af-b16e-7fd3cad768d1",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865982959/fff4e0e2293833f3dc374a9f1d1c/upload_16683678491107350298.png"
+        },
+        {
+          "position": "Open an integration tool from the Integrations tab, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:43680a99-a322-434b-a400-7c569b0208d9",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865982984/b96de198dd306f1d1d6117d15607/upload_13222855004069081061.png"
+        }
+      ]
+    }
+  }
+}

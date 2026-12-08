@@ -1,0 +1,78 @@
+{
+  "tracker_id": "TRK-023",
+  "article_name": "Dashboard Overview",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233009,
+      "title": "Dashboard Overview",
+      "intercom_updated_at": "2026-12-08T18:11:17Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T16:22:29.691Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS",
+          "identity": "video:https://www.loom.com/share/1daafd34b4aa413fb4abfadc4d031994",
+          "published_as": "https://www.loom.com/embed/1daafd34b4aa413fb4abfadc4d031994"
+        },
+        {
+          "position": "What you do on the Dashboard, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:4ad0d6c7-adc3-4967-acc1-76db0ddec27d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869029/ba66fda511501a963ce42ec19be6/upload_9270738242809966086.png"
+        },
+        {
+          "position": "Hot Sheets widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:96a34fce-a1cb-4b42-8f8c-b55a55a6e525",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869071/67aee44c7c05eb07f09f16d0af55/upload_10584454687920998644.png"
+        },
+        {
+          "position": "Contacts widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:9626d236-66fb-4b65-8010-15f0828cd27a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869088/03846dcbe67c0033d3ae900b36ea/upload_365440802086381771.png"
+        },
+        {
+          "position": "Saved Searches widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:2122f445-0fe2-4631-8937-11d83864fc02",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869108/b3fc21ccf61c5b7d3e50423ee8fb/upload_9943497926386460694.png"
+        },
+        {
+          "position": "Workspaces widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:9908fbcf-cd7b-40a1-819d-883cad0dcc0d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869130/6ac78888862c47679fb2931170fa/upload_13093346635523333599.png"
+        },
+        {
+          "position": "Listings widget, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:7f9b82e8-273b-4128-80c1-ae09f4bfb0cb",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869166/94ee5071e8cf22ae5d6e41fbb5d9/upload_10285033462930873563.png"
+        },
+        {
+          "position": "Listings widget, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:05ecad71-5b25-44ff-9014-ff06684c68ce",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869195/2f78ab0f5b475a2fa0c7400f003f/upload_199917402921317090.png"
+        },
+        {
+          "position": "Choose and arrange your Dashboard widgets, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:e444d3a7-c2f5-460f-942a-73224b1d75f6",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865869235/951597adb8abaad35404125fc005/upload_2450059890094640927.png"
+        }
+      ]
+    }
+  }
+}

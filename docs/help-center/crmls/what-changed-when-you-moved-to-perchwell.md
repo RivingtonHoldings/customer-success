@@ -10,12 +10,12 @@ collection: "Then Vs. Now"
 collection_ids: [19802920]
 collections: ["Then Vs. Now"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-05T17:25:02Z
-updated_at: 2026-11-05T17:48:01Z
+updated_at: 2026-12-08T19:02:10Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # What Changed When You Moved to Perchwell
@@ -80,21 +80,21 @@ A new or edited listing reaches Perchwell through CRIB, the CRMLS data source. T
 
 # Client collaboration changes in Perchwell
 
-Client collaboration in Perchwell centers on saved searches, Tags, and Messages.
+Client collaboration in Perchwell centers on saved searches, Workspaces, and Messages.
 
 ## Review alerts before clients see them
 
-In Perchwell, review matches before clients see them by sending the saved search alerts to yourself first, then tagging the listings you approve. Matrix Concierge mode let you approve matches before the client saw them. Tagged listings appear in the client's Tags.
+In Perchwell, review matches before clients see them by sending the saved search alerts to yourself first, then adding the listings you approve to a Workspace. Matrix Concierge mode let you approve matches before the client saw them. Listings you add appear in the client's Workspaces.
 
-[Tags Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-tags-page-overview) explains how to save and share listings with Tags.
+[Workspaces Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-workspaces-page-overview) explains how to save and share listings with Workspaces.
 
 ## See the saved searches you shared with a client
 
 In Perchwell, the Contacts page shows the saved searches you shared with a client. The client sees the same saved searches in their Perchwell account. In Matrix, you could see what a saved search sent to a client.
 
-## Find new listings on the Tags page
+## Find new listings on the Workspaces page
 
-The Tags page shows which listings are liked, disliked, and New to you. In Matrix, saved searches showed an indicator for new or un-actioned listings.
+The Workspaces page shows which listings are liked, disliked, and New to you. In Matrix, saved searches showed an indicator for new or un-actioned listings.
 
 ## Clients move from OneHome to the Perchwell client portal
 
@@ -120,9 +120,9 @@ In Perchwell, print the Hot Sheet results from the results list, or take a scree
 
 Open Hot Sheets on a computer, or log in to Perchwell in your phone's browser.
 
-# Search Analytics charts save with a saved search
+# Charts in the Analytics view save with a saved search
 
-Save a search to keep its Search Analytics charts. In Matrix, you saved analytics as presets or dashboard widgets. [Analytics Page Overview](https://support.perchwell.com/crmls/en/articles/18234722-analytics-page-overview) covers the Analytics reports.
+Save a search to keep the charts in its Analytics view. In Matrix, you saved analytics as presets or dashboard widgets. [Analytics Page Overview](https://support.perchwell.com/crmls/en/articles/18234722-analytics-page-overview) covers the Analytics reports.
 
 # Perchwell reports replace Matrix reports
 

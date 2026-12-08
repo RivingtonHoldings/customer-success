@@ -10,12 +10,12 @@ collection: "Integrations"
 collection_ids: [19737537]
 collections: ["Integrations"]
 state: published
-author_id: 5472692
+author_id: 10644865
 created_at: 2026-09-01T22:26:55Z
-updated_at: 2026-11-04T18:43:39Z
+updated_at: 2026-12-04T18:42:03Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-04T20:39:25Z
+synced_at: 2026-12-08T17:20:09Z
 ---
 
 # ListTrac Integration

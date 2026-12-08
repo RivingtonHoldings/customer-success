@@ -10,12 +10,12 @@ collection: "Search / Filters"
 collection_ids: [16866944]
 collections: ["Search / Filters"]
 state: published
-author_id: 8314814
+author_id: 10644865
 created_at: 2026-11-04T21:44:23Z
-updated_at: 2026-11-05T00:17:47Z
+updated_at: 2026-12-04T18:42:29Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T17:20:26Z
 ---
 
 # Filter Your Search by Keyword
@@ -33,7 +33,7 @@ The Text Search filter finds keywords in listing descriptions and addresses. It 
 
 Your search results update to show listings that contain the keyword. The keyword appears under Applied Filters as a Text Search filter.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286735/7f2db60dc2a488396b707ac6b177/upload_9172473694660706639.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286735/7f2db60dc2a488396b707ac6b177/upload_9172473694660706639.png?expires=1793917800&signature=2bc7cfa084cb6a1866d27eb3886391014fb0d0693a2d162ee16f8945b67f215c&req=dicvHst2m4ZcXPMW1HO4ze9oCFUo8jVxY2hVPdexHDk43a2HaYMo4rRBkHOW%0AvTP2DD15Yw0Gfln5pSE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286735/7f2db60dc2a488396b707ac6b177/upload_9172473694660706639.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286735/7f2db60dc2a488396b707ac6b177/upload_9172473694660706639.png?expires=1796751900&signature=ae9d2cf3ee8468740e4e4bdd03684cf28461d6260e533d3e4afb0ac66e8a6ef4&req=dicvHst2m4ZcXPMW1HO4ze9oCFAm9jNwY2hVPdexHDkzEznLbqEtO7p5Z34i%0AIEqnkcNwS7W1AAOXMwQ%3D%0A)
 
 # Search for exact phrases and multiple keywords with Or or And
 
@@ -47,7 +47,7 @@ Or is selected by default. For example, enter "high ceilings", pool and select A
 
 The Text Search filter finds listings that mention your keywords. There is no option to exclude listings that mention specific words.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286768/e059690131a3ab37fa67f69297d6/upload_5847919769450087277.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286768/e059690131a3ab37fa67f69297d6/upload_5847919769450087277.png?expires=1793917800&signature=fbe01e7bfe4ee0f451fe86847f55eb8dd50c699f6491c205d9f9d08bcfe38169&req=dicvHst2m4ZZUfMW1HO4zW8zMJBwll%2FimbPC50PdFXdrLmZPvk3r7%2BWB6tUH%0AJD%2BPpuvPL1rRSkDw1FE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286768/e059690131a3ab37fa67f69297d6/upload_5847919769450087277.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286768/e059690131a3ab37fa67f69297d6/upload_5847919769450087277.png?expires=1796751900&signature=1e356b7252edf6a83271f5e882565c723eb3b29f25629cf1883928f2d06c5932&req=dicvHst2m4ZZUfMW1HO4zW8zMJV%2BklnjmbPC50PdFXenpXHxFWm%2BXtqwnwqD%0A%2B5DFq6v22sAVqOQA5Lg%3D%0A)
 
 # Filter by keyword from the Text search column
 
@@ -59,7 +59,7 @@ Add the Text search column to filter by keyword directly from your search result
 
 Your search results update to show listings that contain the keyword. The same Text Search filter also appears under Applied Filters on the Filters tab.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286809/725bdff543063ccc12f455a14747/upload_8023581312757839743.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286809/725bdff543063ccc12f455a14747/upload_8023581312757839743.png?expires=1793917800&signature=6d1a6cca541f2837a45f6f7da8c8427a99dd559fe749f2fa13a4cad8c9a29f89&req=dicvHst2m4lfUPMW1HO4zZVoka9dgFnDs6c5qgPSRJlyIZPrpz0sOey5XHLK%0ALbD%2BHklj1MMAAP%2BGlXk%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286809/725bdff543063ccc12f455a14747/upload_8023581312757839743.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788286809/725bdff543063ccc12f455a14747/upload_8023581312757839743.png?expires=1796751900&signature=83786451c916b83fddf6418e46fcce17c1a62313f0a42c01e0820b9dcd5c187d&req=dicvHst2m4lfUPMW1HO4zZVokapThF%2FCs6c5qgPSRJlw%2Fnm7ojBQYB%2BIHky1%0AivAufi%2Fpzdwv%2Bz7JVSQ%3D%0A)
 
 # Remove the keyword filter from your search
 

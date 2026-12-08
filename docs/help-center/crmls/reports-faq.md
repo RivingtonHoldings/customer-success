@@ -10,12 +10,12 @@ collection: "Frequently Asked Questions"
 collection_ids: [16867037]
 collections: ["Frequently Asked Questions"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T22:57:58Z
-updated_at: 2026-11-05T17:55:06Z
+updated_at: 2026-12-08T18:50:49Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Reports FAQ
@@ -25,7 +25,7 @@ Use this article to answer common questions about Perchwell reports: changing a 
 # Can I customize the layout of my reports?
 
 Perchwell reports follow set layouts designed by your MLS staff and Perchwell, so not every field position can be changed. Choose what goes in each report on the Customize Report step of the report window:
-- Quick CMA: Select Landscape or Portrait, then select the fields each listing shows. Add a subject property, listings from a Tag, your contact information, or a summary section.
+- Quick CMA: Select Landscape or Portrait, then select the fields each listing shows. Add a subject property, listings from a Workspace, your contact information, or a summary section.
 - Listing Report: Enter a Report Label and Report Subtitle, and select Landscape or Portrait. Select details such as DAM, Open house, and Large map.
 - Show Sheet: Select Landscape or Portrait, select details such as Map and Floorplan, and choose whose contact information shows. Arrange up to 13 photos.
 - Itinerary: Set the tour date and times, and add an appointment time and notes to each stop. Add your client's name, and select details such as Agent name and Exact address.
@@ -64,7 +64,7 @@ With Include exact address selected, each address in the PDF (Portable Document 
 - Open links externally with your branding: Opens the listing on a page with your branding.
 - Open links in Perchwell (clients must log in): Opens the listing in Perchwell after the client logs in.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788411706/6181533d49bbdf5b1ea3a0249eee/upload_3598981471878838486.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788411706/6181533d49bbdf5b1ea3a0249eee/upload_3598981471878838486.png?expires=1793917800&signature=89ceecefc3f145a8042925d6a6677e6c80c176dcb3e4e37b91135ac8138f623f&req=dicvHs1%2FnIZfX%2FMW1HO4zcGNImeZmtgHrcjPsNdRPHF5jzNea8zFbFOnsYfb%0AAQVSGHCYH0LMuaZgztw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865968280/c2351e53af236fe597c8d52b0e4f/upload_9179232813927028811.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865968280/c2351e53af236fe597c8d52b0e4f/upload_9179232813927028811.png?expires=1796758200&signature=b9fc619e4ab519690175ace7548c0df3af97da135a8c34a199caf00d075fa8ae&req=dighE8B4lYNXWfMW1HO4zcHI29zQBg%2Bw%2B1pw%2FkeotUiGsUOKGPEDQQ1RVghC%0AZe76OO1pwMFlnTjZfdM%3D%0A)
 
 # Can I create a Quick CMA for lease listings?
 

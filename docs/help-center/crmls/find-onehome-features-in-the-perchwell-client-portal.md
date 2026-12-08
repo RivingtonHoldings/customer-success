@@ -10,12 +10,12 @@ collection: "Then Vs. Now"
 collection_ids: [19802920]
 collections: ["Then Vs. Now"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-05T17:21:25Z
-updated_at: 2026-11-05T17:47:00Z
+updated_at: 2026-12-08T19:02:30Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Find OneHome Features in the Perchwell Client Portal
@@ -31,15 +31,15 @@ Clients moving from OneHome look for the same tools. This table lists each OneHo
 | Clients open OneHome from your email and browse without an account | Clients open shared listings by link, email, or text with no login. Invited clients also get Messages and their own searches | Invite clients from the Contacts page by adding each contact manually, or bulk upload a CSV (comma-separated values) file of up to 100 contacts at a time. |
 | Activate my OneHome account | Accept the Perchwell invitation | Ask the client to accept the invitation email. |
 | Favorite / Not For Me | Like, Maybe, or Reject on listings you share in Messages | See the client's reactions in Shared properties. |
-| Listing set | Tags, or listings shared in Messages | Tag the listings or share them in Messages. |
+| Listing set | Workspaces, or listings shared in Messages | Add the listings to a Workspace or share them in Messages. |
 | Add a Note for the agent | Messages, in real time and also emailed to you | Ask clients to message you about a listing. |
 | Agent-saved searches the client cannot edit | A shared saved search the client opens and edits. Client edits sync to your copy | Choose what the client changes. Perchwell does not notify you when a client edits a shared search. |
 | Request a Tour | The client shares the listing with you in Messages or by email | Ask clients to message you to book a showing. |
-| Recent OneHome visitors and last portal visit | Client activity on the Tags page (views, likes, dislikes) and the Contacts page (logins and shared listings) | Open Tags or Contacts to check client activity. |
+| Recent OneHome visitors and last portal visit | Client activity on the Workspaces page (views, likes, dislikes) and the Contacts page (logins and shared listings) | Open Workspaces or Contacts to check client activity. |
 | OneHome mobile app | Perchwell mobile app, with Perchwell branding | Ask the client to accept the invitation in a browser first, then log in to the app. |
 
 For more information:
-- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/baldwin/en/articles/11373895-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a client from their profile.
+- [Invite Clients to Perchwell and Resend Invitations](https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations) explains how to invite a client from their profile.
 - [Message Clients in Perchwell](https://support.perchwell.com/crmls/en/articles/18232897-message-clients-in-perchwell) explains how to share listings and read client reactions in Messages.
-- [Tags Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-tags-page-overview) covers saving and sharing listings with Tags and checking client activity.
+- [Workspaces Page Overview](https://support.perchwell.com/crmls/en/articles/18233327-workspaces-page-overview) covers saving and sharing listings with Workspaces and checking client activity.
 - [Accept Your Agent's Perchwell Invitation](https://support.perchwell.com/crmls/en/articles/18231917-accept-your-agent-s-perchwell-invitation) walks a client through getting started.

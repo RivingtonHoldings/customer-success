@@ -1,0 +1,50 @@
+{
+  "tracker_id": "TRK-053",
+  "article_name": "Manage Contacts in the Perchwell Mobile App",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18234327,
+      "title": "Manage Contacts in the Perchwell Mobile App",
+      "intercom_updated_at": "2026-12-08T18:41:06Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-08T18:26:06.038Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "",
+          "identity": "video:https://www.loom.com/share/7706a92f518b410892fd8e5adcea9f26",
+          "published_as": "https://www.loom.com/embed/7706a92f518b410892fd8e5adcea9f26"
+        },
+        {
+          "position": "Add a contact in the mobile app, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "url:/i/o/trq7czv5/2326593927/51820cbf2aa4dca108a2261120be/Group+90.png",
+          "published_as": "https://downloads.intercomcdn.com/i/o/trq7czv5/2326593927/51820cbf2aa4dca108a2261120be/Group+90.png"
+        },
+        {
+          "position": "Add a contact in the mobile app, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "url:/i/o/trq7czv5/2326595333/1f1a50d0e13405d49073a25f6118/Group+87.png",
+          "published_as": "https://downloads.intercomcdn.com/i/o/trq7czv5/2326595333/1f1a50d0e13405d49073a25f6118/Group+87.png"
+        },
+        {
+          "position": "Call, email, or message a contact from the mobile app, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:9fdf4072-4075-40ee-b3dc-5380ed6012c8",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865947125/31332ea1bf8eac7a63dc41042141/upload_16136911888395387087.png"
+        },
+        {
+          "position": "Review searches and reports shared with a contact, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:f4c8749e-5795-46bc-aa09-1814d45ca61d",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865947183/f22003b642ea2aa0395ccd0daa73/upload_8365339657344242854.png"
+        }
+      ]
+    }
+  }
+}

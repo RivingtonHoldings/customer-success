@@ -1,0 +1,64 @@
+{
+  "tracker_id": "TRK-072",
+  "article_name": "Create an Itinerary Report",
+  "records": {
+    "crmls": {
+      "intercom_article_id": 18233139,
+      "title": "Create an Itinerary Report",
+      "intercom_updated_at": "2026-12-08T18:51:16Z",
+      "published_on": "2026-12-08",
+      "notion_last_edited": "2026-12-07T15:42:27.460Z",
+      "media": [
+        {
+          "position": "Opening, 1",
+          "kind": "video",
+          "caption_label": "CRMLS:",
+          "identity": "video:https://www.loom.com/share/ed8de230ebb1412e8ee01560c42ff2f7",
+          "published_as": "https://www.loom.com/embed/ed8de230ebb1412e8ee01560c42ff2f7"
+        },
+        {
+          "position": "When to use an Itinerary report, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:4946f9a1-301b-4db4-901a-591566786a4a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png"
+        },
+        {
+          "position": "Create an Itinerary report from your search results, 1 (sample, same file reused)",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:4946f9a1-301b-4db4-901a-591566786a4a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971620/e44e89bd457b68964f82a44e9d9f/upload_10990128696142745998.png"
+        },
+        {
+          "position": "Create an Itinerary report from your search results, 2",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:85957803-3277-41eb-a50d-63cc7653468a",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971655/361e7d5c795a9226c3d4c077ecff/upload_8906392728984106646.png"
+        },
+        {
+          "position": "Add appointment times and notes to each listing in the Itinerary report, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:101d1f15-01c8-4a55-9155-d36c9e3943d2",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971680/13ffc1d26f78d10c28aaf754a89b/upload_18058411612781860394.png"
+        },
+        {
+          "position": "Choose how listing links open in the Itinerary report, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:231d1dbf-7039-4b39-bb8c-2bb78d717e4b",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971725/15f661f49582adb315e011e791be/upload_2698896826154742087.png"
+        },
+        {
+          "position": "Find a past Itinerary report in your Report library, 1",
+          "kind": "image",
+          "caption_label": "CRMLS",
+          "identity": "file:b0bfce1e-48a7-48e7-be96-93be89156daf",
+          "published_as": "https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865971774/122cd8cb5e1ba3ef2c8acf1c4355/upload_15153327640917848879.png"
+        }
+      ]
+    }
+  }
+}

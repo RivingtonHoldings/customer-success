@@ -12,10 +12,10 @@ collections: ["Reports"]
 state: published
 author_id: 5472692
 created_at: 2026-11-05T17:03:38Z
-updated_at: 2026-11-19T03:46:04Z
+updated_at: 2026-12-08T18:49:45Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-19T03:47:13Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Create a Quick CMA Report
@@ -44,7 +44,7 @@ In a listing preview on the Search page, Actions creates the Quick CMA from all 
 
 The report window moves to the Customize Report step with your listings.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790235966/9d3c996c08931f94d2bc6bcb5714/upload_5108493813422138274.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790235966/9d3c996c08931f94d2bc6bcb5714/upload_5108493813422138274.png?expires=1795061700&signature=5dae8ea119cae9d7d2ac2d3f4ad927b268f82e89ec707198f26a236904c763b6&req=dicuFst9mIhZX%2FMW1HO4zanIu8zg8kfIlQEOcoYw7gb8FQHFecPFlPYn01ZD%0Aw1uv%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962517/9793007fd57456e32a2204246e6d/upload_17212851265145661543.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962517/9793007fd57456e32a2204246e6d/upload_17212851265145661543.png?expires=1796758200&signature=787fcaa5d9597e183c773069bcd74278e9a15240857f29c9b9186b34b5cb5864&req=dighE8B4n4ReXvMW1HO4zTihM4wsMsf13AGZ1qI1e1%2Bcw000dzSwuVW%2BN5gv%0A%2BPY8NyMNArxShfvVQM0%3D%0A)
 
 [Embedded video](https://www.loom.com/embed/b25778928c1744d281a4a1db2a355134)
 
@@ -56,9 +56,9 @@ Customize the Quick CMA on the Customize Report step of the report window. The s
 
 Click Add Subject Property above your listings on the Customize Report step to add the property you are pricing to the Quick CMA. When the subject property is not listed in the MLS, enter its details by hand.
 
-## Add listings from a Tag to the Quick CMA
+## Add listings from a Workspace to the Quick CMA
 
-Click the Click to view and filter tags field under Select tags to include in the Quick CMA. Select a Tag to add its listings to the Quick CMA. Selecting a Tag adds all of its listings, and more than one Tag can be selected.
+Click the Click to view and filter workspaces field under Select workspaces to include in the Quick CMA. Select a Workspace to add its listings to the Quick CMA. Selecting a Workspace adds all of its listings, and more than one Workspace can be selected.
 
 ## Reorder or remove listings in the Quick CMA
 
@@ -67,7 +67,7 @@ Reorder or remove listings on the Customize Report step, where the Quick CMA gro
 - Click the X to the right of a listing to remove it from the Quick CMA
 - Click View Listing to open the listing
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236000/945f888342ae829703854c77863e/upload_15274298954268633313.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236000/945f888342ae829703854c77863e/upload_15274298954268633313.png?expires=1795061700&signature=e904922bbb765d25ef420054f541c05cd5afbb8634cc7fb5e74f256fff3e7204&req=dicuFst9m4FfWfMW1HO4zYCkurWtBH0%2BF2nA7pCoajGMIB%2B1j0dJ%2B7dkBwJ9%0A6S29%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962566/b962ace169fb5635d518df036b3b/upload_17989905193732999805.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865962566/b962ace169fb5635d518df036b3b/upload_17989905193732999805.png?expires=1796758200&signature=bafc697713c7ce8eed40029eb8e1ac47e2f67e725107646228faaea93df3f316&req=dighE8B4n4RZX%2FMW1HO4zZfGZT7Vr4GV39bKEQMVCEydTyI7Mrleg0%2Ftp31s%0AgrH0obPZuDEq53XDFwM%3D%0A)
 
 ## Choose the Quick CMA layout
 
@@ -100,7 +100,7 @@ Select the fields each listing shows under Select fields to show in the Quick CM
 
 If a listing is missing a detail in the Quick CMA, the listing agent may not have entered it.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236024/14f77ef1d5498f9c9c932880050d/upload_6954480379640593811.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236024/14f77ef1d5498f9c9c932880050d/upload_6954480379640593811.png?expires=1795061700&signature=31298f2c3b43a2e24554b44d9b35088ae8c11f833989a5efdad49af53dd2a214&req=dicuFst9m4FdXfMW1HO4zTis%2B42Kon2eQ4qFcc%2B5h81UBFwNsg3GU3%2F5Ne3w%0APCTe%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236024/14f77ef1d5498f9c9c932880050d/upload_6954480379640593811.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236024/14f77ef1d5498f9c9c932880050d/upload_6954480379640593811.png?expires=1796758200&signature=f7df3ff2d0504d3849f4e5b405fc283d1072f3690102e372374c29b40a759359&req=dicuFst9m4FdXfMW1HO4zTis%2B46NoXSbQ4qFa8u%2FjvfLyEfq6I7nwtKfu%2FpC%0AEHf1U5MWUwYxnBPFs7c%3D%0A)
 
 ## Choose how listing links open in the Quick CMA
 
@@ -119,13 +119,13 @@ Perchwell remembers your selections on the Customize Report step, which means yo
 
 > **Tip:** For clickable listing links in the PDF, select both Include exact address and Open links externally with your branding.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236053/f47b02dc4b18b58fc6aefc61ec93/upload_1352107878913401304.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236053/f47b02dc4b18b58fc6aefc61ec93/upload_1352107878913401304.png?expires=1795061700&signature=9044abf0eb38b59d34f698342607eb3dab604bf5b46184de687b8395b2229c18&req=dicuFst9m4FaWvMW1HO4zbipM%2Byk1w%2BrisX7Pw0uNunAJNj3L4W01%2BoU97cq%0AXrtO%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236053/f47b02dc4b18b58fc6aefc61ec93/upload_1352107878913401304.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236053/f47b02dc4b18b58fc6aefc61ec93/upload_1352107878913401304.png?expires=1796758200&signature=a2b8f4abe6171cd4a4923d170503bb8371bb62ec2951162be87218ae0a26adff&req=dicuFst9m4FaWvMW1HO4zbipM%2B%2Bj1AauisX7JQkoP9PYX1wZYMqmhduRqbg7%0AtdbbrWnaDhXKHJoshB4%3D%0A)
 
 # Email, print, or download the Quick CMA
 
 Email, print, or download the Quick CMA from the Generate Report step of the report window. Click Next on the Customize Report step to open it, and click Previous to change a setting.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236079/1f554f25006139552617702dcd4a/upload_8948586713036184880.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236079/1f554f25006139552617702dcd4a/upload_8948586713036184880.png?expires=1795061700&signature=0c6a04e2999e378eae0220deb94460b378c1711cdfff65ea1d55ddbf8fafa3b5&req=dicuFst9m4FYUPMW1HO4zcpMBeqDgMUEAvoe8X%2BwSgMdu7UP6EdpFWNOe0dh%0ARi8m%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236079/1f554f25006139552617702dcd4a/upload_8948586713036184880.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2790236079/1f554f25006139552617702dcd4a/upload_8948586713036184880.png?expires=1796758200&signature=ddfc15da751e42c28b5ad14779641b60e507f27d3dc4fc122bfa3fd040a511cf&req=dicuFst9m4FYUPMW1HO4zcpMBemEg8wBAvoe63u2QzmTWFsKjhFX4%2Fnxg3Pp%0AO2eDLyopE9mUgzXg5D0%3D%0A)
 
 ## Email the Quick CMA
 

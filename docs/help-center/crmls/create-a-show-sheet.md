@@ -10,12 +10,12 @@ collection: "Reports"
 collection_ids: [16867011]
 collections: ["Reports"]
 state: published
-author_id: 8314814
+author_id: 5472692
 created_at: 2026-11-04T20:09:14Z
-updated_at: 2026-11-05T00:58:49Z
+updated_at: 2026-12-08T18:56:07Z
 labels: []
 body_source: public-help-center
-synced_at: 2026-11-05T22:04:17Z
+synced_at: 2026-12-08T19:04:46Z
 ---
 
 # Create a Show Sheet
@@ -43,9 +43,9 @@ Create a Show Sheet from the Search page or from a Listing Detail Page. Both ope
 
 The report window moves to the Customize Report step with your listings.
 
-For a listing saved to a Tag, open it with View within Perchwell or in a new tab. Then create the Show Sheet from its Listing Detail Page.
+For a listing saved to a Workspace, open it with View within Perchwell or in a new tab. Then create the Show Sheet from its Listing Detail Page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089523/8ee04ff940f36cc8830d4e1a7e13/upload_10086679538891426505.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089523/8ee04ff940f36cc8830d4e1a7e13/upload_10086679538891426505.png?expires=1793988000&signature=9e0b79f0154083c25ce4dc6cd285a62f6f3eca826ec255a62f7d44a3c1acd3c1&req=dicvHsl2lIRdWvMW3nq%2BgcrcwMqP1wX7iBVQI3zUkR%2FYi7KhANHq%2FHy67tAM%0ASX88WlURnpIOVJO%2BvyBnjjJdWPE%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981020/31fe0da1d4f7ae4d3d158cd63655/upload_1794714114648278866.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981020/31fe0da1d4f7ae4d3d158cd63655/upload_1794714114648278866.png?expires=1796758200&signature=4bb9b10cd4f16c73603d305828d24f582a21ac70bc16c74dd5f136ff4193fc11&req=dighE8B2nIFdWfMW1HO4zdwurmSh4rkEPwFdwn%2BB3eJ5Ypskst7hfT8Lg7%2Fp%0AbZAA%0A)
 
 # Customize the Show Sheet
 
@@ -80,7 +80,7 @@ Select a page orientation for the Show Sheet under Layout:
 - Landscape: Lays out the pages horizontally.
 - Portrait: Lays out the pages vertically.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089544/11fc040f213b61a9b76a59586c9a/upload_15078629729402235675.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089544/11fc040f213b61a9b76a59586c9a/upload_15078629729402235675.png?expires=1793988000&signature=0b75e0ecf6405bdbfaaed60bea8a5dac5cc9c891230358a4083cdd1482a48bb4&req=dicvHsl2lIRbXfMW3nq%2BgRwwwenPpJUjmCycC2uWguW3ATTM1wKF8SLybzpU%0AGU44gEK4ESdvaX3NN1qy8LKaX2Q%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981059/b40a5c4e62c61c996169559c6cb8/upload_10387549649208324084.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981059/b40a5c4e62c61c996169559c6cb8/upload_10387549649208324084.png?expires=1796758200&signature=2bdc3cce04576289b0358f4101df8968e39273bd29ede3c520a1a15f4a51e565&req=dighE8B2nIFaUPMW1HO4zXLkvDDltFBOaX5LEoOnrk9jiSlXzUaQaERXEjL8%0ATHpm%0A)
 
 ## Arrange photos on the Show Sheet
 
@@ -95,13 +95,13 @@ Reorder or remove listings in the Listings section, below the photos.
 
 To add listings, create a new Show Sheet from the Search page.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089585/9a7bb5d4471e26d35a4c671d4aa1/upload_17305530432009072711.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089585/9a7bb5d4471e26d35a4c671d4aa1/upload_17305530432009072711.png?expires=1793988000&signature=a35beccf9f9a4bf0cb92a384fdb9c10062554fff7a67fad635b3712f59a63399&req=dicvHsl2lIRXXPMW3nq%2BgS8G2lN4ZB1DTnB1%2B50ViexTsLS5THaz%2FyEaK9vY%0AsGlPPHFUYavpcRcpB1n7%2Fxb%2FBpw%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981102/ab7cc21d7b3737071ca3e613a020/upload_1064375898980981636.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981102/ab7cc21d7b3737071ca3e613a020/upload_1064375898980981636.png?expires=1796758200&signature=f4ee6e0ce4ae5d39984d2f7f27aa9f64d0aa4b935194c906a0ffcfc85f713612&req=dighE8B2nIBfW%2FMW1HO4zdIxqf9V9cbTEqnMx57yvR2UupivniZn17PhqMqB%0AyO6i%0A)
 
 # Email, print, or download the Show Sheet
 
 Click Next on the Customize Report step to open the Generate Report step of the report window. Click Previous to change a setting.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089618/7d4960ae7eef58d6f2ca3e157026/upload_10133895764226945638.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089618/7d4960ae7eef58d6f2ca3e157026/upload_10133895764226945638.png?expires=1793988000&signature=e73e8bea532ccfa9c01bf4312063796d75752a2b260ab7db3a765dd643d7e225&req=dicvHsl2lIdeUfMW3nq%2BgXCrHn6s0Ko9VNHuXs1iqnmAvD9KFsqvyjeggMjC%0Ar3c8wdWhZOSlzkxDjWVQTSSq5HM%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981142/d27d7a993e93d04f8bb00fa15091/upload_15358266820961939688.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981142/d27d7a993e93d04f8bb00fa15091/upload_15358266820961939688.png?expires=1796758200&signature=17684125dda0d6e3ea9680e4777d6f6bdc4b7dd7fa64224fe9c2ba9617348ca9&req=dighE8B2nIBbW%2FMW1HO4zY86lGSgcmNc28BVTNQPxt6TE9lo%2FeHLweo%2B6ygd%0AFEeP%0A)
 
 ## Email the Show Sheet
 
@@ -140,4 +140,4 @@ Open your Report library to find saved Show Sheets.
 
 Your Report library opens with your saved reports. Search for a report by the recipient's email address.
 
-[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089646/48e06d680c2ee00c3490414d1256/upload_14917255211642695221.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2788089646/48e06d680c2ee00c3490414d1256/upload_14917255211642695221.png?expires=1793988000&signature=2f57d5e288cb5b0a05e35f2a3357340da8066e645dfcb52063e81d7faaada78b&req=dicvHsl2lIdbX%2FMW3nq%2BgdbWFtIia3dNzzT%2FAJNTtoRSuo6xJamtjp74%2BvtG%0AGkKgXEMCSLcPdQOfSPFIGy4%2BZ28%3D%0A)
+[![image](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981194/4ae5e786e26868a9e190ca476128/upload_17998340115519299162.png)](https://perchwell.intercom-attachments-1.com/i/o/trq7czv5/2865981194/4ae5e786e26868a9e190ca476128/upload_17998340115519299162.png?expires=1796758200&signature=a32f0b93e58eef27086d26f817a6b60c967e160d120c7a8f78aea6611a04ae4c&req=dighE8B2nIBWXfMW1HO4zT9eqdaprWF6TQQYJZBrRnLrRhjgYILr%2F9WeYQgj%0AtF%2Fb%0A)
