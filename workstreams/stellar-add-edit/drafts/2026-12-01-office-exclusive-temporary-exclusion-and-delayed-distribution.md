@@ -8,11 +8,11 @@ Use this article to understand the Office Exclusive options, set a listing as Of
 
 ## What the Office Exclusive options do
 
-Office Exclusive, Office Exclusive with Temporary Exclusion, and Delayed Distribution are three separate settings on a listing. [confirm: what each option does in Perchwell and which members can see a listing under each one]
+Office Exclusive, Office Exclusive with Temporary Exclusion, and Delayed Distribution are three separate settings that control who sees a listing and where it is sent. [confirm: that the Stellar rules below apply the same way in Perchwell]
 
-- Office Exclusive: Stellar's rules limit an Office Exclusive listing to the listing broker and the listing office, which means agents outside the office do not see it.
-- Office Exclusive with Temporary Exclusion: Keeps a listing excluded from public distribution through a date you enter. [confirm: what happens on that date]
-- Delayed Distribution: Adds a required Delayed Distribution Date to the listing. [confirm: what Delayed Distribution does and who can see the listing until that date]
+- Office Exclusive: Keeps a listing private to the listing agent, the co-listing agent, and the listing office and firm, which means agents outside the firm, the co-listing agent's office, and the MLS do not see it. It has no time limit, and Perchwell does not send it to any outside site or data feed.
+- Office Exclusive with Temporary Exclusion: Keeps a listing private to the listing agent, their broker, and MLS staff for a short period, which means other members, including members in the same office, do not see it. It needs a Temporary Exclusion Date, and it becomes a standard Office Exclusive when that date passes without a new one.
+- Delayed Distribution: Holds a listing back from outside sites for up to 5 calendar days, while Stellar MLS members can see it in the MLS.
 
 ## Set a listing as Office Exclusive
 
@@ -39,6 +39,8 @@ Click Yes next to Office Exclusive with Temporary Exclusion, then enter the date
 
 Perchwell autosaves the date, which is the date through which the listing is excluded from public distribution. Temporary Exclusion Date is required once you click Yes.
 
+If the date passes without a new one, the listing becomes a standard Office Exclusive. A listing cannot change back from Office Exclusive to Temporary Exclusion. [confirm: whether a signed extension form from the seller is needed to change the date, and whether the exclusion ends on the date or the day after]
+
 > Screenshot placeholder: Show the Temporary Exclusion Date field below Office Exclusive with Temporary Exclusion set to Yes | Alt text: The Agent / Office Information section with Yes selected for Office Exclusive with Temporary Exclusion and a required Temporary Exclusion Date field below it.
 
 [confirm: what Yes on both Office Exclusive and Office Exclusive with Temporary Exclusion means]
@@ -53,7 +55,13 @@ Click Yes next to Delayed Distribution under Listing distribution in Syndication
 2. Click Yes next to Delayed Distribution
 3. Enter the date in the Delayed Distribution Date field
 
-Perchwell autosaves the date, and Delayed Distribution Date is required once you click Yes. [confirm: which property types show Delayed Distribution, because it does not show on every property type]
+Perchwell autosaves the date, and Delayed Distribution Date is required once you click Yes. While Delayed Distribution is on, Stellar MLS members see the listing but outside sites do not, for up to 5 calendar days.
+
+Click No next to Delayed Distribution to send a listing out early. Once the 5 days end, Delayed Distribution cannot be turned back on.
+
+[confirm: whether a member enters the Delayed Distribution Date or Perchwell sets it, because the Stellar rules say the date is set when the listing becomes Active and a member cannot edit it]
+
+[confirm: which property types show Delayed Distribution, and whether an office setting in the Broker Portal controls whether it is available]
 
 > Screenshot placeholder: Show Listing distribution with Delayed Distribution set to Yes and the Delayed Distribution Date field below it | Alt text: The Listing distribution section with Yes selected for Delayed Distribution and a required Delayed Distribution Date field below it.
 
