@@ -143,6 +143,24 @@ These screenshots show a different Listings page and address step than files `01
 - Article 05.01, Submission of Listings (updated Oct 26, 2026): entry within 5 business days of the owner's signature or the Listing Agreement start date, or 1 business day after public marketing ($500 automatic penalty); applies to Active, Delayed Distribution, and Office Exclusive with or without a Temporary Exclusion. New listings go to Incomplete until a front exterior photo is in the first slot, and Incomplete listings are purged after 30 days (also in "Not confirmed for P2" below).
 - A ChatGPT summary Tara pasted (December 1) adds, without a source in the rules page above: with Temporary Exclusion, only the listing broker, listing agent, and their permitted assistants can see the listing during the exclusion period; on the exclusion date it becomes a standard Office Exclusive and does not become visible to all Stellar MLS subscribers; both options need the listing entered in Matrix with the seller's signed authorization and neither permits public marketing while excluded. These are Matrix-era, unverified, and not confirmed for P2. The rules page points to article 04.02, Required Signatures on Listings and Changes, for the signed-form question.
 
+### Pending status (files `58`, `59`, `60`, Tara, December 10, 2026)
+
+- Selecting Pending in the Listing status field on an Active listing's Edit Listing tab adds a Status change details section at the top of the form. The left navigation lists Status change details with Contract details and Agents and teams under it. (`58`)
+- Contract details, all required: Contract Date (date picker, "Select date"), Expected Closing Date (date and time picker), Contract Status (Contingencies) (searchable dropdown, options not seen), Backups Requested (Yes or No buttons). (`58`)
+- Agents and teams: Selling Agent is required (searchable dropdown); Selling Office, Selling Team, and Co Selling Agent are shown without the required mark. More fields sit below. (`58`)
+- The Progress panel read "Required fields: 6" with the Show required fields only toggle off. Only five required fields were seen on screen, so one is unaccounted for. Do not state a number in an article. (`58`)
+- Header on this listing: "Autosaving..." then "Changes not submitted" beside a dimmed-green Submit button. One later screenshot showed "The request was sent, but its result could not be loaded." in the header; likely a staging hiccup, not stated in the article. (`58`, `60`)
+- Searching "contract" finds Status change details > Contract details and Listing information > Listing Information > Listing Contract Date (prefilled, required, 12/10/2026). (`59`)
+- Searching "closing" finds Expected Closing Date (required) under Contract details and a Realtor > Closing information section with Closing Agent Name, Closing Company Name, Email, Phone, Fax, and a street field, none marked required. (`60`)
+- Tara read the rules: Expected Closing Date is required for Pending. She does not know how to accept a backup offer, what the Contract Status (Contingencies) options are, or where a selling agent ID error shows.
+- Contract Status (Contingencies) is a multi-select with checkboxes ("Select one or several options"). Options seen in two scrolled screenshots: Appraisal, Financing, Inspections, Kick Out Clause, Letter Of Intent, No Contingency, Other Contract Contingencies, Pending 3rd Party Appro (cut off), REO Waiting For Signatures, Right of 1st Refusal. The list may continue.
+- With Show required fields only on, the Community section shows Association/Manager Contact Name as required and empty (HOA/Comm Assn set to No), which accounts for the sixth required field. (`61`)
+- After Submit on the Copperhead Coming Soon listing the header reads Submitted with a dimmed Submit button (see file 56). Not yet seen on a Pending listing.
+- Tara, December 10: the Listings table's MLS Status column shows whatever status the listing is in. Contingencies are marked in Contract Status (Contingencies); they are not a separate listing status. "Pending 3rd Party Appro" is all that option shows; her team will confirm the spelling.
+- Hovering the dimmed Submit button on an Active listing with 2 required fields empty shows "Fill in required fields and fix errors to submit"; Submit is blocked until then. (`62`)
+- Searching "back" finds only Backups Requested (required Yes or No) under Status change details > Contract details. (`63`)
+- Status Rules tab (gid 306017838, read December 10, 2026): Pending is allowed from Active and Temporarily Off-Market, and within 30 days from Withdrawn Conditional and Expired. The tab has no Pending-specific field rules.
+
 ## Not confirmed for P2
 
 - Draft retention. Stellar's Matrix rules purge Incomplete listings after 30 days, and say a listing stays Incomplete until a qualifying photo is in the first photo slot. Whether P2 does either is unconfirmed.
