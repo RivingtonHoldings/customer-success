@@ -41,5 +41,5 @@ The Coming Soon rules cover what a listing needs, whether it counts toward days 
 - Days on market: Days on market do not count while a listing is Coming Soon.
 - Who can see a Coming Soon listing: Stellar MLS members can see it, and it may be sent to public sites, which means the listing's distribution settings may delay or limit what the public sees.
 - Marketing: Any marketing must clearly say the property is Coming Soon.
-- Offers: A Coming Soon listing can take offers. Stellar's rules require you to change the listing to Pending within two business days of accepting one. [Change a Listing to Pending](https://app.notion.com/p/4228b9e014388174a6c6f194dbfb2fdd) covers that status. [confirm: how to change a Coming Soon listing to Pending in Perchwell, because the Listing status field offers only Coming Soon and Active]
+- Offers: A Coming Soon listing can take offers. Stellar's rules require you to change the listing to Pending within two business days of accepting one. A Coming Soon listing can change only to Active, which means you change it to Active first and then to Pending. [Change a Listing to Pending](https://app.notion.com/p/4228b9e014388174a6c6f194dbfb2fdd) covers that status.
 - Office Exclusive, Temporary Exclusion, and Delayed Distribution: [confirm: whether any of them can be used with Coming Soon]

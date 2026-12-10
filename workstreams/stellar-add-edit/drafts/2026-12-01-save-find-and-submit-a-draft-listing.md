@@ -33,7 +33,9 @@ The Required count in the Progress panel goes down as you complete each field, a
 
 ## Submit a draft listing
 
-Click Submit in the upper right of the Edit Listing tab to submit your draft listing after you complete its required fields. [confirm: what a member sees after a successful Submit, including the label the listing shows and where it is listed]
+Click Submit in the upper right of the Edit Listing tab to submit your draft listing after you complete its required fields. After a successful Submit, the header shows a Submitted label and the Submit button dims. The Draft card above the listings table goes away once the listing is submitted. [confirm: where the submitted listing is listed on the Listings page]
+
+> Screenshot placeholder: Show the upper right of the Edit Listing tab with the Submitted label and the dimmed Submit button | Alt text: The upper right of the Edit Listing tab with a green Submitted label beside a dimmed Submit button.
 
 ## Discard or replace a draft listing
 
