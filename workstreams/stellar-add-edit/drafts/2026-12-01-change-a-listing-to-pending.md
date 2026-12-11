@@ -35,7 +35,7 @@ Pending marks the required fields in the Status change details section with an a
 - Expected Closing Date: The date and time the sale is expected to close.
 - Contract Status (Contingencies): A dropdown with a search box, where you select one or several options.
 - Backups Requested: A Yes or No choice.
-- Selling Agent: A dropdown with a search box, under Agents and teams.
+- Selling Agent: A dropdown with a search box under Agents and teams that lists the members of the MLS.
 
 Selling Office, Selling Team, and Co Selling Agent sit under Selling Agent and are not marked required.
 
@@ -47,7 +47,7 @@ Turn on Show required fields only in the Progress panel to hide every field that
 
 ## Pending with contingency
 
-The Contract Status (Contingencies) field records the contingencies on a contract. Select one or several options from the dropdown, which include:
+The Contract Status (Contingencies) field records the contingencies on a contract. Select one or several options from the dropdown:
 
 - Appraisal
 - Financing
@@ -56,33 +56,29 @@ The Contract Status (Contingencies) field records the contingencies on a contrac
 - Letter Of Intent
 - No Contingency
 - Other Contract Contingencies
-- Pending 3rd Party Appro
+- Pending 3rd Party Approval
 - REO Waiting For Signatures
 - Right of 1st Refusal
 
-Select No Contingency if the contract has no contingency. [confirm: the full name of the Pending 3rd Party Appro option, and whether the dropdown has more options]
+Select No Contingency if the contract has no contingency.
 
 Pending with contingency is not a separate listing status. Mark the contingency in the Contract Status (Contingencies) field and leave the listing status as Pending.
 
 ## Backups
 
-Backups Requested is a required Yes or No field under Contract details. Select Yes if you are asking for backup offers. Select No if you are not. Searching for "back" finds only this field.
+Backups Requested is a required Yes or No field under Contract details. Select Yes if you are asking for backup offers. Select No if you are not. Searching for "back" finds only this field. Backups Requested is a Perchwell field, so listings may be searchable and filterable by it. [confirm: whether Backups Requested is sent to the sites your listing feeds to, and where else it shows on the listing]
 
-[confirm: how a member accepts a backup offer on a Pending listing, and whether Yes shows to other members]
+Perchwell has no separate step for accepting a backup offer. To record a new contract on a Pending listing, change the listing back to Active, then change it to Pending again and enter the new contract details. [confirm: that this is the way to record a backup offer]
 
 ## Why Expected Closing Date is required
 
 Pending requires an Expected Closing Date. The field takes a date and a time.
 
-[confirm: what the Expected Closing Date does after Submit, such as who sees it and whether it can be changed later]
+Expected Closing Date is a Perchwell field, so listings may be searchable and filterable by it. [confirm: where the Expected Closing Date shows on the listing, and whether it is sent to the sites your listing feeds to]
 
 Closing details go in the Closing information section under Realtor. Searching for "closing" finds that section along with the Expected Closing Date field. Closing Agent Name, Closing Company Name, Email, Phone, and Fax are not required.
 
 > Screenshot placeholder: Show the results of searching for "closing" with the Expected Closing Date field and the Closing information section | Alt text: The Edit Listing tab after searching for closing, showing the Expected Closing Date field and the Closing information section under Realtor.
-
-## Selling Agent errors
-
-The Selling Agent field is required for Pending. [confirm: what a selling agent ID error means in Perchwell, where a member sees it, and how to fix it]
 
 ## Change a Pending listing to another status
 

@@ -157,9 +157,21 @@ These screenshots show a different Listings page and address step than files `01
 - With Show required fields only on, the Community section shows Association/Manager Contact Name as required and empty (HOA/Comm Assn set to No), which accounts for the sixth required field. (`61`)
 - After Submit on the Copperhead Coming Soon listing the header reads Submitted with a dimmed Submit button (see file 56). Not yet seen on a Pending listing.
 - Tara, December 10: the Listings table's MLS Status column shows whatever status the listing is in. Contingencies are marked in Contract Status (Contingencies); they are not a separate listing status. "Pending 3rd Party Appro" is all that option shows; her team will confirm the spelling.
+- Contract Status (Contingencies) has ten options in all; the last is Right of 1st Refusal. Tara: the cut-off option is Pending 3rd Party Approval. (`64`, `65`)
+- An empty required field shows "Please fill out this field." below it, and a filled one shows a green check beside Required. Choosing a Selling Agent shows a card with the agent's name and email (not recorded here). (`64`)
 - Hovering the dimmed Submit button on an Active listing with 2 required fields empty shows "Fill in required fields and fix errors to submit"; Submit is blocked until then. (`62`)
 - Searching "back" finds only Backups Requested (required Yes or No) under Status change details > Contract details. (`63`)
 - Status Rules tab (gid 306017838, read December 10, 2026): Pending is allowed from Active and Temporarily Off-Market, and within 30 days from Withdrawn Conditional and Expired. The tab has no Pending-specific field rules.
+
+### Team answers, December 10, 2026 (Alex Sabel and Andy Trujillo, Perchwell, via Tara)
+
+- Filters on the Listings page do not persist after opening a listing and returning; a teammate is looking at a quick fix so the filter set stays in place. Basic default filtering (for example on-market listings by default) is also under consideration.
+- A member cannot go from viewing a listing straight to its add/edit form yet. Product has not focused on those actions yet and says it is coming.
+- A change that jumps to the next incomplete field is being merged. P1's Show required filter narrows to required and unanswered fields; the jump is meant to cover that need.
+- No specific workflow for accepting a backup offer. The expectation is to change the listing back to Active, then to Pending again to enter the new contract details.
+- Backups Requested and Expected Closing Date are local fields with no RESO mapping. Probably not in public feeds; searchable and filterable.
+- Selling Agent is a member record picker: a dropdown of all MLS members. The team does not know the "selling agent ID error" and asks what triggers it in P1.
+- The roster has no actions after selecting a member, team, or office; product agrees it needs fixing.
 
 ## Not confirmed for P2
 
