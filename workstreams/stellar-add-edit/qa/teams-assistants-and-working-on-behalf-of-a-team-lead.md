@@ -13,6 +13,15 @@ Sources: the Team Access Rules and Log In As tabs of the Discovery Outcomes Docu
 - Tara's December 14 screenshots show a banner, "You're assuming the identity of [a test broker]" with an Exit Session link. It fits the staff log-in-as feature; not confirmed whether it is the same as working on behalf of a team lead.
 - The Listing Edit Matrix tab has notes on team members switching to a team lead and seeing the lead's listing (including a "10/26 decision"); the cells were too long to read on screen and were not captured.
 
+## Added December 14, 2026 (Requirements Identified tab, Matrix-era, rows 32 to 36)
+
+- Production credit: with a team attached, List Agent 1 gets no individual credit; the co-list agent splits credit 50/50 with the team; both must be team members; up to two teams per listing side (list team and co-list team).
+- The team lead must be List Agent 1 before a team can be linked to a listing.
+- A broker or authorized user selects an eligible agent as Team Leader; the creator is not automatically the leader or a member; the creator does not see the team under My Teams unless added as a member; testing confirmed a team can be created with a leader and no members.
+- Each member is set to Impersonate or Work On Behalf Of; a broker or office admin does not automatically get the right to impersonate agents in their office; impersonation only happens through teams; brokers can edit all listings in their own office as a separate permission.
+- Open question on the sheet: whether others cannot impersonate the leader when a broker creates and leads a team without adding themselves.
+- The article now states these as Stellar's rules with a P2 marker on each section. Marker count is unchanged (5).
+
 ## Open items
 
 - [confirm] Whether P2 has both team types and which team fields the listing side of the form has.

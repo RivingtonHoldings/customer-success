@@ -18,7 +18,7 @@ Stellar MLS decides what each member can do in Add/Edit. Perchwell reads each me
 
 ## Save a listing for broker review
 
-Stellar's access levels can require a broker's approval before a member's listing goes live. A listing that needs approval does not go live on its own, which means it stays unpublished until the broker acts. [confirm: what a member sees after clicking Submit when broker approval is required, including any message, status, or change to the Submit button]
+A broker can require approval before listings go live for the agents in the broker's office. The broker sets this in Stellar's Broker Portal, which means it is not a setting a member changes and it does not depend on the member's access level. A listing that needs approval does not go live on its own, which means it stays unpublished until the broker acts. [confirm: what a member sees after clicking Submit when broker approval is required, including any message, status, or change to the Submit button]
 
 [confirm: whether a listing waiting for approval shows on the Listings page and under which MLS Status, and whether the member can keep editing it]
 
@@ -28,10 +28,12 @@ The broker is expected to have a view that lists the listings waiting for approv
 
 ## What assistants can do
 
-An assistant's access depends on the access level Stellar MLS assigns. Under Stellar's access levels, an office assistant can enter and modify the listings owned by their office. [confirm: what an assistant can do in Perchwell, including working on behalf of a team lead] [Teams, Assistants, and Working on Behalf of a Team Lead](https://app.notion.com/p/4228b9e0143881b4b847e4d7cb2ef8a0) covers assistants in more detail.
+An assistant's access depends on the access level Stellar MLS assigns. Under Stellar's access levels, an office assistant can enter and modify the listings owned by their office. Assistants are typically not on the roster, which means they cannot be selected as a listing or selling agent, and being off the roster does not stop them from getting Add/Edit access. [confirm: what an assistant can do in Perchwell, including working on behalf of a team lead] [Teams, Assistants, and Working on Behalf of a Team Lead](https://app.notion.com/p/4228b9e0143881b4b847e4d7cb2ef8a0) covers assistants in more detail.
 
 ## Why Edit is unavailable
 
-Manage Listings is meant to show the listings you can edit. [confirm: what a member sees when a listing cannot be edited, including whether the Edit Listing tab is dimmed and whether any message explains why]
+Manage Listings is meant to list only the listings you are allowed to edit. [confirm: what a member sees when a listing cannot be edited, including whether the Edit Listing tab is dimmed and whether any message explains why]
+
+A member who moves to a different office may lose edit access to the listings the old office keeps, because existing listings do not transfer automatically. [confirm: that P2 behaves this way]
 
 Some listings stop accepting updates after a status change. For example, Perchwell may prevent updates to a listing that has closed or expired. [confirm: which statuses stop the form from accepting a submit, and what the member sees when they try] [Close a Listing as Sold or Leased](https://app.notion.com/p/4228b9e0143881a1a81ec2e50997c016) and [Reactivate or Relist an Expired, Canceled, or Withdrawn Listing](https://app.notion.com/p/4228b9e0143881cca331d47d4f349800) cover what changes are allowed after each status.
