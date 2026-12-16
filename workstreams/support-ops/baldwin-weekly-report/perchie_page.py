@@ -1,6 +1,6 @@
 """Build the Perchie Review Loop page (one HTML file) from perchie-review.json.
 
-Each Friday run reviews 20 Baldwin conversations Perchie (Fin) handled, adds
+Each Friday run reviews 20 conversations of one market (Baldwin, CRMLS or NYC/RLS) Perchie (Fin) handled, adds
 the week to perchie-review.json, runs this script, and republishes the HTML to
 the same artifact URL, so the link in Notion never changes.
 
@@ -9,7 +9,7 @@ perchie-review.json:
   "artifact_url": "https://claude.ai/...",
   "weeks": [                      # oldest first
     {"label": "Nov 9 to 16", "year": 2026, "notion_url": "...",
-     "pool": 67,                  # Baldwin conversations Perchie handled that week
+     "pool": 67,                  # the market's conversations Perchie handled that week
      "conversations": [
        {"id": "2154...", "question": "...", "perchie_answer": "...",
         "verdict": "Correct", "cause": "None", "source_article": "file.md" | null,
@@ -35,6 +35,9 @@ the main Notion page, for notion_page.py main --perchie.
 import html
 import json
 import sys
+
+# Market name shown on the page; set from perchie-review.json "market" (default Baldwin).
+MARKET = "Baldwin"
 
 VERDICTS = ["Correct", "Partly correct", "Wrong", "No answer", "Should have handed off", "Not a Perchie question"]
 TONE = {"Correct": "good", "Partly correct": "warn", "Wrong": "bad", "No answer": "bad",
@@ -104,7 +107,7 @@ def week_block(w, open_=False):
 <div class="scroll"><table>
 <thead><tr><th>#</th><th>Verdict</th><th>Member asked</th><th>Perchie said</th><th>Cause</th><th>Source article</th><th>Fix</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
-{f'<p class="note"><a href="{e(w["notion_url"])}">This week in the Baldwin trends report</a></p>' if w.get("notion_url") else ""}
+{f'<p class="note"><a href="{e(w["notion_url"])}">This week in the {MARKET} trends report</a></p>' if w.get("notion_url") else ""}
 </details>'''
 
 
@@ -125,7 +128,10 @@ def page(data):
     live = sum(f["status"] == "Live" for w in weeks for f in w.get("fixes", []))
     open_fixes = [f for w in weeks for f in w.get("fixes", []) if f["status"] != "Live"]
     blocks = "\n".join(week_block(w, open_=(i == 0)) for i, w in enumerate(reversed(weeks)))
-    return f'''<title>Perchie Review Loop</title>
+    title = "Perchie Review Loop" if MARKET == "Baldwin" else f"{MARKET} Perchie Review Loop"
+    return f'''<!DOCTYPE html>
+<title>{title}</title>
+<meta name="claude:search" content="A weekly review of {MARKET} support chats answered by Perchie, the Intercom AI agent. Each week lists 20 conversations with a verdict, the cause of each miss, and the help center article or Perchie rule fix proposed, with its status. Also called the Perchie Review Loop or Fin answer review.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
@@ -196,8 +202,8 @@ td.num {{ font-variant-numeric: tabular-nums; }}
 </style>
 <main>
 <header class="head">
-<h1>Perchie Review Loop</h1>
-<p class="lede">Every week we read 20 Baldwin conversations Perchie answered, grade each answer, and fix the help center article or Perchie rule behind every miss. Newest week first.</p>
+<h1>{title}</h1>
+<p class="lede">Every week we read 20 {MARKET} conversations Perchie answered, grade each answer, and fix the help center article or Perchie rule behind every miss. Newest week first.</p>
 </header>
 <section class="stats">
 <div class="stat"><b>{right} of {judged}</b><span>right in the week of {e(latest["label"])}</span></div>
@@ -225,17 +231,19 @@ def toggle_md(data):
     arts = sum(f["type"] == "article" for f in fixes)
     live = sum(f["status"] == "Live" for f in fixes)
     return (
-        "Every week we read 20 Baldwin conversations Perchie (Fin) answered, grade each answer, and fix the help "
+        f"Every week we read 20 {MARKET} conversations Perchie (Fin) answered, grade each answer, and fix the help "
         "center article or Perchie rule behind every miss. The results page lists every conversation, its grade, "
         "and each fix with its status. It keeps the same link and gets a new week each Friday.\n\n"
         f"[Perchie Review Loop results]({data['artifact_url']})\n\n"
         f"**Latest, week of {w['label']}:** {right} of {judged} right, from {len(w['conversations'])} conversations "
-        f"reviewed. {len(fixes)} fixes: {arts} articles and {len(fixes) - arts} Perchie rules, "
+        f"reviewed. {len(fixes)} fixes: {arts} article{'s' if arts != 1 else ''} and "
+        f"{len(fixes) - arts} Perchie rule{'s' if len(fixes) - arts != 1 else ''}, "
         f"{live if live else 'none'} live yet.\n")
 
 
 if __name__ == "__main__":
     data = json.load(open(sys.argv[1]))
+    MARKET = data.get("market", "Baldwin")
     open(sys.argv[2], "w").write(page(data))
     if len(sys.argv) > 3 and data.get("artifact_url"):
         open(sys.argv[3], "w").write(toggle_md(data))

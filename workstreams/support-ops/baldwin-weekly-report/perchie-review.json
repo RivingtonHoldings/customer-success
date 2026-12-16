@@ -277,10 +277,11 @@
      "id": "F5",
      "type": "article",
      "target": "Listing Maintenance FAQ and What Each Listing Status Means",
-     "change": "Add \"How do I take my listing off the market?\" listing the off-market statuses an agent can select, and whether Withdrawn or Canceled must be requested from Baldwin MLS staff. Needs the rule confirmed first: the member could not see Withdrawn, and the team was still checking.",
-     "status": "Waiting on a teammate",
+     "change": "Add \"How do I take my listing off the market?\" listing the off-market statuses an agent can select, and whether Withdrawn or Canceled must be requested from Baldwin MLS staff. Needs the rule confirmed first: the member could not see Withdrawn, and the team was still checking. Confirmed Dec 5 to 11: a teammate told an agent that agents see Temp off mkt and must contact Baldwin MLS staff to withdraw a listing.",
+     "status": "Proposed",
      "conversations": [
-      "215476859616444"
+      "215476859616444",
+      "215477197227226"
      ]
     },
     {
@@ -693,6 +694,867 @@
      "conversations": [
       "215476879096586",
       "215476909124442"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Nov 23 to 28",
+   "year": 2026,
+   "notion_url": "https://app.notion.com/p/4288b9e0143881a9ab5af90295b85649",
+   "pool": 18,
+   "conversations": [
+    {
+     "id": "215476974001642",
+     "question": "The selling office in my search results grid is different from the one on the detail report; will this bug be reported and fixed?",
+     "perchie_answer": "Perchie twice offered a live agent, then said the chat would not report the bug and told the agent to send device, browser, screenshots, and Console and Network captures to Baldwin MLS staff.",
+     "verdict": "Should have handed off",
+     "cause": "Fin rule or guidance",
+     "source_article": "login-and-troubleshooting-faq.md",
+     "fix_id": "R5",
+     "source_title": "Login and Troubleshooting FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710265-login-and-troubleshooting-faq"
+    },
+    {
+     "id": "215477005693676",
+     "question": "Why won't Perchwell let me submit a listing as Active with today's MLS input date?",
+     "perchie_answer": "Acknowledged the problem and offered to connect a live agent, which the member accepted.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "add-and-edit-listings.md",
+     "fix_id": null,
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/13627189-add-and-edit-listings"
+    },
+    {
+     "id": "215477013026789",
+     "question": "Why does my subdivision search with Active and Coming Soon show no listings?",
+     "perchie_answer": "Gave no troubleshooting and only offered to connect a live agent, which the member accepted.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "filter-your-search-by-property-type-and-subtype.md",
+     "fix_id": "F23",
+     "source_title": "Filter Your Search by Property Type and Subtype",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/13922158-filter-your-search-by-property-type-and-subtype"
+    },
+    {
+     "id": "215477014921382",
+     "question": "How do I fill in the required Selling Agent and Selling Office when the buyer's agent is not a member of this MLS?",
+     "perchie_answer": "Perchie restated the problem and offered a live agent without giving an answer; the member accepted the handoff.",
+     "verdict": "No answer",
+     "cause": "Article missing",
+     "source_article": "listing-maintenance-faq.md",
+     "fix_id": "F21",
+     "source_title": "Listing Maintenance FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15199904-listing-maintenance-faq"
+    },
+    {
+     "id": "215476980298144",
+     "question": "Where did the export option go after the update?",
+     "perchie_answer": "Perchie gave the correct path (Search Results, Actions, Export CSV, Quick export or template); when the agent said the option was gone, it suggested allowing pop-ups and refreshing.",
+     "verdict": "Partly correct",
+     "cause": "Fin rule or guidance",
+     "source_article": "export-listings-to-a-csv-file.md",
+     "fix_id": "R5",
+     "source_title": "Export Listings to a CSV File",
+     "source_url": "https://support.perchwell.com/en/articles/11776740-export-listings-to-a-csv-file"
+    },
+    {
+     "id": "215477016657548",
+     "question": "Another agent says Reverse Prospecting showed one of my clients viewed her listing; how do I find which client it was?",
+     "perchie_answer": "Agent search and the Agent filter answers were right. For the client question Perchie first sent the member to Reverse Prospecting for her own listings, then, told it was not her listing, suggested checking each client's Shared Searches tab in Contacts.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "find-and-contact-buyer-s-agents-with-reverse-prospecting.md",
+     "fix_id": "F25",
+     "source_title": "Find and Contact Buyer's Agents with Reverse Prospecting",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/16201667-find-and-contact-buyer-s-agents-with-reverse-prospecting"
+    },
+    {
+     "id": "215476992073183",
+     "question": "Are my contacts getting new listing alert emails, and where do I find saved searches?",
+     "perchie_answer": "Perchie said it cannot check individual contacts, told the agent to check the saved search Recipient dropdown, alerts toggle, and contacts, then said Saved Searches is on the upper left of the Search page.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "set-up-email-alerts-for-saved-searches.md",
+     "fix_id": null,
+     "source_title": "Set Up Email Alerts for Saved Searches",
+     "source_url": "https://support.perchwell.com/en/articles/11112420-set-up-email-alerts-for-saved-searches"
+    },
+    {
+     "id": "215477029583814",
+     "question": "How do I replace a virtual tour, change the photo Facebook shows, and post a listing to my Facebook business page?",
+     "perchie_answer": "Correct on replacing the tour link in Property Details and on the first (primary) photo being the share image. For the business page it said yes, via Actions then a Share via Facebook option, or by pasting the public link.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "share-listings-with-clients-from-search.md",
+     "fix_id": "F26",
+     "source_title": "Share Listings with Clients from Search",
+     "source_url": "https://support.perchwell.com/en/articles/13903326-share-listings-with-clients-from-search"
+    },
+    {
+     "id": "215476982741099",
+     "question": "I cannot click out of photos in Chrome; how do I exit?",
+     "perchie_answer": "Perchie gave browser troubleshooting (hard refresh, clear cache, extensions, incognito), then repeatedly told the agent to report the bug to Baldwin MLS with screenshots, and suggested using Safari as a workaround.",
+     "verdict": "Should have handed off",
+     "cause": "Fin rule or guidance",
+     "source_article": "login-and-troubleshooting-faq.md",
+     "fix_id": "R5",
+     "source_title": "Login and Troubleshooting FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710265-login-and-troubleshooting-faq"
+    },
+    {
+     "id": "215476996370580",
+     "question": "How do I make an expired listing active again?",
+     "perchie_answer": "For the NRDS question it said Perchwell has no NRDS field and pointed to Contacts, MLS; for the expired listing it gave no steps and only offered to connect a live agent.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "mls-rules-and-compliance-faq.md",
+     "fix_id": "F22",
+     "source_title": "MLS Rules and Compliance FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710094-mls-rules-and-compliance-faq"
+    },
+    {
+     "id": "215476993066818",
+     "question": "How do I email a CMA report when the Email Report option is grayed out?",
+     "perchie_answer": "Perchie said Email Report only works on the Generate Report step, then suggested refreshing or clearing the browser cache when the agent was already on that step.",
+     "verdict": "Wrong",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "create-a-quick-cma-report.md",
+     "fix_id": "F20",
+     "source_title": "Create a Quick CMA Report",
+     "source_url": "https://support.perchwell.com/en/articles/13959293-create-a-quick-cma-report"
+    },
+    {
+     "id": "215477053953086",
+     "question": "How do I email a full listing report?",
+     "perchie_answer": "Perchie gave the steps: select listings in Results, Actions, Create a Report, Full Report, Next, enter emails, then Email Report. It also noted print and PDF download.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-a-full-report.md",
+     "fix_id": null,
+     "source_title": "Create a Full Report",
+     "source_url": "https://support.perchwell.com/en/articles/12816757-create-a-full-report"
+    },
+    {
+     "id": "215476987353479",
+     "question": "How do I print a one-page showing sheet, with the main photo and details, for each of my nine showings, in my showing order?",
+     "perchie_answer": "Perchie suggested Show Sheet, then Full Report, then One Pager For agent with double-sided printing, and finally pointed to the Show Sheet for dragging listings into showing order.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "create-a-one-page-report.md",
+     "fix_id": "F24",
+     "source_title": "Create a One Page Report",
+     "source_url": "https://support.perchwell.com/en/articles/12816780-create-a-one-page-report"
+    },
+    {
+     "id": "215476989360868",
+     "question": "How can I search properties by the listing agent?",
+     "perchie_answer": "Perchie said to open Filters on the Search page, find the Agent filter under Listing Details, enter the agent's name, and pick Listing, Buy-side, or both.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "search-faq.md",
+     "fix_id": null,
+     "source_title": "Search FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200328-search-faq"
+    },
+    {
+     "id": "215476991148838",
+     "question": "How can I see the listings my clients liked in their portal?",
+     "perchie_answer": "Perchie said to open the Messages panel, click the client's conversation, and choose the Liked filter in Shared properties.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "message-clients-in-perchwell.md",
+     "fix_id": null,
+     "source_title": "Message Clients in Perchwell",
+     "source_url": "https://support.perchwell.com/en/articles/12541968-message-clients-in-perchwell"
+    },
+    {
+     "id": "215476990726867",
+     "question": "Why does a listing I relisted after more than a year off the market show high DOM and CDOM?",
+     "perchie_answer": "Perchie first cited a 60-day CDOM carryover rule, then said duplicating a listing carries the old DOM and CDOM over and the agent should create a brand new listing instead.",
+     "verdict": "Wrong",
+     "cause": "Fin rule or guidance",
+     "source_article": "mls-rules-and-compliance-faq.md",
+     "fix_id": "R6",
+     "source_title": "MLS Rules and Compliance FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710094-mls-rules-and-compliance-faq"
+    },
+    {
+     "id": "215476981090277",
+     "question": "How do I set up my home screen to show my data and searches, given I cannot see any of those tools?",
+     "perchie_answer": "Perchie first gave Dashboard widget steps, then, on learning the account still showed Personal Assistant, told the agent to contact Baldwin MLS to update their membership status and permissions.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "user-settings-faq.md",
+     "fix_id": null,
+     "source_title": "User Settings FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/16180793-user-settings-faq"
+    },
+    {
+     "id": "215477010548564",
+     "question": "How can I remove vacant land from my search?",
+     "perchie_answer": "Said to open the Property Type quick filter at the upper left, find Land under Property sub type, and set it to Not; clarified it is not on the Filters tab.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "filter-your-search-by-property-type-and-subtype.md",
+     "fix_id": null,
+     "source_title": "Filter Your Search by Property Type and Subtype",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/13922158-filter-your-search-by-property-type-and-subtype"
+    }
+   ],
+   "fixes": [
+    {
+     "id": "F20",
+     "type": "article",
+     "target": "Create a Quick CMA Report",
+     "change": "In Email the Quick CMA, say to press Enter after typing each email address, and that Email Report stays grayed out until an address is entered that way. Add what happens after clicking Email Report so members do not send it several times. Use the words grayed out. Confirm the after-click behavior in the product while drafting.",
+     "status": "Proposed",
+     "conversations": [
+      "215476993066818"
+     ]
+    },
+    {
+     "id": "F21",
+     "type": "article",
+     "target": "Listing Maintenance FAQ",
+     "change": "Add \"The buyer's agent is not in this MLS\": choose Non-member in the Selling Agent and Selling Office dropdowns to move a listing to Active Under Contract or Closed. Use the words buyer agent not in MLS and selling agent not showing up.",
+     "status": "Proposed",
+     "conversations": [
+      "215477014921382"
+     ]
+    },
+    {
+     "id": "F22",
+     "type": "article",
+     "target": "Listing Maintenance FAQ, expired listings",
+     "change": "Add the words reactivate and make an expired listing active to the Duplicate section, so Perchie matches members who ask how to bring an expired listing back. Draft with F4 and F5 on the same article.",
+     "status": "Proposed",
+     "conversations": [
+      "215476996370580"
+     ]
+    },
+    {
+     "id": "F23",
+     "type": "article",
+     "target": "Filter Your Search by Property Type and Subtype",
+     "change": "Add \"My search shows no listings\": check the Property sub type choices in the Property Type quick filter, delete any map shape with the trash icon, and check filters carried in from a default search. Draft with F15 on the same article.",
+     "status": "Proposed",
+     "conversations": [
+      "215477013026789"
+     ]
+    },
+    {
+     "id": "F24",
+     "type": "article",
+     "target": "Create a One Page Report",
+     "change": "Add \"Print showing sheets\": the One Pager prints one page per listing with the main photo and details; say whether the listing order can be changed or point to the Show Sheet for showing order, and that there is no two-listings-per-page layout. Use the words showing sheet and one page per listing. Needs the order behavior confirmed in the product.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215476987353479"
+     ]
+    },
+    {
+     "id": "F25",
+     "type": "article",
+     "target": "Find and Contact Buyer's Agents with Reverse Prospecting",
+     "change": "Add a section for the buyer's agent: what the listing agent sees about your clients, and how you find which client's saved search matched that listing. Needs product to confirm what each side sees.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477016657548"
+     ]
+    },
+    {
+     "id": "F26",
+     "type": "article",
+     "target": "Share Listings with Clients from Search",
+     "change": "Correct the Facebook path (Actions, Share, then the Facebook icon), add the listing page path, say that Facebook's own window opens where the member picks where to post, and that the preview image is the listing's primary photo. Needs the path and business page behavior confirmed.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477029583814"
+     ]
+    },
+    {
+     "id": "R5",
+     "type": "rule",
+     "target": "Bug reports go to a teammate",
+     "change": "When a member reports a bug, says a menu option is missing after following the steps, or says troubleshooting did not help, ask for a screenshot and offer a teammate. Do not tell them the chat cannot report bugs, send them to Baldwin MLS staff, or repeat generic browser fixes.",
+     "status": "Proposed",
+     "conversations": [
+      "215476974001642",
+      "215476982741099",
+      "215476980298144"
+     ]
+    },
+    {
+     "id": "R6",
+     "type": "rule",
+     "target": "DOM and CDOM answers",
+     "change": "Answer DOM and CDOM reset questions only from the MLS Rules and Compliance FAQ. When a listing off the market longer than the reset limit still shows carried-over DOM or CDOM, offer a teammate and ask for the MLS number, since it may be a data issue. Perchie this week cited a 60-day rule the article does not have.",
+     "status": "Proposed",
+     "conversations": [
+      "215476990726867"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Nov 28 to Dec 5",
+   "year": 2026,
+   "notion_url": "https://app.notion.com/p/42f8b9e014388148a86ee800a5ee61f4",
+   "pool": 40,
+   "conversations": [
+    {
+     "id": "215477093104686",
+     "question": "Why does a client on an Android phone see only one property when I send a multi-listing public link?",
+     "perchie_answer": "Perchie repeated four times that the link shows one listing only if one was selected, then suggested browser troubleshooting, even after the member said it works on Apple but not Android.",
+     "verdict": "Should have handed off",
+     "cause": "Product bug or data issue",
+     "source_article": "share-listings-with-clients-from-search.md",
+     "fix_id": "R5",
+     "source_title": "Share Listings with Clients from Search",
+     "source_url": "https://support.perchwell.com/en/articles/13903326-share-listings-with-clients-from-search"
+    },
+    {
+     "id": "215477117431584",
+     "question": "Why does my search for detached homes for sale or coming soon show only a handful of results?",
+     "perchie_answer": "Perchie did not troubleshoot; it offered a live agent, and the member accepted the handoff.",
+     "verdict": "No answer",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "search-faq.md",
+     "fix_id": "F28",
+     "source_title": "Search FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200328-search-faq"
+    },
+    {
+     "id": "215477135090647",
+     "question": "How do I pull all my closed transactions by property address for 2017 to 2021?",
+     "perchie_answer": "Perchie gave Closed status, date range, and Export CSV steps, then repeated the date range steps twice when the member said results were missing, never covering the Agent filter or buy-side deals.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "create-a-search-with-filters.md",
+     "fix_id": "F29",
+     "source_title": "Create a Search with Filters",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/13903380-create-a-search-with-filters"
+    },
+    {
+     "id": "215477136339147",
+     "question": "Why does my CMA show 1.9 bedrooms for a condo?",
+     "perchie_answer": "Perchie gave no explanation and offered to connect the member to a live agent, then handed off when asked.",
+     "verdict": "No answer",
+     "cause": "Article missing",
+     "source_article": "reports-faq.md",
+     "fix_id": "F30",
+     "source_title": "Reports FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15201097-reports-faq"
+    },
+    {
+     "id": "215477176456042",
+     "question": "I closed a listing last month but it still shows in GCMLS; how do I change that?",
+     "perchie_answer": "Perchie acknowledged the issue and offered a live agent, then handed off when the member said yes.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477105988730",
+     "question": "How do I send 10 listings to a client by email?",
+     "perchie_answer": "Perchie said to select the listings on Search, click Actions then Share, use the Email button under via Public Link, add the client, and send one email with all listings.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "share-listings-with-clients-from-search.md",
+     "fix_id": null,
+     "source_title": "Share Listings with Clients from Search",
+     "source_url": "https://support.perchwell.com/en/articles/13903326-share-listings-with-clients-from-search"
+    },
+    {
+     "id": "215477093019560",
+     "question": "Why is the Analytics page not loading?",
+     "perchie_answer": "Perchie suggested a hard refresh, clearing cache and cookies, checking the connection, and trying another browser, device, or incognito window.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "login-and-troubleshooting-faq.md",
+     "fix_id": null,
+     "source_title": "Login and Troubleshooting FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710265-login-and-troubleshooting-faq"
+    },
+    {
+     "id": "215477073075423",
+     "question": "Is there a field for a buyer credit to the seller when entering a listing as Closed?",
+     "perchie_answer": "Perchie listed the Sale Data fields for a closed listing and said there is no separate buyer credit field, only Seller contributions.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "listing-detail-page-overview.md",
+     "fix_id": null,
+     "source_title": "Listing Detail Page Overview",
+     "source_url": "https://support.perchwell.com/en/articles/14074994-listing-detail-page-overview"
+    },
+    {
+     "id": "215477088500383",
+     "question": "How do I limit my Hot Sheet to only the cities I want to see?",
+     "perchie_answer": "Perchie said to build a search with the City filter, save it, then add a Hot Sheet on the Dashboard using From saved search.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "add-a-hot-sheet-to-the-dashboard.md",
+     "fix_id": null,
+     "source_title": "Add a Hot Sheet to the Dashboard",
+     "source_url": "https://support.perchwell.com/en/articles/13893409-add-a-hot-sheet-to-the-dashboard"
+    },
+    {
+     "id": "215477061484371",
+     "question": "How do I cancel my listing?",
+     "perchie_answer": "Perchie said a draft can be deleted from Manage Listings, while an active listing must be changed to Canceled by the broker, so the agent should ask their broker.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "what-each-listing-status-means.md",
+     "fix_id": null,
+     "source_title": "What Each Listing Status Means",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14709241-what-each-listing-status-means"
+    },
+    {
+     "id": "215477105661021",
+     "question": "How do I add a gate code to ShowingTime for my listing?",
+     "perchie_answer": "Perchie said to find the listing in the Dashboard Listings widget, click the ShowingTime icon, and enter the gate code in Access Instructions.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "find-listings-in-the-listings-widget.md",
+     "fix_id": null,
+     "source_title": "Find Listings in the Listings Widget",
+     "source_url": "https://support.perchwell.com/en/articles/13903171-find-listings-in-the-listings-widget"
+    },
+    {
+     "id": "215477104861670",
+     "question": "How does an admin assume the identity of an agent?",
+     "perchie_answer": "Perchie said to open Manage People, search for the agent, open their details, and click Assume identity, and noted admins, brokers, and MLS staff can do this.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "log-in-as-an-agent-with-assume-identity.md",
+     "fix_id": null,
+     "source_title": "Log In as an Agent with Assume Identity",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/16053168-log-in-as-an-agent-with-assume-identity"
+    },
+    {
+     "id": "215477085916739",
+     "question": "What is the $100/quarter amount shown at the top right of a listing page?",
+     "perchie_answer": "Perchie said it is the property's HOA fee charged quarterly and pointed to Property Details for the full HOA information.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "listing-detail-page-faq.md",
+     "fix_id": null,
+     "source_title": "Listing Detail Page FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200541-listing-detail-page-faq"
+    },
+    {
+     "id": "215477106023951",
+     "question": "How do I send 10 specific listings, entered by MLS number, to a client from Search?",
+     "perchie_answer": "Perchie explained Actions, Share, Email from the Results tab, then how to enter several MLS IDs in the MLS ID filter, select all, and share.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "search-faq.md",
+     "fix_id": null,
+     "source_title": "Search FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200328-search-faq"
+    },
+    {
+     "id": "215477111543654",
+     "question": "How do I do a CMA with a radius mile search?",
+     "perchie_answer": "Perchie said to open the listing, choose CMA Subject Property, set Distance (miles) up to 20, and click Quick Comps.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-a-cma-with-a-subject-property.md",
+     "fix_id": null,
+     "source_title": "Create a CMA with a Subject Property",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15216797-create-a-cma-with-a-subject-property"
+    },
+    {
+     "id": "215477092151884",
+     "question": "How do I add an open house to my listing?",
+     "perchie_answer": "Perchie gave the Manage Listings steps: click the calendar icon on the listing row, choose Public or Broker Only, enter date and times, and click Add.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "manage-listings-page-overview.md",
+     "fix_id": null,
+     "source_title": "Manage Listings Page Overview",
+     "source_url": "https://support.perchwell.com/en/articles/13623016-manage-listings-page-overview"
+    },
+    {
+     "id": "215477113249239",
+     "question": "How can I find all of the deals I have been part of?",
+     "perchie_answer": "Perchie said to open each closed listing's detail page and check the Sale Data section, or look a listing up with the search bar.",
+     "verdict": "Wrong",
+     "cause": "Wrong article retrieved",
+     "source_article": "search-faq.md",
+     "fix_id": "F29",
+     "source_title": "Search FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200328-search-faq"
+    },
+    {
+     "id": "215477168708929",
+     "question": "Where do I see the name of a property's owner?",
+     "perchie_answer": "Perchie pointed to the CRS Property Report under Actions, then Integrations, on the Listing Detail page, which includes ownership and tax records.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "access-integrations-from-the-dashboard-or-a-listing.md",
+     "fix_id": null,
+     "source_title": "Access Integrations from the Dashboard or a Listing",
+     "source_url": "https://support.perchwell.com/en/articles/13903183-access-integrations-from-the-dashboard-or-a-listing"
+    },
+    {
+     "id": "215477129232850",
+     "question": "How can I tell if my contact is getting listings from the saved search I set up for them?",
+     "perchie_answer": "Perchie said to check the Recipient dropdown on the saved search and the Notifications column in My Searches, and that alerts send only when there is new activity.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "set-up-email-alerts-for-saved-searches.md",
+     "fix_id": null,
+     "source_title": "Set Up Email Alerts for Saved Searches",
+     "source_url": "https://support.perchwell.com/en/articles/11112420-set-up-email-alerts-for-saved-searches"
+    },
+    {
+     "id": "215477131935958",
+     "question": "Why is the Email Report button unavailable when the email fields are filled in?",
+     "perchie_answer": "Perchie said to fill in Emails and Email Subject, then repeatedly suggested browser fixes like clearing cache, incognito, and restarting.",
+     "verdict": "Wrong",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "create-a-full-report.md",
+     "fix_id": "F27",
+     "source_title": "Create a Full Report",
+     "source_url": "https://support.perchwell.com/en/articles/12816757-create-a-full-report"
+    }
+   ],
+   "fixes": [
+    {
+     "id": "F27",
+     "type": "article",
+     "target": "Create a Full Report, Email the Full Report",
+     "change": "Change step 1 to say press Enter after typing each email address so it is added, that Email Report stays grayed out until then, and that no sent confirmation appears. Copy the same step into the other report articles with an Email Report step. Use the words email report button grayed out and will not send. This week 3 more chats hit it (a Full Report and two CMAs), and Perchie gave the old steps twice. Draft with F20 (Quick CMA).",
+     "status": "Proposed",
+     "conversations": [
+      "215477131935958"
+     ]
+    },
+    {
+     "id": "F28",
+     "type": "article",
+     "target": "Search FAQ",
+     "change": "Add \"My search shows fewer listings than I expected\": check for a map boundary, review every active filter such as Zoning, and use NOT on Structure Style to leave out condos and townhomes instead of picking many types. Draft with F23 on the property type article.",
+     "status": "Proposed",
+     "conversations": [
+      "215477117431584"
+     ]
+    },
+    {
+     "id": "F29",
+     "type": "article",
+     "target": "Search FAQ and Create a Search with Filters",
+     "change": "Add \"See all my past transactions\": set Status to Closed with a date range, use the Agent filter with your own name, and switch it to Buy for deals where you represented the buyer; point to the Agent Ranking report for a production view. Use the words my past transactions, my closed sales, and all my deals. Four chats asked this week, two through Perchie.",
+     "status": "Proposed",
+     "conversations": [
+      "215477113249239",
+      "215477135090647"
+     ]
+    },
+    {
+     "id": "F30",
+     "type": "article",
+     "target": "Reports FAQ",
+     "change": "Add \"Why does my CMA show 1.9 beds?\": the Averages row averages every column, which means beds and baths can show decimals. Use the words decimal beds and average bedrooms.",
+     "status": "Proposed",
+     "conversations": [
+      "215477136339147"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Dec 5 to 11",
+   "year": 2026,
+   "notion_url": "https://app.notion.com/p/4368b9e0143881e6937ae39f5c952b6d",
+   "pool": 37,
+   "conversations": [
+    {
+     "id": "215477185835840",
+     "question": "Why are only some of the active units in a condo complex showing up in my search?",
+     "perchie_answer": "Perchie restated the problem and immediately offered a live agent or asked for more details, without giving any search guidance.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "search-for-condos-subdivisions-and-communities.md",
+     "fix_id": "R4",
+     "source_title": "Search for Condos, Subdivisions, and Communities",
+     "source_url": "https://support.perchwell.com/en/articles/15363551-search-for-condos-subdivisions-and-communities"
+    },
+    {
+     "id": "215477188521305",
+     "question": "How do I change my listing's status when the selling agent and broker are not in the Baldwin MLS roster?",
+     "perchie_answer": "Perchie restated the problem and offered a live agent without giving an answer.",
+     "verdict": "No answer",
+     "cause": "Article missing",
+     "source_article": "add-and-edit-listings.md",
+     "fix_id": "F21",
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/13627189-add-and-edit-listings"
+    },
+    {
+     "id": "215477193839346",
+     "question": "How do I see closed sales in a condo subdivision going back to 2024 through today?",
+     "perchie_answer": "Perchie correctly gave the Subdivision/Condo filter plus Closed status, then for the date gave the Date range tab steps and a vague tip to adjust the calendar year.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "filter-your-search-by-status-and-price-changes.md",
+     "fix_id": "F31",
+     "source_title": "Filter Your Search by Status and Price Changes",
+     "source_url": "https://support.perchwell.com/en/articles/11010696-filter-your-search-by-status-and-price-changes"
+    },
+    {
+     "id": "215477197227226",
+     "question": "How do I withdraw a listing?",
+     "perchie_answer": "Perchie said to edit the listing and change its status to Withdrawn, then offered a live agent when the member said only Temp off mkt was available.",
+     "verdict": "Wrong",
+     "cause": "Article missing",
+     "source_article": "what-each-listing-status-means.md",
+     "fix_id": "F5",
+     "source_title": "What Each Listing Status Means",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14709241-what-each-listing-status-means"
+    },
+    {
+     "id": "215477211644905",
+     "question": "The Listing Performance Report is no longer an option when I try to run an activity report for my listing.",
+     "perchie_answer": "Acknowledged the missing option and offered a live agent straight away, without giving any steps; the member accepted the handoff.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "create-a-listing-performance-report.md",
+     "fix_id": "R4",
+     "source_title": "Create a Listing Performance Report",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/18301456-create-a-listing-performance-report"
+    },
+    {
+     "id": "215477241683925",
+     "question": "My emailed Listing Report of 200+ listings shows only the first page and no attachment; how do I get the rest?",
+     "perchie_answer": "Restated the problem and offered to connect the agent with a live agent, then handed off when the agent agreed.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-a-listing-report.md",
+     "fix_id": null,
+     "source_title": "Create a Listing Report",
+     "source_url": "https://support.perchwell.com/en/articles/8955755-create-a-listing-report"
+    },
+    {
+     "id": "215477260848273",
+     "question": "As the firm's MLS coordinator, why do I have to assume an identity every time to edit listings or reach the search page, and is there an easier way?",
+     "perchie_answer": "Gave no answer; acknowledged the frustration and offered to connect the member to a live agent, which the member accepted.",
+     "verdict": "No answer",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "user-settings-faq.md",
+     "fix_id": "F32",
+     "source_title": "User Settings FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/16180793-user-settings-faq"
+    },
+    {
+     "id": "215477209489663",
+     "question": "Is tagging the same as inviting a client to Perchwell?",
+     "perchie_answer": "Said no: inviting gives the client a portal to message and collaborate, while a Tag organizes and shares listings without the client needing a login.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "client-collaboration-faq.md",
+     "fix_id": null,
+     "source_title": "Client Collaboration FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15201114-client-collaboration-faq"
+    },
+    {
+     "id": "215477211861591",
+     "question": "How do I create a CMA? I need to do three.",
+     "perchie_answer": "Gave two paths: CMA Subject Property from a listing's Actions menu with Quick Comps, and Quick CMA from selected search results via Actions, Create a Report; repeated the steps when the member replied unclearly.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-a-cma-with-a-subject-property.md",
+     "fix_id": null,
+     "source_title": "Create a CMA with a Subject Property",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15216797-create-a-cma-with-a-subject-property"
+    },
+    {
+     "id": "215477195026364",
+     "question": "How do I find the newest listings posted in a specific city?",
+     "perchie_answer": "Perchie pointed to the Dashboard Listings widget with the Active filter, which lists newest first, and mentioned the Scope setting, but did not address limiting results to the city.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "search-faq.md",
+     "fix_id": "F33",
+     "source_title": "Search FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15200328-search-faq"
+    },
+    {
+     "id": "215477213932656",
+     "question": "How do I duplicate a listing?",
+     "perchie_answer": "Said to select the listing's checkbox on Manage Listings and click Duplicate at the bottom; the copy appears as a draft to edit with the pencil icon.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "manage-listings-page-overview.md",
+     "fix_id": null,
+     "source_title": "Manage Listings Page Overview",
+     "source_url": "https://support.perchwell.com/en/articles/13623016-manage-listings-page-overview"
+    },
+    {
+     "id": "215477196830899",
+     "question": "How do I pull an activity report for my listing for a specific period, and what time frame does it cover?",
+     "perchie_answer": "Perchie gave the Listing Performance Report steps from the listing's Actions menu, then explained it has no custom time frame and its activity sections cover all time.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-a-listing-performance-report.md",
+     "fix_id": null,
+     "source_title": "Create a Listing Performance Report",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/18301456-create-a-listing-performance-report"
+    },
+    {
+     "id": "215477199992924",
+     "question": "Where do I find my own agent MLS ID?",
+     "perchie_answer": "First said to open Contacts, then My MLS to search the agent roster; when the agent said they meant their own ID, Perchie said it was not covered and gave the Baldwin MLS office email and phone.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "login-and-troubleshooting-faq.md",
+     "fix_id": "F34",
+     "source_title": "Login and Troubleshooting FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710265-login-and-troubleshooting-faq"
+    },
+    {
+     "id": "215477210800353",
+     "question": "How do I edit the photos on my listing and change their order?",
+     "perchie_answer": "Pointed to the Media section of the Add/Edit form (upload, drag, trash icon), then gave the Order photos, drag by the six dots, Confirm order, then save steps.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "add-and-edit-listings.md",
+     "fix_id": null,
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/13627189-add-and-edit-listings"
+    },
+    {
+     "id": "215477209898187",
+     "question": "How can I see the listings my client favorited from the saved search alerts I set up for her?",
+     "perchie_answer": "First pointed to the Liked filter in Shared properties in Messages; after the agent clarified, said saved search alert listings do not show there and suggested opening the saved search results, without saying where the client's likes appear.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "client-collaboration-faq.md",
+     "fix_id": "F35",
+     "source_title": "Client Collaboration FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15201114-client-collaboration-faq"
+    },
+    {
+     "id": "215477243517072",
+     "question": "Why is the print preview often blank when I print One Page Reports in Safari on a Mac?",
+     "perchie_answer": "Gave pop-up, download, cache, extension, and private-window steps, suggested Chrome, then told the agent to report it to Baldwin MLS staff with console screenshots.",
+     "verdict": "Should have handed off",
+     "cause": "Fin rule or guidance",
+     "source_article": "login-and-troubleshooting-faq.md",
+     "fix_id": "R5",
+     "source_title": "Login and Troubleshooting FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14710265-login-and-troubleshooting-faq"
+    },
+    {
+     "id": "215477208937323",
+     "question": "What does the check mark on a map boundary do, and can I remove columns like HOA fee from search results?",
+     "perchie_answer": "Explained the check mark includes listings inside a drawn boundary and X excludes them, that matches show on the Results tab, and how to use Columns to remove fields and save a column template.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "filter-your-search-with-map-tools.md",
+     "fix_id": null,
+     "source_title": "Filter Your Search with Map Tools",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/14744497-filter-your-search-with-map-tools"
+    },
+    {
+     "id": "215477241744448",
+     "question": "Where do I add a virtual tour on a new listing, does the floor plan go in the photos, and what do I enter for unknown waterfront footage on a condo?",
+     "perchie_answer": "Pointed to the three virtual tour fields at the end of Property Details, said a floor plan can be uploaded under Documents, and referred the waterfront question to MLS staff.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "listing-maintenance-faq.md",
+     "fix_id": null,
+     "source_title": "Listing Maintenance FAQ",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/15199904-listing-maintenance-faq"
+    },
+    {
+     "id": "215477210349028",
+     "question": "How do I email more than one listing from my inventory in Manage Listings?",
+     "perchie_answer": "Said to go to Search, Results, check the listings, then Actions, Share, Email, which sends one link to all selected listings.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "manage-listings-page-overview.md",
+     "fix_id": "F36",
+     "source_title": "Manage Listings Page Overview",
+     "source_url": "https://support.perchwell.com/en/articles/13623016-manage-listings-page-overview"
+    },
+    {
+     "id": "215477215925656",
+     "question": "How do I look for homes for lease?",
+     "perchie_answer": "Said to open Search, click the Property Type quick filter in the upper left, select Lease, then narrow with price, beds, baths, or location.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "filter-your-search-by-property-type-and-subtype.md",
+     "fix_id": null,
+     "source_title": "Filter Your Search by Property Type and Subtype",
+     "source_url": "https://support.perchwell.com/baldwin/en/articles/13922158-filter-your-search-by-property-type-and-subtype"
+    }
+   ],
+   "fixes": [
+    {
+     "id": "F31",
+     "type": "article",
+     "target": "Filter Your Search by Status and Price Changes, Set a reporting period",
+     "change": "Open the section with the member's words: to see closed sales from a past date through today, such as since January 2024, use the Reporting period tab, not Date range. Say in the Date range steps that the month name above the calendar changes the year. Perchie found the article but gave the Date range steps, and the agent could not set an end date in 2026.",
+     "status": "Proposed",
+     "conversations": [
+      "215477193839346"
+     ]
+    },
+    {
+     "id": "F32",
+     "type": "article",
+     "target": "User Settings FAQ, or Log In as an Agent with Assume Identity",
+     "change": "Add \"I'm an assistant or MLS coordinator. Why do I have to assume an identity to search or edit listings?\": an assistant's own account opens to the Dashboard and works through Log in as; what your own account can do comes from your membership type with Baldwin REALTORS, so contact the MLS to change it. Use the words assume identity every time and MLS coordinator.",
+     "status": "Proposed",
+     "conversations": [
+      "215477260848273"
+     ]
+    },
+    {
+     "id": "F33",
+     "type": "article",
+     "target": "Search FAQ",
+     "change": "Add \"Find the newest listings in a city\": on the Search page set City and Active status, then sort by list date, or use a short status date window. Say the Dashboard Listings widget cannot filter by city. Use the words newest listings, just listed, and latest listings.",
+     "status": "Proposed",
+     "conversations": [
+      "215477195026364"
+     ]
+    },
+    {
+     "id": "F34",
+     "type": "article",
+     "target": "Login and Troubleshooting FAQ",
+     "change": "Add \"Where do I find my own agent MLS ID?\" with where it shows in Perchwell. Needs a teammate to confirm where the member's own MLS ID appears (profile page or the MLS roster) before drafting.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477199992924"
+     ]
+    },
+    {
+     "id": "F35",
+     "type": "article",
+     "target": "Client Collaboration FAQ",
+     "change": "Add \"Where do I see listings my client liked from saved search alert emails?\" Needs product to confirm whether likes from alert emails show anywhere for the agent, and whether linking the saved search to a Tag shows them on the Tags page. Draft with F7. Until then Perchie should hand off rather than send the agent to search results.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477209898187"
+     ]
+    },
+    {
+     "id": "F36",
+     "type": "article",
+     "target": "Manage Listings Page Overview",
+     "change": "Add \"Email several of my listings to a client\": say which path to use, Search with your own listings selected, then Actions, Share. Needs a teammate first: the Manage Listings path (select, View listings, Share) shares only one listing this week (PWEB-24052), so confirm whether the fix lands before the article names it.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477210349028"
      ]
     }
    ]

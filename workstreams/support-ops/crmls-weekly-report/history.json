@@ -1,0 +1,65 @@
+{
+  "notion_page_id": "4388b9e0143881938f28c5acc1beb841",
+  "market": "CRMLS",
+  "weeks": [
+    {
+      "label": "Dec 5 to 11",
+      "start": 1796517600,
+      "end": 1797047883,
+      "complete": true,
+      "conversations": 21,
+      "themes": {
+        "Printing and reports": 0,
+        "Listing status changes": 0,
+        "Listing entry and duplicating": 0,
+        "Finding listings and search": 9,
+        "Contacts and client sharing": 6,
+        "Agent phone numbers": 0,
+        "Missing subdivisions and areas": 0,
+        "Listing documents and photos": 0,
+        "Listing data accuracy (CDOM, HOA)": 0,
+        "Seller activity report": 0,
+        "Login and account access": 2,
+        "Social sharing and syndication": 0,
+        "Other": 4
+      },
+      "signals": {
+        "Fin handed to a teammate": 5,
+        "Fin thumbs down": 0,
+        "Member ratings of 1 or 2 out of 5": 0,
+        "Member ratings of 4 or 5 out of 5": 0
+      },
+      "kinds": {
+        "question": 20,
+        "feedback": 1
+      },
+      "note": "First week of the CRMLS report, built December 16, 2026 from the Baldwin run's Intercom pages for the same window. All 21 read in full; 22 empty, internal, or staff test chats left out.",
+      "notion_url": "https://app.notion.com/p/4388b9e01438812f8515de055ca69d14",
+      "slides_url": "https://docs.google.com/presentation/d/1f4uEvqyvVm9APTdGnXkxPBnlTEF8QX6E3wc9QRxsUAY/edit"
+    }
+  ],
+  "persisting": [
+    {
+      "issue": "CRMLS escalation rule sends how-to questions to the CRMLS phone line",
+      "first_seen": "Dec 5 to 11",
+      "reports": 5,
+      "status": "Perchie rule R1 proposed",
+      "last_report": "Dec 5 to 11"
+    },
+    {
+      "issue": "Tags renamed Workspaces; Perchie and articles mix the two names",
+      "first_seen": "Dec 5 to 11",
+      "reports": 4,
+      "status": "Perchie fix F1, waiting on a check of the Workspaces rebrand port",
+      "last_report": "Dec 5 to 11"
+    },
+    {
+      "issue": "Finding your own listings in the mobile app",
+      "first_seen": "Dec 5 to 11",
+      "reports": 2,
+      "status": "Perchie fix F4, waiting on a teammate",
+      "last_report": "Dec 5 to 11"
+    }
+  ],
+  "persisting_note": "Started with the week of Dec 5 to 11 from issues reported twice or more that week."
+}

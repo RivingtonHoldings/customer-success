@@ -4,7 +4,8 @@ Evergreen support content that outlives any single project. Nothing here has an 
 
 ## What lives here
 
-- `baldwin-weekly-report/` - Runbook (`baldwin-weekly-trends-runbook.md`), scripts, and theme history for the weekly Baldwin trends Notion page (one child page per week) and that week's slides deck, built by the `/baldwin-weekly-trends` skill, which one scheduled task on Kevin's Mac runs every Friday at 10 PM Eastern. Its staging data goes in `confidential/`.
+- `baldwin-weekly-report/` - Runbook (`baldwin-weekly-trends-runbook.md`), scripts, and theme history for the weekly Baldwin trends Notion page (one child page per week) and that week's slides deck, built by the `/baldwin-weekly-trends` skill, which one scheduled task on Kevin's Mac runs every Friday at 10 PM Eastern. Its staging data goes in `confidential/`. Its scripts (`collect.py --market`, `notion_page.py`, `perchie_page.py`) are shared with the CRMLS and NYC/RLS reports, so a change there affects all three.
+- `crmls-weekly-report/` and `rls-weekly-report/` - The CRMLS and NYC/RLS versions of the Baldwin weekly trends report, set up December 16, 2026 with the same rules and format. Each holds a runbook that lists only what differs from the Baldwin runbook, plus its own `history.json` and `perchie-review.json`. Each has its own Notion page, Perchie results page, weekly slides deck, and scheduled task on Kevin's Mac (CRMLS Fridays 10:30 PM, NYC/RLS Fridays 11 PM Eastern). Staging data goes in `confidential/crmls-weekly-report/` and `confidential/rls-weekly-report/`.
 - `macros/` - Paste-ready Intercom macro drafts, one file per feature, named `YYYY-MM-DD-<feature-slug>-macros.md`. Every file is listed in `macros/README.md`, which is the index the `/intercom-macros` skill reads before drafting so it updates an existing macro instead of duplicating it.
 
 ## Rules

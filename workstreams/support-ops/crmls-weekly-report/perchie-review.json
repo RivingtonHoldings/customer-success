@@ -1,0 +1,293 @@
+{
+ "market": "CRMLS",
+ "artifact_url": "https://claude.ai/artifact/XKKvkaRDZn2gnr1BfjQvBF",
+ "weeks": [
+  {
+   "label": "Dec 5 to 11",
+   "year": 2026,
+   "notion_url": "https://app.notion.com/p/4388b9e01438812f8515de055ca69d14",
+   "pool": 19,
+   "conversations": [
+    {
+     "id": "215477221851362",
+     "question": "How do I find flood zone maps?",
+     "perchie_answer": "Gave no answer: the CRMLS Escalation AI category rule fired, Perchie said it was connecting a live agent, and the workflow sent the member to CRMLS Customer Care and closed the chat.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "customize-your-search-results-view.md",
+     "fix_id": "R1",
+     "source_title": "Customize Your Search Results View",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234037-customize-your-search-results-view"
+    },
+    {
+     "id": "215477221944168",
+     "question": "Can I email a question to get help, or do I have to call?",
+     "perchie_answer": "Perchie said it was connecting a live agent, then the workflow gave the CRMLS Customer Care phone number and closed the chat.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": null,
+     "fix_id": "R1",
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477232570334",
+     "question": "How do I add listings to a cart for a client?",
+     "perchie_answer": "Perchie said it was connecting a live agent, then the workflow gave the CRMLS Customer Care phone number and closed the chat.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "add-listings-to-a-tag.md",
+     "fix_id": "R1",
+     "source_title": "Add Listings to a Tag",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18233325-add-listings-to-a-tag"
+    },
+    {
+     "id": "215477232621393",
+     "question": "How do I update a Hot Sheet?",
+     "perchie_answer": "Perchie said it was connecting a live agent, then the workflow gave the CRMLS Customer Care phone number and closed the chat.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "add-a-hot-sheet-to-the-dashboard.md",
+     "fix_id": "R1",
+     "source_title": "Add a Hot Sheet to the Dashboard",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18232986-add-a-hot-sheet-to-the-dashboard"
+    },
+    {
+     "id": "215477232630919",
+     "question": "How do I create a saved search?",
+     "perchie_answer": "Perchie said it was connecting a live agent, then the workflow gave the CRMLS Customer Care phone number and closed the chat.",
+     "verdict": "No answer",
+     "cause": "Fin rule or guidance",
+     "source_article": "search-page-overview.md",
+     "fix_id": "R1",
+     "source_title": "Search Page Overview",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234118-search-page-overview"
+    },
+    {
+     "id": "215477233122727",
+     "question": "How do I create a saved search?",
+     "perchie_answer": "Perchie said to set filters on Search, click Save in the upper left, name the search, and save, after which it appears under Saved Searches.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "search-page-overview.md",
+     "fix_id": null,
+     "source_title": "Search Page Overview",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234118-search-page-overview"
+    },
+    {
+     "id": "215477198053341",
+     "question": "How do I add individual listings to a Tag?",
+     "perchie_answer": "Gave the desktop steps (select listings, Actions, Share, pick the Tag under via Tag, Add Listings) and the mobile three-dot menu Add Tag steps, still using the Tag name.",
+     "verdict": "Partly correct",
+     "cause": "Article wrong or out of date",
+     "source_article": "add-listings-to-a-tag.md",
+     "fix_id": "F1",
+     "source_title": "Add Listings to a Tag",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18233325-add-listings-to-a-tag"
+    },
+    {
+     "id": "215477244907373",
+     "question": "Where are the calculators, including the Financial Calculators?",
+     "perchie_answer": "Pointed to the Mortgage & Tax tab on the Listing Detail Page for payment estimates, said there is no separate Financial Calculators section, and mentioned MLS Integrations.",
+     "verdict": "Partly correct",
+     "cause": "Article unclear or missing the member's words",
+     "source_article": "find-familiar-features-by-their-perchwell-names.md",
+     "fix_id": "F2",
+     "source_title": "Find Familiar Features by Their Perchwell Names",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18247301-find-familiar-features-by-their-perchwell-names"
+    },
+    {
+     "id": "215477210862043",
+     "question": "Why does my client see a message that their Perchwell access has been suspended?",
+     "perchie_answer": "Said the message usually means the client has not activated the account, and suggested accepting the invitation, using Forgot Password, or resending the invite from the contact profile.",
+     "verdict": "Should have handed off",
+     "cause": "Article missing",
+     "source_article": "invite-clients-to-perchwell-and-resend-invitations.md",
+     "fix_id": "F3",
+     "source_title": "Invite Clients to Perchwell and Resend Invitations",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18516368-invite-clients-to-perchwell-and-resend-invitations"
+    },
+    {
+     "id": "215477239812583",
+     "question": "How do I find my listings?",
+     "perchie_answer": "Said to open the Dashboard and use the Listings widget in the upper right corner, without mentioning Scope by My Listings or the mobile app.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "search-in-the-perchwell-mobile-app.md",
+     "fix_id": "F4",
+     "source_title": "Search in the Perchwell Mobile App",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234422-search-in-the-perchwell-mobile-app"
+    },
+    {
+     "id": "215477210018690",
+     "question": "How do I create a Tag, and where is the Tags page?",
+     "perchie_answer": "Gave New Tag steps from the Tags page, then said to click Tags in the top navigation bar; it never mentioned that Tags are now Workspaces.",
+     "verdict": "Wrong",
+     "cause": "Article wrong or out of date",
+     "source_article": "create-and-edit-a-tag.md",
+     "fix_id": "F1",
+     "source_title": "Create and Edit a Tag",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18233266-create-and-edit-a-tag"
+    },
+    {
+     "id": "215477250984021",
+     "question": "Where are the calculators, what is a Tag, how do you edit or delete a saved search, how do you rearrange Dashboard widgets, what address do notifications come from, and how do you hide the map?",
+     "perchie_answer": "Answered all six from the help center; most steps matched, but the Dashboard answer listed the widget checkboxes as Contacts, Saved Search, and Workspaces instead of Tags.",
+     "verdict": "Partly correct",
+     "cause": "Wrong article retrieved",
+     "source_article": "customize-your-dashboard.md",
+     "fix_id": "F1",
+     "source_title": "Customize Your Dashboard",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18232992-customize-your-dashboard"
+    },
+    {
+     "id": "215477239827624",
+     "question": "How do I find my own listings in the mobile app?",
+     "perchie_answer": "First described the general mobile Search tab, then said the mobile app has no My Listings widget and to search by address, MLS ID, name, or email.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "search-in-the-perchwell-mobile-app.md",
+     "fix_id": "F4",
+     "source_title": "Search in the Perchwell Mobile App",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234422-search-in-the-perchwell-mobile-app"
+    },
+    {
+     "id": "215477265269638",
+     "question": "How do I opt in to Perchwell emails, and how do I opt back in after opting out?",
+     "perchie_answer": "Said emails start when an agent adds you to a saved search with alerts on, and to opt back in ask the agent to re-share the search or send a new invitation.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "unsubscribe-from-saved-search-alert-emails.md",
+     "fix_id": null,
+     "source_title": "Unsubscribe from Saved Search Alert Emails",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18232828-unsubscribe-from-saved-search-alert-emails"
+    },
+    {
+     "id": "215477251511055",
+     "question": "How do you hide the map, what address do notifications come from, where are the calculators, how do you edit or delete a saved search, and how do you rearrange Dashboard widgets?",
+     "perchie_answer": "Answered all five correctly from the help center except the Dashboard answer, which again listed a Workspaces checkbox instead of Tags.",
+     "verdict": "Partly correct",
+     "cause": "Wrong article retrieved",
+     "source_article": "customize-your-dashboard.md",
+     "fix_id": "F1",
+     "source_title": "Customize Your Dashboard",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18232992-customize-your-dashboard"
+    },
+    {
+     "id": "215477261984690",
+     "question": "How do I set the map to my area when Perchwell starts up?",
+     "perchie_answer": "Said to start a new search, set the map, save it, and save it as a Template Search so new searches start with that map.",
+     "verdict": "Partly correct",
+     "cause": "Fin rule or guidance",
+     "source_article": "create-a-template-search.md",
+     "fix_id": "F5",
+     "source_title": "Create a Template Search",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18234015-create-a-template-search"
+    },
+    {
+     "id": "215477245776338",
+     "question": "Where can I find Market Watch?",
+     "perchie_answer": "Said Market Watch is called a Hot Sheet and to add a Hot Sheet widget on the Dashboard, noting you can add several.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "what-changed-when-you-moved-to-perchwell.md",
+     "fix_id": null,
+     "source_title": "What Changed When You Moved to Perchwell",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18247297-what-changed-when-you-moved-to-perchwell"
+    },
+    {
+     "id": "215477245337402",
+     "question": "What is a tag, and how do I create one?",
+     "perchie_answer": "Said a tag keeps listings organized for a contact, then gave the Actions, Share, Select a Tag, Create New Tag steps and the Create Tag toggle on a new contact.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "create-and-edit-a-tag.md",
+     "fix_id": null,
+     "source_title": "Create and Edit a Tag",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18233266-create-and-edit-a-tag"
+    },
+    {
+     "id": "215477251140096",
+     "question": "How do I opt back in to Perchwell alert emails, and what address do they come from?",
+     "perchie_answer": "Said to ask the agent to re-share the saved search or send a new invitation, and that the emails come from no-reply@perchwell.com.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "unsubscribe-from-saved-search-alert-emails.md",
+     "fix_id": null,
+     "source_title": "Unsubscribe from Saved Search Alert Emails",
+     "source_url": "https://support.perchwell.com/crmls/en/articles/18232828-unsubscribe-from-saved-search-alert-emails"
+    }
+   ],
+   "fixes": [
+    {
+     "id": "R1",
+     "type": "rule",
+     "target": "CRMLS Escalation AI category rule (33517) in the CRMLS - Joshua Tree workflow",
+     "change": "Stop the rule from firing on Perchwell how-to questions. This week it caught a saved search, a Hot Sheet edit, adding listings to a cart (a Tag), a flood zone map layer, and a question about emailing support, and each member got the CRMLS Customer Care phone number and a closed chat instead of an answer. The same saved search question got the right answer when the rule did not fire. Keep the rule for what CRMLS staff must handle, such as membership, billing, and MLS rules, and give Perchie the list of support channels so it can answer how to reach support.",
+     "status": "Proposed",
+     "conversations": [
+      "215477221851362",
+      "215477221944168",
+      "215477232570334",
+      "215477232621393",
+      "215477232630919"
+     ]
+    },
+    {
+     "id": "F1",
+     "type": "article",
+     "target": "Create and Edit a Tag, Add Listings to a Tag, Tags Page Overview, Customize Your Dashboard",
+     "change": "Make the Tags to Workspaces rename consistent. Perchie gave New Tag steps and a Tags menu item, while a teammate told the same MLS staff member that Tags are now Workspaces, and in two Dashboard answers it named a Workspaces checkbox where the article says Tags. Open each article with 'Tags are now called Workspaces' and keep Tag as a synonym. Waiting on a teammate: the CRMLS Workspaces rebrand port (31 live articles) may already cover this, so check the live articles before drafting and mark this Live if it does.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477210018690",
+      "215477198053341",
+      "215477250984021",
+      "215477251511055"
+     ]
+    },
+    {
+     "id": "F2",
+     "type": "article",
+     "target": "Find Familiar Features by Their Perchwell Names",
+     "change": "Add a row for Financial Calculators (and the Financial Amortizer) that points to Mortgage & Tax on the Listing Detail Page, and use the word calculator in Listing Detail Page Overview, so Perchie answers instead of saying no such section exists.",
+     "status": "Proposed",
+     "conversations": [
+      "215477244907373"
+     ]
+    },
+    {
+     "id": "F3",
+     "type": "article",
+     "target": "Invite Clients to Perchwell and Resend Invitations",
+     "change": "Add what the 'Your Perchwell access has been suspended' message means for an invited client and what to do. Perchie guessed that the client had not accepted the invitation. Needs product to confirm what triggers the message first; until then Perchie should hand account access errors to a teammate.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477210862043"
+     ]
+    },
+    {
+     "id": "F4",
+     "type": "article",
+     "target": "Search in the Perchwell Mobile App",
+     "change": "Add 'Find your own listings in the mobile app'. One agent asked twice and got the desktop Listings widget, then 'there is no My Listings widget on mobile'. Needs a teammate to confirm the best way on mobile (an agent name search or a saved search on your agent ID) before drafting.",
+     "status": "Waiting on a teammate",
+     "conversations": [
+      "215477239812583",
+      "215477239827624"
+     ]
+    },
+    {
+     "id": "F5",
+     "type": "article",
+     "target": "Create a Template Search",
+     "change": "Add a one-line summary at the top: save the search with the map set to your area, then click the star in My Searches to make it your Template Search. Perchie gave the save step and dropped the star step. Use the words open the map to my area by default.",
+     "status": "Proposed",
+     "conversations": [
+      "215477261984690"
+     ]
+    }
+   ]
+  }
+ ]
+}

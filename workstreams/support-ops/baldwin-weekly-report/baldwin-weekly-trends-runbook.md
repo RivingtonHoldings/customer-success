@@ -67,7 +67,7 @@ Every non-test conversation goes into exactly one theme. Use these names so the 
 
 One-off context from Kevin for a specific week. Use it in that week's report, then delete the note once that week's run has finished.
 
-- **Week starting Nov 23, 2026 (Thanksgiving):** Thanksgiving is Thursday, November 26, and members may be off from then through the weekend. If volume is low, name the holiday as the main reason in the opening line and the volume macro-trend, rather than reading it as a trend, and compare only the Monday to Wednesday days with earlier weeks. (Kevin, November 24, 2026)
+None right now.
 
 ## Weekly run
 

@@ -1,0 +1,200 @@
+{
+ "market": "NYC/RLS",
+ "artifact_url": "https://claude.ai/artifact/LWqDnPonEvvubZKPgS5cf1",
+ "weeks": [
+  {
+   "label": "Dec 5 to 11",
+   "year": 2026,
+   "notion_url": "https://app.notion.com/p/4388b9e0143881fdb26be4c5d70fa176",
+   "pool": 13,
+   "conversations": [
+    {
+     "id": "215477212904392",
+     "question": "My rental listing from yesterday disappeared; where is it?",
+     "perchie_answer": "Perchie apologized, asked for the MLS ID, and routed the member to a live agent.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477213330614",
+     "question": "A sale closed a month ago but Perchwell will not let me mark the expired listing as sold.",
+     "perchie_answer": "Perchie apologized and routed the member to a live agent, asking for any extra details.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477222995323",
+     "question": "The member asked for a live representative about a deleted listing.",
+     "perchie_answer": "Perchie said someone would assist and asked for details about the issue, then handed off.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477223888532",
+     "question": "The member asked for a live agent.",
+     "perchie_answer": "Perchie offered once to help with more details, and when the member repeated the request it connected them to a live agent.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477225440474",
+     "question": "Why is the page blank when I try to add a new listing?",
+     "perchie_answer": "Perchie assumed the agent had already reset and updated the app and told them to request a live agent; it gave no browser troubleshooting.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": null,
+     "fix_id": "F1",
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477246478320",
+     "question": "A listing has closed but Perchwell still shows it in contract; can you update it?",
+     "perchie_answer": "Perchie acknowledged the problem and routed the agent to a live agent, asking for the MLS ID.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": null,
+     "fix_id": null,
+     "source_title": null,
+     "source_url": null
+    },
+    {
+     "id": "215477260619319",
+     "question": "Why hasn't my agent's listing reached the RLS?",
+     "perchie_answer": "Perchie gave generic checks (REBNY visibility, syndication portal, required fields, submit) and then asked for the MLS ID; the member asked for a person.",
+     "verdict": "Partly correct",
+     "cause": "Article missing",
+     "source_article": "Add and Edit Listings (15327320)",
+     "fix_id": "F2",
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/15327320"
+    },
+    {
+     "id": "215477209865746",
+     "question": "Can support check that the custom boundaries on two saved searches in an agent's account are set up correctly and will not include other areas?",
+     "perchie_answer": "Perchie said it cannot see the agent's account and listed steps to open each saved search, check the Draw filter is set to Inclusion, and review the map.",
+     "verdict": "Should have handed off",
+     "cause": "Fin rule or guidance",
+     "source_article": "Create Custom Boundaries with the Draw Filter (13623493)",
+     "fix_id": "R1",
+     "source_title": "Create Custom Boundaries with the Draw Filter",
+     "source_url": "https://support.perchwell.com/en/articles/13623493"
+    },
+    {
+     "id": "215477224869582",
+     "question": "I can't add a new listing; the screen goes blank when I click Add New Listing.",
+     "perchie_answer": "Perchie first listed the normal add-listing steps, then for the blank screen suggested refreshing, clicking the P logo to reset, and updating the app.",
+     "verdict": "Partly correct",
+     "cause": "Fin rule or guidance",
+     "source_article": "Add and Edit Listings (15327320)",
+     "fix_id": "R2",
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/15327320"
+    },
+    {
+     "id": "215477225834788",
+     "question": "Why did I get a REBNY rejection email when I activated my listing?",
+     "perchie_answer": "Perchie said Internet Entire Listing Display and IDX Entire Listing Display conflict and must match, and gave steps in Showings and Syndication to fix and resubmit.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "Snippet: Why is my listing showing as a REBNY Error? (no help center article)",
+     "fix_id": null,
+     "source_title": "Snippet: Why is my listing showing as a REBNY Error? (no help center article)",
+     "source_url": null
+    },
+    {
+     "id": "215477245574117",
+     "question": "How do I create a new tag?",
+     "perchie_answer": "Perchie said to click the Tag icon on a listing on the Search page, type a name in Search or Create Tag, and click Save a tag called the name.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "Creating and Editing Tags (14324147)",
+     "fix_id": null,
+     "source_title": "Creating and Editing Tags",
+     "source_url": "https://support.perchwell.com/en/articles/14324147"
+    },
+    {
+     "id": "215477224909033",
+     "question": "I am still unable to add a new listing.",
+     "perchie_answer": "Perchie repeated the earlier steps (reset with the P logo, update the app) and asked for device and browser details.",
+     "verdict": "Should have handed off",
+     "cause": "Fin rule or guidance",
+     "source_article": "Add and Edit Listings (15327320)",
+     "fix_id": "R2",
+     "source_title": "Add and Edit Listings",
+     "source_url": "https://support.perchwell.com/en/articles/15327320"
+    },
+    {
+     "id": "215477213217522",
+     "question": "Where did all the closed sales go? I only see active and pending listings.",
+     "perchie_answer": "Perchie said closed sales are on the Building Page under the Listings tab, Past Listings, and that the Sold status filter in search also shows them.",
+     "verdict": "Correct",
+     "cause": "None",
+     "source_article": "Understanding the Listing Section of the Building Page (12278469)",
+     "fix_id": null,
+     "source_title": "Understanding the Listing Section of the Building Page",
+     "source_url": "https://support.perchwell.com/en/articles/12278469"
+    }
+   ],
+   "fixes": [
+    {
+     "id": "F1",
+     "type": "article",
+     "target": "New NYC troubleshooting article (blank or stuck pages)",
+     "change": "NYC has no troubleshooting article like Baldwin's Login and Troubleshooting FAQ. Add one with 'The Add New Listing page is blank': update Chrome, relaunch it, and try again before contacting support. Three chats this week had this problem, and an outdated Chrome was the cause each time a teammate looked. Use the words blank page and page will not load.",
+     "status": "Proposed",
+     "conversations": [
+      "215477225440474"
+     ]
+    },
+    {
+     "id": "F2",
+     "type": "article",
+     "target": "Add and Edit Listings (15327320), or a new 'Why REBNY rejected my listing' article",
+     "change": "Add the REBNY rejection reasons teammates explained this week: New Development set to Yes accepts only RUNDBA as the co-brokerage agreement, so a resale with UCBA needs New Development set to No; Internet Entire Listing Display and IDX Entire Listing Display must match; Furnished set to Yes needs a furnished list price. Perchie answered the display question only from a snippet and gave generic checks on the co-brokerage one.",
+     "status": "Proposed",
+     "conversations": [
+      "215477260619319"
+     ]
+    },
+    {
+     "id": "R1",
+     "type": "rule",
+     "target": "Requests to check an agent's account",
+     "change": "When a broker or coordinator asks support to review something inside a specific agent's account, such as the boundaries on a saved search, give the self-check steps briefly and then offer a teammate. The member wanted staff to check it and emailed the same request afterward.",
+     "status": "Proposed",
+     "conversations": [
+      "215477209865746"
+     ]
+    },
+    {
+     "id": "R2",
+     "type": "rule",
+     "target": "Blank or stuck pages in Add/Edit",
+     "change": "When a member says a page in Add/Edit is blank or stuck, give one step (update and relaunch the browser) and then offer a teammate. Do not tell a web user to update the app, do not claim steps the member did not say they tried, and hand off when the member comes back with the same problem instead of repeating the steps.",
+     "status": "Proposed",
+     "conversations": [
+      "215477224869582",
+      "215477224909033"
+     ]
+    }
+   ]
+  }
+ ]
+}

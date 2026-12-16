@@ -1,0 +1,75 @@
+{
+  "notion_page_id": "4388b9e0143881e7af24c2d6de6e8600",
+  "market": "NYC/RLS",
+  "weeks": [
+    {
+      "label": "Dec 5 to 11",
+      "start": 1796517600,
+      "end": 1797047883,
+      "complete": true,
+      "conversations": 26,
+      "themes": {
+        "Printing and reports": 0,
+        "Listing status changes": 7,
+        "Listing entry and duplicating": 6,
+        "Finding listings and search": 6,
+        "Contacts and client sharing": 0,
+        "Agent phone numbers": 0,
+        "Missing subdivisions and areas": 0,
+        "Listing documents and photos": 0,
+        "Listing data accuracy (CDOM, HOA)": 0,
+        "Seller activity report": 0,
+        "Login and account access": 1,
+        "Social sharing and syndication": 1,
+        "RLS rejections and sync errors": 4,
+        "Other": 1
+      },
+      "signals": {
+        "Fin handed to a teammate": 7,
+        "Fin thumbs down": 0,
+        "Member ratings of 1 or 2 out of 5": 0,
+        "Member ratings of 4 or 5 out of 5": 3
+      },
+      "kinds": {
+        "bug": 9,
+        "request": 5,
+        "question": 8,
+        "admin": 4
+      },
+      "note": "First week of the NYC/RLS report, built December 16, 2026 from the Baldwin run's Intercom pages for the same window. All 26 read in full; 0 empty, internal, or staff test chats left out.",
+      "notion_url": "https://app.notion.com/p/4388b9e0143881fdb26be4c5d70fa176",
+      "slides_url": "https://docs.google.com/presentation/d/1Fnw7zTbvjcUGfA7CwYe2gjBQhdHfCwpBquVL3GJrCRw/edit"
+    }
+  ],
+  "persisting": [
+    {
+      "issue": "REBNY rejections and sync errors on listings",
+      "first_seen": "Dec 5 to 11",
+      "reports": 4,
+      "status": "Resolved one by one by teammates and REBNY staff; Perchie fix F2 proposed",
+      "last_report": "Dec 5 to 11"
+    },
+    {
+      "issue": "Add New Listing page blank (outdated Chrome)",
+      "first_seen": "Dec 5 to 11",
+      "reports": 3,
+      "status": "Fixed by updating Chrome; Perchie fix F1 and rule R2 proposed",
+      "last_report": "Dec 5 to 11"
+    },
+    {
+      "issue": "Expired listing locked from edits after 30 days off market",
+      "first_seen": "Dec 5 to 11",
+      "reports": 3,
+      "status": "REBNY reactivated RLS20016072 so it could be closed",
+      "last_report": "Dec 5 to 11"
+    },
+    {
+      "issue": "Custom draw boundaries: checks and no results with neighborhoods",
+      "first_seen": "Dec 5 to 11",
+      "reports": 3,
+      "status": "PWEB-24059",
+      "last_report": "Dec 5 to 11"
+    }
+  ],
+  "persisting_note": "Started with the week of Dec 5 to 11 from issues reported twice or more that week."
+}

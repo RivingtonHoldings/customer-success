@@ -165,43 +165,155 @@
       "note": "Full 7-day window, Mon Nov 16 8:31 AM to Mon Nov 23 7:28 AM Eastern; the Friday Nov 20 run did not start. All 78 read in full. 11 internal tests and 5 empty or test chats were left out.",
       "notion_url": "https://app.notion.com/p/4218b9e0143881d18c10eb96d467559a",
       "slides_url": "https://docs.google.com/presentation/d/1Bt2LVF5hk6pNjJK3uB-gEAmG3nawlhqmVYWYpWF8eGE/edit"
+    },
+    {
+      "label": "Nov 23 to 28",
+      "start": 1795436928,
+      "end": 1795849080,
+      "complete": true,
+      "conversations": 30,
+      "themes": {
+        "Printing and reports": 6,
+        "Listing status changes": 2,
+        "Listing entry and duplicating": 4,
+        "Finding listings and search": 5,
+        "Contacts and client sharing": 3,
+        "Agent phone numbers": 0,
+        "Missing subdivisions and areas": 1,
+        "Listing documents and photos": 2,
+        "Listing data accuracy (CDOM, HOA)": 2,
+        "Seller activity report": 0,
+        "Login and account access": 1,
+        "Social sharing and syndication": 3,
+        "Other": 1
+      },
+      "signals": {
+        "Fin handed to a teammate": 4,
+        "Fin thumbs down": 0,
+        "Member ratings of 1 or 2 out of 5": 0,
+        "Member ratings of 4 or 5 out of 5": 1
+      },
+      "kinds": {
+        "bug": 9,
+        "question": 15,
+        "admin": 3,
+        "request": 3
+      },
+      "note": "Thanksgiving week, Mon Nov 23 7:28 AM to Sat Nov 28 1:38 AM Eastern (about 4.75 days). Monday to Wednesday 26 against 37 the week before; Thursday and Friday 4. All 30 read in full. 3 internal or staff tests were left out.",
+      "notion_url": "https://app.notion.com/p/4288b9e0143881a9ab5af90295b85649",
+      "slides_url": "https://docs.google.com/presentation/d/1DZyHK4juGV1Ww46qPUaYnjx9bdo2fcvpBzyBmibX1uc/edit"
+    },
+    {
+      "label": "Nov 28 to Dec 5",
+      "start": 1795849080,
+      "end": 1796517600,
+      "complete": true,
+      "conversations": 62,
+      "themes": {
+        "Printing and reports": 10,
+        "Listing status changes": 7,
+        "Listing entry and duplicating": 9,
+        "Finding listings and search": 8,
+        "Contacts and client sharing": 10,
+        "Agent phone numbers": 1,
+        "Missing subdivisions and areas": 2,
+        "Listing documents and photos": 2,
+        "Listing data accuracy (CDOM, HOA)": 1,
+        "Seller activity report": 1,
+        "Login and account access": 4,
+        "Social sharing and syndication": 2,
+        "Other": 5
+      },
+      "signals": {
+        "Fin handed to a teammate": 4,
+        "Fin thumbs down": 1,
+        "Member ratings of 1 or 2 out of 5": 0,
+        "Member ratings of 4 or 5 out of 5": 3
+      },
+      "kinds": {
+        "question": 43,
+        "bug": 12,
+        "admin": 3,
+        "feedback": 1,
+        "request": 3
+      },
+      "note": "Sat Nov 28 1:38 AM to Sat Dec 5 7:40 PM Eastern (about 7.75 days; the Friday run started Saturday). All 62 read in full. 4 empty or internal test chats were left out.",
+      "notion_url": "https://app.notion.com/p/42f8b9e014388148a86ee800a5ee61f4",
+      "slides_url": "https://docs.google.com/presentation/d/1HNEENFs0vEXn05HAXedtOEvSt-9jBZ6SIihN2IHkEg4/edit"
+    },
+    {
+      "label": "Dec 5 to 11",
+      "start": 1796517600,
+      "end": 1797047883,
+      "complete": true,
+      "conversations": 59,
+      "themes": {
+        "Printing and reports": 10,
+        "Listing status changes": 4,
+        "Listing entry and duplicating": 5,
+        "Finding listings and search": 8,
+        "Contacts and client sharing": 12,
+        "Agent phone numbers": 0,
+        "Missing subdivisions and areas": 5,
+        "Listing documents and photos": 1,
+        "Listing data accuracy (CDOM, HOA)": 1,
+        "Seller activity report": 4,
+        "Login and account access": 4,
+        "Social sharing and syndication": 0,
+        "Other": 5
+      },
+      "signals": {
+        "Fin handed to a teammate": 7,
+        "Fin thumbs down": 0,
+        "Member ratings of 1 or 2 out of 5": 0,
+        "Member ratings of 4 or 5 out of 5": 2
+      },
+      "kinds": {
+        "question": 32,
+        "bug": 17,
+        "request": 9,
+        "feedback": 1
+      },
+      "note": "Sat Dec 5 7:40 PM to Fri Dec 11 10:58 PM Eastern (about 6.1 days). All 59 read in full. 12 empty or internal test chats were left out. The updated_at search for older tracker tickets was skipped because the Intercom connector kept timing out.",
+      "notion_url": "https://app.notion.com/p/4368b9e0143881e6937ae39f5c952b6d",
+      "slides_url": "https://docs.google.com/presentation/d/1ojY1xQ4Dbc-xNwdLpU45y5xKvxQcPLcUsXDkapdUB5k/edit"
     }
   ],
   "persisting": [
     {
       "issue": "Agents cannot edit an invited contact; edits revert or are locked",
       "first_seen": "Aug 2",
-      "reports": 35,
-      "status": "No tracker; invited contacts are locked",
-      "last_report": "Nov 9 to 16"
+      "reports": 36,
+      "status": "No tracker; invited contacts are locked; Perchie gave the right answer this week",
+      "last_report": "Dec 5 to 11"
     },
     {
       "issue": "Subdivisions, cities, and counties missing from lookups",
       "first_seen": "Week of Oct 19",
-      "reports": 26,
-      "status": "Added on request by support; MLS staff forwarded 4 more this week (PWEB-23854, PWEB-23895, PWEB-23905, PWEB-23906)",
-      "last_report": "Nov 16 to 23"
-    },
-    {
-      "issue": "Agents cannot change their own profile; edits revert or are locked",
-      "first_seen": "Aug 2",
-      "reports": 21,
-      "status": "No tracker; profile data syncs from the MLS feed",
-      "last_report": "Oct 31 to Nov 9"
+      "reports": 33,
+      "status": "Added on request by support; four requests this week through MLS staff, one on PWEB-24075, plus a duplicate",
+      "last_report": "Dec 5 to 11"
     },
     {
       "issue": "Agent phone number wrong or not saving",
       "first_seen": "Week of Oct 19",
       "reports": 10,
-      "status": "No tracker; this week an agent's Zillow listings showed the office number",
+      "status": "No tracker; last seen when an agent's Zillow listings showed the office number",
       "last_report": "Nov 16 to 23"
+    },
+    {
+      "issue": "One page report errors",
+      "first_seen": "Oct 14",
+      "reports": 9,
+      "status": "MOBILE-4301; dates missing for Active listings again (PWEB-23719, now PWEB-24109); this week also the listing agent's logo and blank Safari previews",
+      "last_report": "Dec 5 to 11"
     },
     {
       "issue": "CDOM or DOM wrong",
       "first_seen": "Week of Oct 19",
-      "reports": 7,
-      "status": "PWEB-23580, PWEB-23637; relist carry-over on PWEB-23865, PWEB-23866",
-      "last_report": "Nov 16 to 23"
+      "reports": 9,
+      "status": "PWEB-23580, PWEB-23637; relist carry-over on PWEB-23865, PWEB-23866; last seen as negative CDOM values in CMA results",
+      "last_report": "Nov 28 to Dec 5"
     },
     {
       "issue": "Printed text too small to read",
@@ -211,25 +323,18 @@
       "last_report": "Nov 9 to 16"
     },
     {
-      "issue": "Seller activity report, as Paragon had",
-      "first_seen": "Week of Oct 19",
-      "reports": 6,
-      "status": "PWEB-22992; the Listing Performance Report is out, and this week's question was answered from it, so this may be closed",
-      "last_report": "Oct 26 to 31"
-    },
-    {
-      "issue": "One page report errors",
-      "first_seen": "Oct 14",
-      "reports": 5,
-      "status": "MOBILE-4301; missing dates on PWEB-23719; one export error this week during a site update",
-      "last_report": "Nov 9 to 16"
-    },
-    {
       "issue": "Photo upload fails or is limited in Manage Listings",
       "first_seen": "Week of Oct 31",
+      "reports": 5,
+      "status": "No tracker; last seen as an upload stuck at 0 of 4 with no file size message",
+      "last_report": "Nov 23 to 28"
+    },
+    {
+      "issue": "Emailing a report: Email Report grayed out until Enter is pressed",
+      "first_seen": "Nov 23 to 28",
       "reports": 4,
-      "status": "No tracker; this week's week-long upload stall got no teammate answer",
-      "last_report": "Nov 16 to 23"
+      "status": "No tracker for the Enter step; Perchie fixes F20 and F27 proposed; contact picker on PWEB-23996",
+      "last_report": "Nov 28 to Dec 5"
     },
     {
       "issue": "Add a contact or text a listing without an email address",
@@ -237,7 +342,14 @@
       "reports": 4,
       "status": "PWEB-22539",
       "last_report": "Nov 16 to 23"
+    },
+    {
+      "issue": "Sharing several listings sends only one, or the link does not arrive",
+      "first_seen": "Nov 28 to Dec 5",
+      "reports": 3,
+      "status": "PWEB-24052 for Manage Listings; Android public link and undelivered shares have no tracker",
+      "last_report": "Dec 5 to 11"
     }
   ],
-  "persisting_note": "Counts last updated with the week of Nov 16 to 23. This window had no invited contact edit reports and no profile edit reports. Watching: overlapping columns on printed search results (PWEB-23861, 2 MLS staff reports this week), street direction that will not delete (PWEB-23320), foreclosure label stuck on Zillow after a correction (2 chats, one listing), inactive teams selectable on listings."
+  "persisting_note": "Counts last updated with the week of Dec 5 to 11. One invited contact edit report, no profile edit reports. Watching: large Listing Report emails and CSV exports that do not arrive, agent names missing on Android listing pages, agents who cannot withdraw or remove a listing themselves. Dropped from the top 10: Listings missing from the API feed."
 }
