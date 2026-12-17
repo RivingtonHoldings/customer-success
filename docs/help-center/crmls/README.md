@@ -1,6 +1,6 @@
 # CRMLS help center mirror
 
-Read-only mirror of the live Intercom help center (help center ID 4767477). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-12-08T21:23:14Z. Articles: 83 (81 published, 2 draft).
+Read-only mirror of the live Intercom help center (help center ID 4767477). Refreshed by `/sync-help-center`; do not edit these files by hand. Last sync: 2026-12-17T16:27:18Z. Articles: 83 (81 published, 2 draft).
 
 Each file carries frontmatter with the Intercom article ID, the content ID Fin cites, title, public URL, collections, state, author ID, timestamps, and labels. Image links point at Intercom's CDN without the expiring signature, so they may need an Intercom login to open.
 
@@ -138,7 +138,7 @@ Collection ID 16866865. 16 articles.
 - [Actions Menu Options on the Search Page](actions-menu-options-on-the-search-page.md), updated 2026-12-08
 - [Create a Search with Filters](create-a-search-with-filters.md), updated 2026-12-08
 - [Create a Template Search](create-a-template-search.md), updated 2026-12-04
-- [Customize Your Search Results View](customize-your-search-results-view.md), updated 2026-12-04
+- [Customize Your Search Results View](customize-your-search-results-view.md), updated 2026-12-17
 - [Export Listings to a CSV File](export-listings-to-a-csv-file.md), updated 2026-12-04
 - [Filter Your Search by Property Type and Subtype](filter-your-search-by-property-type-and-subtype.md) (draft), updated 2026-12-04
 - [Filter Your Search by Status and Price Changes](filter-your-search-by-status-and-price-changes.md), updated 2026-12-04
