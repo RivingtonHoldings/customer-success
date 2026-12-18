@@ -1,12 +1,12 @@
 # Baldwin weekly trends runbook
 
-A running Notion page that tracks what Baldwin members are saying, asking, and complaining about in Intercom, with the focus on recurring sentiment and issues that keep coming back. One scheduled Claude task on Kevin's Mac collects the week's data and publishes the report every Friday night.
+A running Notion page that tracks what Baldwin members are saying, asking, and complaining about in Intercom, with the focus on recurring sentiment and issues that keep coming back. One cloud scheduled task collects the week's data and publishes the report every Friday night, with no laptop needed.
 
 - **Owner:** Kevin Liang, [kevin.liang@perchwell.com](mailto:kevin.liang@perchwell.com)
 - **Notion page:** [Baldwin Weekly Trends and Perchie Review Loop](https://app.notion.com/p/41a8b9e01438802a8037c6028b515ad9), ID `41a8b9e01438802a8037c6028b515ad9`, in the Customer Success Team Space. Also stored as `notion_page_id` in `history.json`.
 - **Retired Google Doc:** [Baldwin Member Feedback Trends](https://docs.google.com/document/d/1iNA80EIx1pbQelLRf5omcQPnYNaYCGWUb6r_N3jDlwE/edit). Every tab was moved to Notion on November 16, 2026 (Kevin's call); runs no longer write to it.
 - **Schedule:** Fridays at 10 PM Eastern (the app adds a few minutes). A report week runs from the previous run's cutoff, normally the Friday before at 10 PM, to this Friday at 10 PM, so weekend conversations land in the next report.
-- **Scheduled task:** `baldwin-trends-friday-collect`, shown as "Baldwin trends: weekly Notion page, Perchie review and slides (Friday 10 PM)". It runs while the Claude desktop app is open; a run missed while the app was closed starts the next time it opens, and its window simply runs longer.
+- **Scheduled task:** a cloud scheduled task, "Baldwin weekly trends (cloud, Friday 10 PM)", listed at [claude.ai/code/routines](https://claude.ai/code/routines). It runs in Anthropic's cloud from the GitHub copy of this repo, so it runs with Kevin's laptop off; see "Cloud runs" below. Moved from the Mac task `baldwin-trends-friday-collect` on December 18, 2026; that task is paused, not deleted, and must stay paused while the cloud task is on, or the week is reported twice.
 
 ## The Notion page
 
@@ -36,7 +36,7 @@ Staging data for the current week goes in `workstreams/support-ops/confidential/
 ## Rules for every run
 
 - **Intercom is read-only.** Never reply, add notes, tag, assign, or change a conversation or ticket.
-- **Write only to the Notion page above and its week pages,** the Perchie Review Loop results page, the chart data spreadsheet and the week's new deck (see "Slides"), `history.json`, and the confidential staging folder. Never edit the slides template itself. Never commit or push.
+- **Write only to the Notion page above and its week pages,** the Perchie Review Loop results page, the chart data spreadsheet and the week's new deck (see "Slides"), `history.json`, and the confidential staging folder. Never edit the slides template itself. Never commit or push, except a cloud run, which commits and pushes only this market's `history.json` and `perchie-review.json` (see "Cloud runs").
 - **No member names, emails, phone numbers, brokerage names, or addresses** in Notion or in `history.json`. Say "an agent", "an appraiser", "MLS staff". Listing MLS numbers and Jira keys are fine. Link a conversation instead of quoting it.
 - **MLS staff ratings do not count.** MLS staff do not give reliable CSAT scores, so sentiment uses member ratings only; `collect.py` already sets `member_rating` to null for MLS staff.
 - **Short week pages:** about 4,500 characters of text plus one table of no more than 10 rows. Check the length of the `content` that `notion_page.py week` prints.
@@ -107,6 +107,19 @@ None right now.
    - `notion-fetch` the main page and save the result to `<staging>/<date>-main-page.txt`. Run `notion_page.py main --current <staging>/<date>-main-page.txt --history workstreams/support-ops/baldwin-weekly-report/history.json --trends-spec <staging>/<date>-trends-spec.json --perchie <staging>/<date>-perchie-toggle.md` and send its output with `notion-update-page` `replace_content` on the main page. It keeps the page as the team left it and changes only the week links (newest first, Kevin's choice, November 5), Trends across weeks, and the Perchie toggle. If it stops on a missing anchor, or the tool says child pages would be deleted, stop and say which; never retry with `allow_deleting_content`.
 11. Verify: `notion-fetch` the main page and the week page. Check the headings, the tables, the links, that each macro-trend is its own paragraph (single newlines turn into line breaks inside one block; `notion_page.py` puts blank lines between blocks), that every week page is still listed, and that the Perchie toggle holds the results link. Fix anything wrong with `update_content`.
 12. Finish with a short summary: the Notion page link, the week's top three macro-trends in one line each, the Perchie result (right out of judged, fixes proposed, fixes that went live), and anything that failed or looked off.
+
+## Cloud runs
+
+Since December 18, 2026 the Baldwin, CRMLS and NYC/RLS runs are cloud scheduled tasks, so they run with Kevin's laptop off. A cloud run starts from a fresh copy of `main` on GitHub and is gone when it ends, so:
+
+1. **Before step 1:** `git fetch origin`. If the branch `origin/weekly-trends-data` exists, merge it into the working copy (`git merge --no-edit origin/weekly-trends-data`), because an earlier run may have saved its history there. The window then starts from the last week in that merged `history.json`.
+2. **Staging** goes in the market's `confidential/` folder as usual. It is git-ignored and disappears with the run; nothing in it is ever committed.
+3. **At the end:** commit only the market's `history.json` and `perchie-review.json` (and, for a run that changed it, nothing else), with a message like "Baldwin weekly trends, <label>: history and Perchie review", then `git pull --rebase origin main` and `git push origin HEAD:main`. If the push to `main` is refused (the branch asks for pull requests), push the same commit to `weekly-trends-data` instead (`git push origin HEAD:weekly-trends-data`, after merging `origin/weekly-trends-data` if it moved) and say so in the summary, so a teammate merges it into `main`. Never force-push.
+4. **Connectors:** a cloud run uses the claude.ai connectors on Kevin's account (Intercom, Notion, Google Drive, Google Slides, Google Sheets). If one is missing, do the rest and name it in the summary, as for a missing connector on the Mac.
+5. **Perchie results page:** republish it with the Artifact tool when the run has one. If it does not, skip the republish, keep `perchie-review.json` updated, and say in the summary that the results page still shows the week before; the next session with the Artifact tool republishes it with `perchie_page.py`.
+6. **No device access:** a cloud run cannot reach Kevin's Mac, so it never reads `~/.claude`, the Mac staging folders from earlier weeks, or anything outside the repo and the connectors.
+
+When Kevin is back and wants a run on the Mac again, a teammate pulls `main` first (merging `weekly-trends-data` if it exists), then switches the Mac task back on and pauses the cloud task. Never have both on.
 
 ## Perchie review loop
 
