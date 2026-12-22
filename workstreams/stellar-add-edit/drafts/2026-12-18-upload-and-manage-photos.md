@@ -90,7 +90,7 @@ Stellar's rules cover what a photo can and cannot show:
 
 An owner can withhold photos from the MLS with written authorization, in which case a "Photo not available per seller's direction" logo is added.
 
-[confirm: the file types, maximum file size, and maximum number of photos for the Photos field, and the message a member sees for a file that is too large or the wrong type]
+The Photos field accepts image files up to 10 MB. PDF files go in Floor Plans or Documents. [confirm: which image types the Photos field accepts, the maximum number of photos, and the message a member sees for a file that is too large or the wrong type]
 
 [confirm: whether Perchwell keeps a new listing in Incomplete until a front exterior photo is in the first position, and whether an Incomplete listing is purged after 30 days]
 

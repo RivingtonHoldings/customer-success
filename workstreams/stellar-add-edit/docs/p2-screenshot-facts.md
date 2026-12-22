@@ -220,3 +220,24 @@ These screenshots show a different Listings page and address step than files `01
 - Tara: removing the first photo shifts the rest up, so there is never no first photo. The upload progress bar is too fast to capture. The photo limits are with the team (December 18).
 - Stellar Rules & Regulations, read December 18, 2026: Article 04.05 (updated Oct 29, 2026) first photo, content, branding, people, compensation, ownership, and withheld-photo rules; Article 04.04 (updated Sep 27, 2026) virtual staging definition, disclosure (the words "Virtually staged" in the photo description, the virtually staged field, and "One or more photo(s) was virtually staged." as the first words of the public remarks), permitted and prohibited uses, no staging on pre-construction or under-construction properties, Level I fine. No rule found on AI-altered photos.
 - Discovery Outcomes Document, Requirements Identified rows 45 to 47 (Matrix-era): no agent-set private media; documents can be Public, Conditional (public while on market), or Private; no document upload requirements today; OneHome supersedes media privacy rules, so all media records still pass to Matrix. See article 17.
+
+### Virtual tour fields (file 84, Tara, December 22, 2026)
+
+- Searching "virtual" on an Active listing's Edit Listing tab finds Media, Media details, Virtually Staged Listing Photos (Yes / No), and Realtor, Marketing links and information: Create Free Automatic Virtual Tour (required, Yes / No), Virtual Tour Link 1, and Virtual Tour Link 2 (text fields, not required). Neither link is labeled branded or unbranded. (`84`)
+
+### Documents, disclosures, and the free tour (files 85-91, Tara, December 22, 2026)
+
+- Media > Documents after an upload (file 85): a thumbnail with a "Public" label, an X to remove it, and an "Add a caption here" box. No control to change "Public" is visible in the screenshot.
+- Realtor > Documents > Documents & disclosures entries (file 86): "Property disclosure" with an "Add Property disclosure" button. No upload control is visible.
+- Each entry (files 87-90) is "Property disclosure 1" with a Remove link and two dropdowns. No field shows a required marker.
+  - "Documents and Disclosures": Condo-Hotel Notice, Environmental Disclosure, Flood Disclosure, HOA/PUD/Condo Disclosure, Land Sales Disclosure, Lead Paint, Milestone Inspection, None, Other, PACE Loan Disclosure, Seller Property Disclosure, Sinkhole Disclosure, Structural Integrity Reserve Study, Superfund, Turnover Inspection, Association Addendum to Lease, Association Rules & Regulations Available, Condominium Disclosure Available.
+  - "Status of Documents and Disclosures": Attached, Available, Not Available, Not Completed, Not Required, Scheduled but Not Completed.
+- Tara said disclosures get uploaded in the Realtor section. The screenshots show only the two dropdowns, so whether a file upload appears there is unconfirmed.
+- Selecting Yes on Create Free Automatic Virtual Tour (file 91) shows no new field or message in the screenshot. What it does is with the team.
+- Searching "video" returns nothing (Tara). Video support is with the team.
+
+### Media size limits (file 92, Tara, December 22, 2026)
+
+- Photos: "Accepted media-service image types. Max 10 MB." No PDF.
+- Floor Plans and Documents: "Accepted media-service image types and PDF. Max 10 MB."
+- The screen does not name the image types or a maximum number of files. This settles the size part of the article 16 limits marker.

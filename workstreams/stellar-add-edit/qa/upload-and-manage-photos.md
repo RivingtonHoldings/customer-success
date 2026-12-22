@@ -2,13 +2,13 @@
 
 Draft: `workstreams/stellar-add-edit/drafts/2026-12-18-upload-and-manage-photos.md`
 Notion: https://app.notion.com/p/4228b9e0143881b6b037da29cc04e55e
-Status: Draft, December 18, 2026. Not scored with the Fin-readiness scorecard. Five confirm markers are open; the photo limits are the main gap (Tara is asking the team).
+Status: Draft, December 18, 2026. Not scored with the Fin-readiness scorecard. Five confirm markers are open. The 10 MB size limit was confirmed December 22, 2026 (file 92); image types and photo count are with the team.
 
 Sources: Tara's P2 staging screenshots (files 79 to 83, from an Active residential listing), her answers on December 18, 2026, Stellar Rules & Regulations Articles 04.04 and 04.05 (read December 18, 2026), the Requirements Identified tab of the Discovery Outcomes Document, and `docs/p2-screenshot-facts.md`. No Baldwin article was used.
 
 ## Open items
 
-- [confirm] File types, maximum file size, and maximum number of photos for the Photos field, and the error message for a bad file. The Photos field shows no limit text. Floor Plans and Documents read "Accepted media-service image types and PDF. Max 10 MB." Tara is checking with the team.
+- [confirm] Which image types the Photos field accepts, the maximum number of photos, and the error message for a bad file. The field reads "Accepted media-service image types. Max 10 MB." (file 92). Tara is checking with the team.
 - [confirm] Whether the first photo is called the primary photo. The Matrix-era rule says non-primary photos go private after closing; the article says "primary photo" only in the closing section.
 - [confirm] Whether a removed photo can be restored, and what happens when the last photo is removed (Photos is required, so the listing may show an error or block Submit).
 - [confirm] Whether the caption box is the photo description field named in Article 04.04, and whether Perchwell adds "One or more photo(s) was virtually staged." to the public remarks. The form has a Virtually Staged Listing Photos Yes/No field.
