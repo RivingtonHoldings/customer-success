@@ -24,7 +24,7 @@ Stellar MLS support may handle this change. [What Stellar MLS Support Handles, a
 
 A member's office comes from Stellar MLS's records. Existing listings do not transfer automatically, which means an agent who moves to a new office may lose edit access to the listings the old office keeps. [confirm: that P2 behaves this way, and how a listing moves to the agent's new office]
 
-Stellar's rules also require a member who is changing offices to pay any outstanding fines from the previous office before a transfer to a different office is allowed.
+A member who is changing offices must also pay any outstanding fines from the previous office before a transfer to a different office is allowed.
 
 [confirm: whether a signed form is needed to transfer a listing, where to send it, and how long a transfer takes]
 

@@ -10,11 +10,11 @@ Use this article to choose between Temporarily Off-Market, Withdrawn, and Cancel
 
 Each status takes a listing off the market. They differ in whether the listing is expected to come back and whether the seller still has obligations to the listing office. [Which Listing Status Should I Use?](https://app.notion.com/p/4228b9e0143881faa0d3c46f34538c47) covers every status and how a listing moves between them.
 
-- Temporarily Off-Market: The listing contract is still in place, but the property cannot be shown or take offers for now. Stellar's rules require this status whenever a listing is unavailable for showings of any kind, until showings are available again.
+- Temporarily Off-Market: The listing contract is still in place, but the property cannot be shown or take offers for now. Use this status whenever a listing is unavailable for showings of any kind, until showings are available again.
 - Withdrawn: The listing is off the market, but a listing agreement may still exist between the owner and the listing office. Before a listing is relisted, review any outstanding obligations with the previous listing office and the seller.
 - Canceled: The listing is off the market with no outstanding obligations between the owner and the prior listing office.
 
-Stellar's rules require the owner's signed authorization before a status change other than Pending or Sold, and the change must be filed within two days of receiving it, excluding weekends and federally recognized holidays. This means you get the signed authorization first and change the status after. A late filing may carry a fine. A withdrawal before the listing's expiration date also needs the listing broker's and the owner's written agreement, and Stellar may ask for a copy. [confirm: whether Add/Edit asks for a signed form or any document on a status change]
+A status change other than Pending or Sold needs the owner's signed authorization, and the change must be filed within two days of receiving it, excluding weekends and federally recognized holidays. This means you get the signed authorization first and change the status after. A late filing may carry a fine. A withdrawal before the listing's expiration date also needs the listing broker's and the owner's written agreement, and Stellar may ask for a copy. [confirm: whether Add/Edit asks for a signed form or any document on a status change]
 
 ## Take a listing off the market temporarily
 
@@ -64,11 +64,11 @@ The Canceled Date field is required. A Canceled listing can return to Active wit
 
 ## Days on market after a status change
 
-Stellar's days-on-market rules count a day only while the listing is Active. This means a listing in Temporarily Off-Market, Withdrawn, or Canceled stops adding days, and a listing that returns to Active picks up its earlier count. [confirm: that Perchwell counts days on market this way in P2]
+Days on market count only while the listing is Active. This means a listing in Temporarily Off-Market, Withdrawn, or Canceled stops adding days, and a listing that returns to Active picks up its earlier count. [confirm: that Perchwell counts days on market this way in P2]
 
 ## Bring a listing back
 
-A listing that returns to Active needs the same signed authorization as any other status change. A Canceled listing can change back to Active within 30 days, and Stellar's rules allow an Expired listing to return to Active within 30 days of its expiration date if the signed renewal or extension is dated within those 30 days. [Reactivate or Relist an Expired, Canceled, or Withdrawn Listing](https://app.notion.com/p/4228b9e0143881cca331d47d4f349800) walks through each case.
+A listing that returns to Active needs the same signed authorization as any other status change. A Canceled listing can change back to Active within 30 days, and an Expired listing can return to Active within 30 days of its expiration date if the signed renewal or extension is dated within those 30 days. [Reactivate or Relist an Expired, Canceled, or Withdrawn Listing](https://app.notion.com/p/4228b9e0143881cca331d47d4f349800) walks through each case.
 
 ## Change a status from the mobile app
 

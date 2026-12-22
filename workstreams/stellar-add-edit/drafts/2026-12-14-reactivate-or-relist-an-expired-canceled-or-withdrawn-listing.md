@@ -14,7 +14,7 @@ Reactivate the existing listing while it is still inside its time window. Enter 
 
 - Canceled: A listing can return to Active within 30 days.
 - Withdrawn: A listing can change to most other statuses within 30 days.
-- Expired: Perchwell changes a listing to Expired on its Expiration Date. Stellar's rules allow an Expired listing to return to Active for up to 30 days after the expiration date, if the signed renewal or extension is received and dated within those 30 days.
+- Expired: Perchwell changes a listing to Expired on its Expiration Date. An Expired listing can return to Active for up to 30 days after the expiration date, if the signed renewal or extension is received and dated within those 30 days.
 - Temporarily Off-Market: A listing can return to Active with no stated time limit.
 
 ## Reactivate an Expired listing
@@ -25,7 +25,7 @@ Reactivate the existing listing while it is still inside its time window. Enter 
 2. Select Active in the Listing status field
 3. Click Submit in the upper right
 
-The listing shows Active in the MLS Status column on the Listings page once it is submitted. Stellar's rules require the signed renewal or extension from the owner and the listing broker before an Expired listing returns to Active. [confirm: whether Perchwell asks for a new Expiration Date, or any other new required field, when an Expired listing returns to Active]
+The listing shows Active in the MLS Status column on the Listings page once it is submitted. Get the signed renewal or extension from the owner and the listing broker before an Expired listing returns to Active. [confirm: whether Perchwell asks for a new Expiration Date, or any other new required field, when an Expired listing returns to Active]
 
 > Screenshot placeholder: Show the Edit Listing tab of an Expired listing with Active selected in the Listing status field | Alt text: The Edit Listing tab of an Expired listing with Active selected in the Listing status field.
 
@@ -71,7 +71,7 @@ Some roles may need broker approval to reactivate or extend a listing. Under Ste
 
 ## Days on market after reactivating
 
-Stellar's days-on-market rules count a day only while a listing is Active, which means a reactivated listing picks up its earlier count. [Withdraw, Cancel, or Take a Listing Off Market Temporarily](https://app.notion.com/p/4228b9e0143881118e46f82e6ecd1234) covers days on market in more detail.
+Days on market count only while a listing is Active, which means a reactivated listing picks up its earlier count. [Withdraw, Cancel, or Take a Listing Off Market Temporarily](https://app.notion.com/p/4228b9e0143881118e46f82e6ecd1234) covers days on market in more detail.
 
 ## Reactivate from the mobile app
 

@@ -8,13 +8,13 @@ Use this article to understand the Office Exclusive options, set a listing as Of
 
 ## What the Office Exclusive options do
 
-Office Exclusive, Office Exclusive with Temporary Exclusion, and Delayed Distribution are three separate settings that control who sees a listing and where it is sent. [confirm: that the Stellar rules below apply the same way in Perchwell]
+Office Exclusive, Office Exclusive with Temporary Exclusion, and Delayed Distribution are three separate settings that control who sees a listing and where it is sent. [confirm: that the requirements below apply the same way in Perchwell]
 
 - Office Exclusive: Keeps a listing private to the listing agent, the co-listing agent, and the listing office and firm, which means agents outside the firm, the co-listing agent's office, and the MLS do not see it. It has no time limit, and Perchwell does not send it to any outside site or data feed.
 - Office Exclusive with Temporary Exclusion: Keeps a listing private to the listing agent, their broker, and MLS staff for a short period, which means other members, including members in the same office, do not see it. It needs a Temporary Exclusion Date, and it becomes a standard Office Exclusive when that date passes without a new one.
 - Delayed Distribution: Holds a listing back from outside sites for up to 5 calendar days, while Stellar MLS members can see it in the MLS.
 
-Stellar's rules require the property owners, the listing broker or an authorized associate, and the listing agent to sign the MLS Options for Property Owners form for all three options, which means the form must exist before you set one. The form records the Temporary Exclusion Date when that option is chosen. Keep the signed form on file and give Stellar a copy within two business days if it asks, because missing that deadline carries an automatic fine. Perchwell does not ask you to upload the form.
+The property owners, the listing broker or an authorized associate, and the listing agent must sign the MLS Options for Property Owners form for all three options, which means the form must exist before you set one. The form records the Temporary Exclusion Date when that option is chosen. Keep the signed form on file and give Stellar a copy within two business days if it asks, because missing that deadline carries an automatic fine. Perchwell does not ask you to upload the form.
 
 ## Set a listing as Office Exclusive
 
@@ -61,7 +61,7 @@ Perchwell autosaves the date, and Delayed Distribution Date is required once you
 
 Click No next to Delayed Distribution to send a listing out early. Once the 5 days end, Delayed Distribution cannot be turned back on.
 
-[confirm: whether a member enters the Delayed Distribution Date or Perchwell sets it, because the Stellar rules say the date is set when the listing becomes Active and a member cannot edit it]
+[confirm: whether a member enters the Delayed Distribution Date or Perchwell sets it, because Stellar says the date is set when the listing becomes Active and a member cannot edit it]
 
 [confirm: which property types show Delayed Distribution, and whether an office setting in the Broker Portal controls whether it is available]
 
@@ -69,9 +69,9 @@ Click No next to Delayed Distribution to send a listing out early. Once the 5 da
 
 ## Release a listing from Office Exclusive
 
-Stellar's rules move an Office Exclusive listing to full MLS entry only when the property owner asks in writing. Moving it clears the listing's history and resets its days on market to zero.
+An Office Exclusive listing moves to full MLS entry only when the property owner asks in writing. Moving it clears the listing's history and resets its days on market to zero.
 
-Stellar's rules also require you to release the listing to the full MLS within one business day if it is publicly marketed while it is Office Exclusive or has a Temporary Exclusion. Public marketing includes yard signs, flyers in windows, public websites, email blasts, and listing-sharing networks.
+You must also release the listing to the full MLS within one business day if it is publicly marketed while it is Office Exclusive or has a Temporary Exclusion. Public marketing includes yard signs, flyers in windows, public websites, email blasts, and listing-sharing networks.
 
 [confirm: how a member releases a listing to full MLS entry in Perchwell, and whether setting Office Exclusive back to No does it]
 

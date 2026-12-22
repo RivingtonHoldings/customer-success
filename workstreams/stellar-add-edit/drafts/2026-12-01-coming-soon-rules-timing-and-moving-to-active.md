@@ -34,12 +34,12 @@ A listing that is Active cannot change back to Coming Soon, so select Active onl
 
 ## Coming Soon rules
 
-The Coming Soon rules cover what a listing needs, whether it counts toward days on market, who can see it, what to do when you get an offer, and what it can be combined with. [confirm: that the Stellar rules below apply the same way in Perchwell]
+The Coming Soon rules cover what a listing needs, whether it counts toward days on market, who can see it, what to do when you get an offer, and what it can be combined with. [confirm: that the requirements below apply the same way in Perchwell]
 
 - Required fields: [confirm: whether a Coming Soon listing needs a photo or a document before you submit it, and whether anything must be entered again after the first Submit]
-- Signed form: Stellar's rules require the property owners, the listing broker or an authorized associate, and the listing agent to sign the Stellar MLS Coming Soon form. Keep the signed form on file and give Stellar a copy within two business days if it asks.
+- Signed form: The property owners, the listing broker or an authorized associate, and the listing agent must sign the Stellar MLS Coming Soon form. Keep the signed form on file and give Stellar a copy within two business days if it asks.
 - Days on market: Days on market do not count while a listing is Coming Soon.
 - Who can see a Coming Soon listing: Stellar MLS members can see it, and it may be sent to public sites, which means the listing's distribution settings may delay or limit what the public sees.
 - Marketing: Any marketing must clearly say the property is Coming Soon.
-- Offers: A Coming Soon listing can take offers. Stellar's rules require you to change the listing to Pending within two business days of accepting one. A Coming Soon listing can change only to Active, which means you change it to Active first and then to Pending. [Change a Listing to Pending](https://app.notion.com/p/4228b9e014388174a6c6f194dbfb2fdd) covers that status.
+- Offers: A Coming Soon listing can take offers. Change the listing to Pending within two business days of accepting one. A Coming Soon listing can change only to Active, which means you change it to Active first and then to Pending. [Change a Listing to Pending](https://app.notion.com/p/4228b9e014388174a6c6f194dbfb2fdd) covers that status.
 - Office Exclusive, Temporary Exclusion, and Delayed Distribution: [confirm: whether any of them can be used with Coming Soon]

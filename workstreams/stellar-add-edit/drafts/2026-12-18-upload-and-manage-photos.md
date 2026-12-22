@@ -2,9 +2,9 @@
 
 <!-- Article Status: Draft | MLS: Stellar | Collection: Manage Listings | Roles: [confirm] | Video Included: No | Visuals Included: Yes | Notion: https://app.notion.com/p/4228b9e0143881b6b037da29cc04e55e -->
 
-**Description:** Upload, reorder, caption, and remove photos on a Stellar listing, and learn Stellar's photo rules and first-photo requirement.
+**Description:** Upload, reorder, caption, and remove photos on a Stellar listing, and learn the photo requirements and what the first photo must be.
 
-Use this article to upload photos, choose the first photo and reorder photos, remove a photo, add a caption, mark virtually staged photos, find Stellar's photo rules and limits, find out what happens to photos when a listing closes, and add photos from the mobile app.
+Use this article to upload photos, choose the first photo and reorder photos, remove a photo, add a caption, mark virtually staged photos, check the photo requirements and limits, find out what happens to photos when a listing closes, and add photos from the mobile app.
 
 ## Upload photos
 
@@ -26,7 +26,7 @@ Floor Plans and Documents sit below Photos in the same section. Both take image 
 
 ## Choose the first photo and reorder photos
 
-The photo in the first position is the listing's first photo. Stellar's rules require a front exterior photo there. [confirm: whether Perchwell calls the first photo the primary photo]
+The photo in the first position is the listing's first photo. A front exterior photo must go there. [confirm: whether Perchwell calls the first photo the primary photo]
 
 ### Steps:
 
@@ -64,7 +64,7 @@ Each photo has a caption box that reads "Add a caption here."
 
 ## Mark virtually staged photos
 
-Stellar's rules require disclosure when a photo is virtually staged, which means a photo edited to show how a room could look furnished or lived in.
+Disclose any virtually staged photo, which means a photo edited to show how a room could look furnished or lived in.
 
 ### Steps:
 
@@ -73,11 +73,11 @@ Stellar's rules require disclosure when a photo is virtually staged, which means
 3. Select Yes in the Virtually Staged Listing Photos field
 4. Click Submit in the upper right
 
-The rules also require the words "Virtually staged" in the photo description and "One or more photo(s) was virtually staged." as the first words of the public remarks. Virtual staging is not allowed on pre-construction or under-construction properties. [confirm: whether the caption box is the photo description field, and whether Perchwell adds the public remarks sentence]
+Also put the words "Virtually staged" in the photo description and "One or more photo(s) was virtually staged." as the first words of the public remarks. Virtual staging is not allowed on pre-construction or under-construction properties. [confirm: whether the caption box is the photo description field, and whether Perchwell adds the public remarks sentence]
 
-## Stellar's photo rules and limits
+## Photo requirements and limits
 
-Stellar's rules cover what a photo can and cannot show:
+Each photo must meet these requirements:
 
 - First photo: A front exterior photo or rendering goes in the first slot. If the first slot is an aerial photo or a water view taken from the property, the front exterior photo goes in the second slot.
 - Not allowed in the first slot: A collage, or a pool photo presented as a water view.
@@ -96,7 +96,7 @@ The Photos field accepts image files up to 10 MB. PDF files go in Floor Plans or
 
 ## What happens to photos when a listing closes
 
-Under Stellar's rules, when a listing closes only the primary photo stays public on third-party sites, and the other photos are not shown there. [Close a Listing as Sold or Leased](https://app.notion.com/p/4228b9e0143881a1a81ec2e50997c016) covers what else changes at closing.
+When a listing closes, only the primary photo stays public on third-party sites, and the other photos are not shown there. [Close a Listing as Sold or Leased](https://app.notion.com/p/4228b9e0143881a1a81ec2e50997c016) covers what else changes at closing.
 
 ## Add photos from the mobile app
 

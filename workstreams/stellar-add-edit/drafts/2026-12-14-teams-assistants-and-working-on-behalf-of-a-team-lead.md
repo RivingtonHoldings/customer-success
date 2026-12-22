@@ -10,7 +10,7 @@ Use this article to find out how teams work on a listing, who creates a team, th
 
 A listing can carry a team in the Agents and teams section of the Edit Listing tab. The Selling Team and Co Selling Team fields are on the Status change details for Pending, Sold, and Leased, and neither is required. [Add or Correct the Selling Agent](https://app.notion.com/p/4228b9e014388137b345f55373febbb3) covers those fields.
 
-Stellar's team rules describe two kinds of team. A production credit team can be linked to a listing. An access-only team cannot be added to a listing. The team lead must be the List Agent on the listing before a team can be linked to it, and up to two teams can be attached to the listing side: a list team and a co-list team. [confirm: whether P2 has both kinds of team and these limits, and which team fields the form has on the listing side]
+There are two kinds of team. A production credit team can be linked to a listing. An access-only team cannot be added to a listing. The team lead must be the List Agent on the listing before a team can be linked to it, and up to two teams can be attached to the listing side: a list team and a co-list team. [confirm: whether P2 has both kinds of team and these limits, and which team fields the form has on the listing side]
 
 ## Who can create a team
 
@@ -18,7 +18,7 @@ A broker or another authorized user creates a team and selects an eligible agent
 
 ## Work on behalf of a team lead
 
-Members cannot sign in as one another, except through a team. A broker or office admin does not automatically get the right to sign in as the agents in their office. Brokers can edit every listing in their own office, which is a separate permission from signing in as another member. Stellar's team rules describe two ways for a team member to act for a team lead:
+Members cannot sign in as one another, except through a team. A broker or office admin does not automatically get the right to sign in as the agents in their office. Brokers can edit every listing in their own office, which is a separate permission from signing in as another member. A team member can act for a team lead in two ways:
 
 - Sign in as the team lead: This is a direct sign-in as the lead, meant for licensed agents and assistants.
 - Work on behalf of the team lead: This is a traceable sign-in as the lead, meant for non-licensed assistants. It shows the team member's name on the work.

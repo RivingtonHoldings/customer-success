@@ -2,9 +2,9 @@
 
 <!-- Article Status: Draft | MLS: Stellar | Collection: Manage Listings | Roles: [confirm] | Video Included: No | Visuals Included: Yes | Notion: https://app.notion.com/p/4228b9e014388114967ce276fc1d5b32 -->
 
-**Description:** Add virtual tour links, floor plans, documents, and property disclosures to a Stellar listing, and learn Stellar's media rules.
+**Description:** Add virtual tour links, floor plans, documents, and property disclosures to a Stellar listing, and learn what media can show.
 
-Use this article to add virtual tour links, request a free virtual tour, add video, upload floor plans and documents, record property disclosures, follow Stellar's tour and floor plan rules, and add these from the mobile app.
+Use this article to add virtual tour links, request a free virtual tour, add video, upload floor plans and documents, record property disclosures, check what tour links and floor plans can show, and add these from the mobile app.
 
 ## Add virtual tour links
 
@@ -87,9 +87,9 @@ The Status of Documents and Disclosures field offers Attached, Available, Not Av
 
 > Screenshot placeholder: Show one property disclosure entry with its two dropdown fields | Alt text: A Property disclosure entry with the Documents and Disclosures and Status of Documents and Disclosures fields and a Remove link.
 
-## Stellar's tour and floor plan rules
+## Tour link and floor plan requirements
 
-Stellar's rules cover what a virtual tour link and a floor plan can show:
+Virtual tour links and floor plans must meet these requirements:
 
 - Tour links: The link must be a working web address. It cannot include participant names or links to third-party business or social media sites.
 - Branding: No logos, agent photos, contact information, text, or graphics in tour sections, except the Stellar MLS watermark. A third-party tour vendor's contact information is allowed only if it cannot be clicked.

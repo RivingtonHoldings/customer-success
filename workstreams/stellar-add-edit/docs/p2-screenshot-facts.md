@@ -241,3 +241,48 @@ These screenshots show a different Listings page and address step than files `01
 - Photos: "Accepted media-service image types. Max 10 MB." No PDF.
 - Floor Plans and Documents: "Accepted media-service image types and PDF. Max 10 MB."
 - The screen does not name the image types or a maximum number of files. This settles the size part of the article 16 limits marker.
+
+### Address, tax ID, and county lists: rules and Discovery doc (read December 22, 2026)
+
+Stellar Rules & Regulations:
+
+- 04.07 Duplicate Listings: one listing per Tax ID number per property type classification, except Commercial multiple units in one building. A property cannot be entered twice in different subdivisions, cities, counties, zip codes, or property styles.
+- 04.08 Listing Multiple Properties: properties that may sell together or separately can be entered individually and as a package; public remarks say so, and Realtor Only Remarks note the other ML#s, addresses, and parcel IDs. Package-only properties cannot be listed individually; public remarks say package only with the addresses, and Realtor Only Remarks include all addresses and parcel IDs.
+- 04.09 Tax ID: listings must have the correct Tax ID number and/or format.
+- 04.10 Map: the property's location on the MLS map must be correct, and if missing it must be added.
+- 19.07: a seller can direct their Participant to withhold the listing or the property address from public display on the Internet, including maps.
+- No rule found on a property with no parcel ID yet, or on requesting a new subdivision or school.
+
+Discovery Outcomes Document, Decision Log and Requirements Identified (Matrix-era, not confirmed in P2):
+
+- County restricts the Development list, and Development restricts Subdivision/Condo Name. County also restricts the elementary, middle, and junior/high school lists. Charlotte and Southwest counties have a separate, required SW Subdivision field. Linkage mappings are still open.
+- Picklists are managed by Stellar.
+- Some counties (example: Charlotte) enforce a county-specific Tax ID format with a validation error. Open.
+- County, city, and zip autofill from a City Dictionary in Matrix; an "Out of area" option accepts any city, county, or zip.
+- A Geolocation input applies to some zip codes in Volusia County (New Smyrna). Open.
+- No address validation exists in Matrix today.
+
+### Address, map, tax ID, lists, and remarks (files 93-99, Tara, December 22, 2026)
+
+Edit Listing tab of a Residential Lease listing.
+
+- Address section (file 93): "Map Location" map with a pin, the line "Pin set from <address>" below it, a pin icon button at the upper left of the map, and layers and zoom buttons. Tara cannot move the pin. What the pin icon button does is not captured. A right panel offers Autofill, "From listing".
+- Fields seen (files 93, 94): Street Number (required), Street Dir Pre, No Unit # (Yes/No), City (required), State (required), County (required, searchable dropdown of Florida counties), Zip (required), Zip + 4, Country (required), GeoLocation, No Drive Beach, Floors in Unit/Home (required), Total # of Floors.
+- Land & Tax, under Pool/Exterior (file 95): Tax ID (Parcel Number) (required, text), Year Built, Legal Subdivision Name (text). Tara: the Tax ID field lets her add more; no add button is visible, so what "more" means is to be confirmed.
+- Listing distribution, under Realtor (file 96): Show Prop Address on Internet (required, Yes/No).
+- Developments & subdivisions (file 97): Development dropdown offered only "Not Assigned" and "Not in Development"; Subdivision/Condo Name sits below it. Tara: subdivision is a text input for now and does not change with the county.
+- Schools (file 98): Elementary School, Middle Or Junior School, High School. Tara: the school lists change with the county. The choices in the screenshot (Stanley Switlik, Key Largo, Plantation Key) look like Monroe County schools, while file 94 shows Osceola selected; which county was selected for file 98 is to be confirmed.
+- Remarks, under Realtor (file 99): Realtor Only Remarks ("Remarks intended only for Realtors."), Public Remarks (required, "Public-facing remarks for the listing."), and ShowingTime Secure Remarks. Each helper line shows twice.
+
+### Map pin search and the schools check (file 100, Tara, December 22, 2026)
+
+- Clicking the pin icon button at the upper left of the map opens an address search box on the map, filled with the listing's address, with an X to close it. Clicking into the box lists matching addresses, including some in other states (file 100). Whether selecting a result moves the pin or changes the address fields is not yet confirmed. The pin cannot be dragged.
+- Schools: file 98 was taken with Monroe selected as the county, so the school choices matched the county. No bug.
+
+### Team answers for article 18 (relayed by Tara, December 22, 2026)
+
+- Tax ID: no parcel format validation today. Whether to add it is open; the team asked whether P1 has it.
+- No parcel ID yet: the team does not know; the Stellar forms are built this way in Matrix. Possibly a question for Stellar.
+- Map pin: click the pin icon in the upper left of the map and type a new address. There is no manual way to move the pin; the team will discuss building one.
+- Development is tied to the selected county. Some counties have long lists, others only "Not Assigned" and "Not in Development". Stellar has not sent the subdivision and condo name information.
+- The doubled remarks helper text will be fixed.
