@@ -8,7 +8,7 @@ Use this article to enter or change a listing address, set the map pin, select t
 
 ## Enter or change the listing address
 
-The listing address is first entered when you create the listing, and the Address section of the Edit Listing tab holds it afterward. [Enter a New Listing](https://app.notion.com/p/4228b9e01438811c9caac1dfa1e35532) covers the first entry.
+The listing address is first entered when you create the listing, and the Address section of the Edit Listing tab holds it afterward. [Enter a New Listing](https://app.notion.com/p/4228b9e0143881d796fae4edc5089ee3) covers the first entry.
 
 ### Steps:
 

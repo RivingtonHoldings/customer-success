@@ -18,7 +18,11 @@ The virtual tour link fields are Virtual Tour Link 1 and Virtual Tour Link 2, un
 4. Paste a second link in the Virtual Tour Link 2 field, if you have one
 5. Click Submit in the upper right
 
-[confirm: the difference between Virtual Tour Link 1 and Virtual Tour Link 2, including whether one is for a branded tour and one for an unbranded tour, and who sees each]
+Both fields take unbranded tour links only. An unbranded tour has no company or agent logos or photos, no agent or office contact information, no agent, brokerage, or team branding (including a custom web address), and no reference to compensation.
+
+A branded tour or a link to your brokerage website goes in the Web Link 1 or Web Link 2 field, also under Marketing links and information.
+
+[confirm: who sees the Web Link 1 and Web Link 2 fields]
 
 > Screenshot placeholder: Show the Marketing links and information fields with the free virtual tour option and both tour link fields | Alt text: The Marketing links and information section with the Create Free Automatic Virtual Tour Yes and No options and the Virtual Tour Link 1 and Virtual Tour Link 2 fields.
 
@@ -33,7 +37,9 @@ The Create Free Automatic Virtual Tour field sits above the tour link fields. It
 3. Select Yes or No in the Create Free Automatic Virtual Tour field
 4. Click Submit in the upper right
 
-[confirm: what happens after a member selects Yes, including what creates the tour, when it is ready, and where it shows]
+Select Yes to get a basic virtual tour made from the first five photos on the listing, through Property Panorama. Put the photos you want in the tour first.
+
+[confirm: when the free virtual tour is ready and where it shows]
 
 ## Add a video
 

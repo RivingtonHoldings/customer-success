@@ -8,8 +8,8 @@ Sources: Tara's P2 staging screenshots (files 79 to 81 and 84 to 92), her answer
 
 ## Open items
 
-- [confirm] Virtual Tour Link 1 versus Link 2: branded or unbranded, and who sees each. Stellar's rules do not use "branded" or "unbranded". The Field Visibility Matrix row FV-033 is a hypothesis on a template tab, so it is not used.
-- [confirm] What selecting Yes on Create Free Automatic Virtual Tour does.
+- [confirm] Who sees Web Link 1 and 2. The fields are under Marketing links and information (file 113). The Stellar course notes "103 MLS Adding and Editing Listings" p. 20 (Matrix-era) put branded tours and broker websites there, shown only on Broker's Full reports, and allow only unbranded tours in Virtual Tour Link 1 and 2.
+- [confirm] When the free virtual tour is ready and where it shows. What Yes does (first five photos, Property Panorama) comes from the Stellar course notes "103 MLS Adding and Editing Listings" p. 20 (Matrix-era, applied at Tara's request December 29, 2026); not yet confirmed for Perchwell.
 - [confirm] Whether video is supported, as a file or a link. Searching "video" in the form returns nothing.
 - [confirm] Image types, maximum number of files, whether a document can be made private, and who sees a Public document. Matrix-era requirements (rows 45 to 47) list Public, Conditional, and Private documents.
 - [confirm] Where the file for a disclosure marked Attached is uploaded, and where other addenda go. The Realtor section entries show no upload control.

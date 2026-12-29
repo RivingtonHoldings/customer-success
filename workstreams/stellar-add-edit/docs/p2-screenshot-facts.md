@@ -286,3 +286,54 @@ Edit Listing tab of a Residential Lease listing.
 - Map pin: click the pin icon in the upper left of the map and type a new address. There is no manual way to move the pin; the team will discuss building one.
 - Development is tied to the selected county. Some counties have long lists, others only "Not Assigned" and "Not in Development". Stellar has not sent the subdivision and condo name information.
 - The doubled remarks helper text will be fixed.
+
+### Remarks, fees, and amenities: rules and Discovery doc (read December 22, 2026)
+
+- 04.06 Listing Remarks (updated Dec 17, 2026): Public Remarks must be about the property or transaction. Short sales start Public Remarks with "short sale". Public Remarks cannot include: contact, personal, or professional information about the Participant, User, seller, owner, or builder; lock-box agreement references; websites or URLs; user or company information; vendor or third-party service information; owner of record names or contacts; showing instructions; open house information; inappropriate language; access, security, or gate codes. On new construction the builder's name is not allowed. All remarks must follow state and federal law.
+- 04.11 and 04.25: lock-box, gate, and alarm codes go only in the secure showing service's instructions.
+- 04.13 Driving Directions: required; narrative, from a major highway or intersection, full street names; no mapping services or GPS coordinates, URLs, or contact information.
+- 04.31: no reference to offers of compensation in any field, including remarks, photos, and attachments.
+- 09.02 Concessions: allowed at the owner's or lender's discretion; amounts in dollars only, never percentages, in any field; cannot be conditioned on a cooperating or buyer broker.
+- No rule found on remarks character limits, HOA versus condo fees, community development districts, or amenities. The Discovery Outcomes Document (Decision Log, Requirements Identified, Add/Edit Field Rules, Visibility tabs) has nothing on these fields.
+
+### Remarks, concessions, association, CDD, and amenities (files 101-109, Tara, December 29, 2026)
+
+- Public Remarks and Realtor Only Remarks: Tara saw no character counter or cutoff.
+- No field turns up for "concession". Status change details, Closing details, with status Sold (file 101): Sold or Leased Date (required), Gifted or Donated, Seller Paid Buyer Costs (required, number), Sold Price (required), Sold Terms (required). Whether Seller Paid Buyer Costs is where concessions go is not confirmed. The listing in this screenshot is a Residential Lease set to Sold.
+- Community, Association information (file 102): HOA/Comm Assn (required, Yes/No). With Yes, HOA Fee Requirement (required): None, Optional, Required. Fields that follow a choice are not captured yet.
+- Pool/Exterior, Parcel (file 103): CDD (required, Yes/No). With Yes, Annual CDD Fee (number, not required).
+- Community, Community information (files 104-109): Association Amenities (multi-select): Airport/Runway, Basketball Court, BBQ Area, Cable, Clubhouse, Elevators, Fence Restrictions, Fitness Center, Gated, Golf Course, Handicap Modified, Horse Stables, Laundry, Lobby Key Required, Maintenance, Optional Additional Fees, Other, Park, Pickleball Court(s), Playground, Pool, Racquet Ball, Recreation Facilities, RV/Boat Storage, Sauna, Security, Shuffleboard Court, Spa/Hot Tub, Storage, Tennis Court(s), Trails, Vehicle Restrictions, Wheelchair Access. Pool/Exterior, Exterior information also has Horse Amenities.
+- HOA and condo fees (files 110-112, Tara, December 29, 2026): setting HOA Fee Requirement to Optional or Required adds another field (Tara). With Required, the field is HOA Fee (required, number). Community, Association information also has Condo Fee (number) and Condo Fee Schedule (Annual, Monthly, Quarterly, Semi Annual), neither marked required. A "condo" search also finds Property Style (required), Subdivision/Condo Name, and Condo Land Included (Yes/No, Pool/Exterior, Lot information).
+- https://www.stellarmls.com/listingcompensation (shared by Tara, read December 29, 2026): Stellar removed all concession fields from Matrix as of August 27, 2024. The monetary amount of a seller's concession is disclosed in Public and/or Realtor Remarks, with any specifics, in dollars only, never a percentage. Any mention of compensation is a violation with an automatic $500 fine.
+
+### Stellar course notes, 103 MLS Adding and Editing Listings (shared by Tara, read December 29, 2026; Matrix-era, not P2 behavior)
+
+- https://irp.cdn-website.com/3d0f9886/files/uploaded/MLS%20Adding%20and%20Editing%20Listings%20-%20COURSE%20NOTES%20July%202026.pdf (footer 09.2025 v1).
+- p. 19: ShowingTime Secure Remarks is the only MLS location for confidential showing instructions such as gate or alarm codes; not public, restricted to licensed MLS subscribers, available in ShowingTime even without ShowingTime scheduling.
+- p. 18: with HOA/Comm Assn Yes, fee, payment schedule (if applicable), and Association/Manager contact fields become conditionally required in Matrix.
+- p. 20: Virtual Tour Link 1 and 2 take only unbranded tours; Web Link 1 and 2 may hold a branded tour or broker website (Broker's Full reports only). Public Remarks can be entered in English and Spanish; Matrix flags HUD restricted words.
+- p. 22: Public Remarks limit 3,500 characters in Matrix; auto-inserted virtual staging text counts toward it, and overflow is cut off at activation. Matrix inserts the virtual staging phrase automatically.
+
+- Web Link 1 and Web Link 2 (file 113, Tara, December 29, 2026): text fields under Realtor, Marketing links and information, not marked required.
+
+### Copy a listing and public records: rules and Discovery doc (read December 29, 2026)
+
+Discovery entries describe Matrix and planning, not confirmed Perchwell behavior.
+
+- Decision Log, Listing duplication (Open Question): agents can copy any listing in the system, but not every field carries over. Photos carry over when copying your own listing, not someone else's. The list of fields that do not carry over is still to be identified.
+- Realist (Open Question, API access pending): planned for go-live as optional tax data autofill in add/edit, same fields as Matrix. Systems & Integrations says it is confirmed for select customers.
+- County, city, zip: a separate "Autofill from City Dictionary" action in Matrix fills all three; "Out of area" accepts anything.
+- Popups (Open Question): re-entering a listing under the same office within 30 days triggers a hard block in Matrix.
+- Centris deep links being evaluated include "Duplicate an existing listing".
+- Rules: 04.07 allows one listing per Tax ID per property type classification; a property can be listed in more than one classification. 05.12: before relisting, review outstanding obligations with the previous listing office and seller. No rule found on copying listing data.
+
+- Records window (file 114, Tara, December 29, 2026): title "We found 6 records for this address", text "Select a record to autofill the listing. You can review and edit the fields afterward." Each record shows address, property type (SingleFamilyResidence or RLSE), beds, baths, square feet, MLS number, "Listing" with a field count (154 to 198), and a status (Closed with date, Withdrawn). Sale and lease records show in the same list. Buttons: "Skip, fill in manually" and "Autofill with selected record". These labels differ from the earlier capture ("Skip, fill in myself", "Autofill with 1 record"), so articles 1 and 20 should use the new ones.
+- From listing (file 115, Tara, December 29, 2026): Edit Listing tab, right panel, Autofill, From listing opens the same records window ("We found 3 records for this address"), listing records at the listing's own address, with only "Autofill with selected record" (dimmed until a record is selected) and an X; no Skip button. Seen on a Submitted, closed listing. No other way to pick a listing is shown.
+- Autofill result on a new draft (files 116-120, Tara, December 29, 2026):
+  - Filled: map pin and address (Street Number, Dir Pre, Name, Type, City, State, County, Zip, Zip + 4, Country), Special Sale Provision, ShowingTime Secure Remarks, Showing Instructions, Occupant Type, Public Remarks, Realtor Only Remarks, Driving Directions, and Listing distribution (Internet, Delayed Distribution, Third Party, Show Prop Address on Internet, IDX/VOW Display Comments).
+  - Not filled: Photos, Floor Plans, Documents, although the source listing had media (Tara). Whether the source was the member's own listing is not confirmed. Three required fields remain; list price not captured.
+  - Old remarks carry over as written (the sample says "Currently leased").
+  - Remarks section (under Realtor) also holds Call Center Phone Number, Showing Considerations, and Public Remarks Agent Spanish.
+  - Autofill also filled List Price, Listing Contract Date, and Expiration Date from the old record (Tara, December 29, 2026). She plans to ask the team whether that is intended.
+
+- Copy option and public records (Tara, December 29, 2026): there is no Copy or Duplicate option today; an actions menu with duplicate is believed to be in development. A colleague confirms no public record or other non-MLS data source is supported yet; they are planned after Stellar resolves its public record provider relationship. Tara wants to confirm with Stellar which fields should not copy over.

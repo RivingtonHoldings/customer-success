@@ -34,12 +34,14 @@ If the address search shows No matches found, click Add address manually, then c
 
 Click Create listing with an address that already has listings, and the We found records for this address window opens. The window lists the matching listings, each with a price, bedroom and bathroom counts, and square footage. Select the listing that matches the one you are entering, then choose an option:
 
-- Autofill with 1 record: Fills the new listing from the matching listing you selected. Every field stays editable afterward.
-- Skip, fill in myself: Creates the new listing without autofill, so you enter each field yourself.
+- Autofill with selected record: Fills the new listing from the matching listing you selected. Every field stays editable afterward.
+- Skip, fill in manually: Creates the new listing without autofill, so you enter each field yourself.
 
-[confirm: where the matching listings come from, what Skip, fill in myself opens, and whether more than one listing can be selected for Autofill]
+Matching listings are MLS listings at that address. [Copy Listing Information With Autofill](https://app.notion.com/p/4228b9e014388192982ffbdcadb3e0e7) covers what carries over.
 
-> Screenshot placeholder: Show the We found records for this address window with the list of matching listings and the Skip, fill in myself and Autofill buttons | Alt text: The We found records for this address window listing matching listings by price, with Skip and Autofill buttons.
+[confirm: what Skip, fill in manually opens, and whether more than one listing can be selected for autofill]
+
+> Screenshot placeholder: Show the We found records for this address window with the list of matching listings and the Skip, fill in manually and Autofill with selected record buttons | Alt text: The We found records for this address window listing matching listings by price, with Skip and Autofill buttons.
 
 ## Change a draft listing's property type
 
