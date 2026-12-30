@@ -127,6 +127,10 @@ Tested December 29 on sandbox drafts. None showed an error.
 68. What does each open house type mean, especially Appointment, who can see Broker open houses, and does Virtual need a link? (Open houses)
 69. Can open houses be added to a listing in any status, including Coming Soon? Does a canceled open house stay listed as Canceled, and can it be restored? (Open houses)
 
+### Support routing
+
+70. Which sold-data corrections can agents make themselves, and how do Stellar members reach Perchwell support? (Stellar support)
+
 ## For Stellar
 
 1. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending? (Listing status)
@@ -140,3 +144,5 @@ Tested December 29 on sandbox drafts. None showed an error.
 8. What goes in Tax ID when the county has not assigned one? (Address) Asked
 9. How does a member request a missing development, subdivision, or school? (Address)
 10. Which fields does Stellar not want copied over from an earlier listing? (Copy a listing)
+11. Which support contacts should the help article list, and what time zone are the hours in? (Stellar support)
+12. Who should agents contact when a third-party site shows a listing incorrectly, and are there Citrus County transition questions to cover? (Stellar support)

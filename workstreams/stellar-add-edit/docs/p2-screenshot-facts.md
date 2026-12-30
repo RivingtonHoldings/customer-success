@@ -372,3 +372,16 @@ No Perchwell open house form has been seen.
 - Files 123, 124 (December 30, 2026): New open house on the Listings page opens a "Create Open House" window: Select listing (required), Date (required), Start time (required), End time (required), Type (required: Public, Broker, Appointment, Virtual), Showing Agent (required, defaults to the signed-in member, "(You)"), Open House Remarks. Note: "All open house times are local to the listing. Open house remarks may be visible to the public." Buttons: Create multiple, Create open house (dimmed until required fields are filled), and an X. No active or save-for-later option is shown.
 - Files 125 to 127 (December 30, 2026): after Create open house a message reads "1 open house created for <address>". The calendar icon under Actions on a Listings row now opens a menu: Create new open house, View open houses. View open houses opens "Open houses for <address>" (URL ends /open-houses) with a New open house button, a Search box, filter and gear icons, and columns Date, Start, End, Type, Status (Active), Remarks, Created, Actions (pencil and trash icons). Tara does not see the open house on the listing details page.
 - Files 128, 129 (December 30, 2026): the pencil opens "Edit Open House" (Date, Start time, End time, Type, Showing Agent, Open House Remarks, same note, Save changes; no listing field, no Create multiple). The trash icon opens "Cancel open house?" with "The open house on <date> will be marked as canceled." and buttons Cancel open house and Keep open house. After Cancel open house no message appears (Tara).
+
+## Article 24 research: Stellar support paths (December 30, 2026)
+
+Public organization contacts, from https://www.stellarmls.com/about/support. Stellar has not confirmed which paths it wants in the article.
+
+- All teams: 800-686-7451 (toll-free), 407-960-5300 (local).
+- MLS Support Center (all Stellar products and services): support@stellarmls.com, Live Chat and Remote Support on the page. Mon-Thu 8:00 a.m.-6:30 p.m., Fri 9:00 a.m.-6:30 p.m., Sat 8 a.m.-6 p.m.
+- Administration & Membership (listing and account information, membership): admin@stellarmls.com. All listing corrections must be submitted in writing to that address and may need follow-up documents. Mon-Thu 8-5, Fri 9-5.
+- Compliance & Data Integrity (compliance notices, rules): compliance@stellarmls.com. Mon-Thu 8-5, Fri 9-5. Fines FAQ: https://www.stellarmls.com/resources/rules-regulations/fines-and-violations-faqs
+- Accounting (bills): accounting@stellarmls.com. Data Delivery (IDX, data licenses): datadelivery@stellarmls.com. No time zone is stated for any hours.
+- Reciprocal listings (https://www.stellarmls.com/reciprocal-listings): for non-Stellar members of participating associations, for a fee. Submit the request with a letter of good standing, typed listing entry form, photos (at least one front exterior, .jpg or .zip), Public and Realtor Remarks and driving directions; up to 48 business hours, then payment, then the listing is activated. No compensation mentions.
+- Discovery: only Stellar staff can edit or remove price and status history (Major Corrections). Reciprocal listings are keyed by Stellar staff today, and Stellar wants to change that.
+- Nothing found on Citrus County transition questions or on third-party site display.
