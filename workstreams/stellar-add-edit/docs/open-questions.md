@@ -33,7 +33,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 ### Entering, saving, and editing
 
-18. What does "Skip, fill in manually" open, and can more than one listing be selected for autofill? (New listing)
+18. ~~Can more than one listing be selected for autofill?~~ Answered: no, only one. (New listing)
     - Matrix course notes: listings fill from public records, Realist tax data, or a previous MLS listing (p. 7).
 19. What does SqFt Total measure, and what unit do the square footage fields use? (New listing)
 20. Do the required room types apply to every property type? (New listing)

@@ -39,7 +39,9 @@ Click Create listing with an address that already has listings, and the We found
 
 Matching listings are MLS listings at that address. [Copy Listing Information With Autofill](https://app.notion.com/p/4228b9e014388192982ffbdcadb3e0e7) covers what carries over.
 
-[confirm: what Skip, fill in manually opens, and whether more than one listing can be selected for autofill]
+Skip, fill in manually opens the Edit Listing tab with the address filled in.
+
+Autofill takes one listing at a time.
 
 > Screenshot placeholder: Show the We found records for this address window with the list of matching listings and the Skip, fill in manually and Autofill with selected record buttons | Alt text: The We found records for this address window listing matching listings by price, with Skip and Autofill buttons.
 

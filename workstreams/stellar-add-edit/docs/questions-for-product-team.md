@@ -27,7 +27,6 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Entering, saving, and editing
 
-18. What does "Skip, fill in manually" open, and can more than one listing be selected for autofill?
 19. What does SqFt Total measure, and what unit do the square footage fields use?
 20. Do the required room types apply to every property type?
 21. Can a discarded draft be recovered? With "Start new listing," when is the old draft deleted?

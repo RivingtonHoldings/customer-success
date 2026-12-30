@@ -22,7 +22,7 @@ Autofill copies information from an earlier MLS listing at the same address into
 8. Select one record in the We found records for this address window
 9. Click Autofill with selected record
 
-Each record shows its property type, bedrooms, bathrooms, square footage, MLS number, and status, such as Closed or Withdrawn. To start with empty fields, click Skip, fill in manually.
+Each record shows its property type, bedrooms, bathrooms, square footage, MLS number, and status, such as Closed or Withdrawn. To fill in the fields yourself, click Skip, fill in manually, which opens the Edit Listing tab with only the address filled in.
 
 > Screenshot placeholder: Show the We found records for this address window with one record selected | Alt text: The We found records for this address window with a list of earlier listings, one selected, and the Autofill with selected record button.
 

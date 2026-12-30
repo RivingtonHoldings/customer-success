@@ -387,3 +387,5 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - Nothing found on Citrus County transition questions or on third-party site display.
 
 - Perchwell support for Stellar members (Tara, December 30, 2026): the chat box on the lower left of the screen, or support@perchwell.com.
+- Skip, fill in manually (Tara, December 30, 2026): opens the Add/Edit form with the address filled out.
+- Only one record can be selected for autofill (Tara, December 30, 2026).
