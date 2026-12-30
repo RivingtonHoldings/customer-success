@@ -61,7 +61,6 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Photos, tours, and documents
 
-43. Is the first photo called the primary photo? Can a removed photo be restored, and what if the last one is removed?
 44. Is the caption box the photo description? Does Perchwell add the virtual staging sentence to Public Remarks, as Matrix does?
 45. Which image types are accepted, what is the photo limit, and what error shows for a bad file?
 46. Does a new listing stay Incomplete until a front exterior photo is first, and is it purged after 30 days?

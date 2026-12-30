@@ -35,3 +35,5 @@ Sources: Tara's P2 staging screenshots (files 79 to 83, from an Active residenti
 5. What size can my photos be?
 6. Do I need to say if a photo is virtually staged?
 7. What happens to my photos after the listing sells?
+
+December 30, 2026 (Tara): a deleted photo cannot be recovered. The primary photo name and last photo questions were dropped. "Primary photo" in the closing section now reads "first photo".

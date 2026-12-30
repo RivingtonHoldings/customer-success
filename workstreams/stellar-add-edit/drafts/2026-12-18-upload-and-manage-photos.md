@@ -26,7 +26,7 @@ Floor Plans and Documents sit below Photos in the same section. Both take image 
 
 ## Choose the first photo and reorder photos
 
-The photo in the first position is the listing's first photo. A front exterior photo must go there. [confirm: whether Perchwell calls the first photo the primary photo]
+The photo in the first position is the listing's first photo. A front exterior photo must go there.
 
 ### Steps:
 
@@ -48,7 +48,7 @@ The photo can also be dragged by the six dots below it, or by any part of the ph
 3. Click the X in the upper right corner of the photo
 4. Click Submit in the upper right
 
-The remaining photos move up to fill the gap, so the listing always has a first photo while any photos remain. [confirm: whether a removed photo can be restored, and what happens when the last photo is removed]
+The remaining photos move up to fill the gap, so the listing always has a first photo while any photos remain. A removed photo cannot be recovered, so upload it again if you want it back.
 
 ## Add a caption
 
@@ -96,7 +96,7 @@ The Photos field accepts image files up to 10 MB. PDF files go in Floor Plans or
 
 ## What happens to photos when a listing closes
 
-When a listing closes, only the primary photo stays public on third-party sites, and the other photos are not shown there. [Close a Listing as Sold or Leased](https://app.notion.com/p/4228b9e0143881a1a81ec2e50997c016) covers what else changes at closing.
+When a listing closes, only the first photo stays public on third-party sites, and the other photos are not shown there. [Close a Listing as Sold or Leased](https://app.notion.com/p/4228b9e0143881a1a81ec2e50997c016) covers what else changes at closing.
 
 ## Add photos from the mobile app
 

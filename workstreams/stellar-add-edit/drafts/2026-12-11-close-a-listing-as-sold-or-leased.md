@@ -105,7 +105,7 @@ Perchwell's status rules allow a Sold or Leased listing to change to Active, Tem
 
 ## What happens to photos after a listing closes
 
-Every listing field stays in place after a listing closes. Only the non-primary photos are affected, and only on the third-party sites the listing is sent to. This means the primary photo stays on those sites and the other photos may not be shown. [confirm: whether a closed listing keeps all of its photos for members inside Perchwell]
+Every listing field stays in place after a listing closes. Only the photos after the first one are affected, and only on the third-party sites the listing is sent to. This means the first photo stays on those sites and the other photos may not be shown. [confirm: whether a closed listing keeps all of its photos for members inside Perchwell]
 
 ## Close a listing from the mobile app
 

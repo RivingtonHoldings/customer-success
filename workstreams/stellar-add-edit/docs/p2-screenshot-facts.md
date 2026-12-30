@@ -394,3 +394,4 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - Residential Lease has the Room Type field; it is not required (Tara, December 30, 2026).
 - A discarded draft cannot be recovered; discard is the trash can icon (Tara, December 30, 2026).
 - File 131 (December 30, 2026): typing "non-member" in the Selling Agent search box lists Non-Member Agent. Tara gave this as the answer for a buyer with no agent or a non-member agent. The listing header shows Submitted and MLS #, and the Autofill panel has a From listing button.
+- A deleted photo cannot be recovered (Tara, December 30, 2026).
