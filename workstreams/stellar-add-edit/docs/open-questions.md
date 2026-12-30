@@ -77,7 +77,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 43. ~~Can a removed photo be restored?~~ Answered: no. The primary photo and last photo parts were dropped as not needed. (Photos)
     - Matrix course notes: it is called the primary photo (p. 29).
-44. Is the caption box the photo description? Does Perchwell add the virtual staging sentence to Public Remarks, as Matrix does? (Photos)
+44. Does Perchwell add the virtual staging sentence to Public Remarks, as Matrix does? (Photos)
     - Matrix course notes: each photo has a description box with up to 1,024 characters, and Matrix adds the staging sentence itself (pp. 27 to 29).
 45. Which image types are accepted, what is the photo limit, and what error shows for a bad file? (Photos)
     - Matrix course notes: up to 100 photos, with 1600x1200 pixels recommended (pp. 27, 28).

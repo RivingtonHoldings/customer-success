@@ -73,7 +73,7 @@ Disclose any virtually staged photo, which means a photo edited to show how a ro
 3. Select Yes in the Virtually Staged Listing Photos field
 4. Click Submit in the upper right
 
-Also put the words "Virtually staged" in the photo description and "One or more photo(s) was virtually staged." as the first words of the public remarks. Virtual staging is not allowed on pre-construction or under-construction properties. [confirm: whether the caption box is the photo description field, and whether Perchwell adds the public remarks sentence]
+Also put the words "Virtually staged" in the photo's caption box and "One or more photo(s) was virtually staged." as the first words of the public remarks. Virtual staging is not allowed on pre-construction or under-construction properties. [confirm: whether Perchwell adds the public remarks sentence]
 
 ## Photo requirements and limits
 
