@@ -57,11 +57,13 @@ Enter square footage and rooms on the Edit Listing tab after you create a listin
 
 ### Enter square footage
 
-Enter a number in the SqFt Heated field and in the SqFt Total field under Interior information on the Edit Listing tab. SqFt Heated is the livable area within the structure. Type the number or click the plus and minus buttons. [confirm: what SqFt Total measures and the unit for both fields]
+Enter a number in the SqFt Heated field and in the SqFt Total field under Interior information on the Edit Listing tab. SqFt Heated is the livable area within the structure. Both fields are in square feet. Type the number or click the plus and minus buttons. [confirm: what SqFt Total measures]
 
 ### Enter rooms
 
-The Room Type field lists a Kitchen, a Living Room, Great Room, or Family Room, and a Primary Bedroom or Double Primary Bedroom as required room types. [confirm: whether this requirement applies to every property type]
+Room fields vary by property type. The note under Room Type names the room types that are required, such as a kitchen and a primary bedroom.
+
+[confirm: whether the listed rooms are needed to submit, and for which property types]
 
 ### Steps:
 

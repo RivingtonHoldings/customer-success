@@ -35,8 +35,8 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 18. ~~Can more than one listing be selected for autofill?~~ Answered: no, only one. (New listing)
     - Matrix course notes: listings fill from public records, Realist tax data, or a previous MLS listing (p. 7).
-19. What does SqFt Total measure, and what unit do the square footage fields use? (New listing)
-20. Do the required room types apply to every property type? (New listing)
+19. What does SqFt Total measure? (New listing)
+20. The Room Type note names required room types, but the field is not marked required on Residential Lease, and Business Opportunity has no such field. Are those rooms needed to submit, and for which property types? (New listing)
     - Matrix course notes: Residential listings need a Living Room or Great Room, a Kitchen, and a Primary Bedroom; studios have an exception (p. 16).
 21. Can a discarded draft be recovered? With "Start new listing," when is the old draft deleted? (Drafts)
     - Matrix course notes: Incomplete listings not submitted within 30 days of the last change are purged for good (p. 10).

@@ -27,8 +27,8 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Entering, saving, and editing
 
-19. What does SqFt Total measure, and what unit do the square footage fields use?
-20. Do the required room types apply to every property type?
+19. What does SqFt Total measure?
+20. The Room Type note names required room types, but the field is not marked required on Residential Lease, and Business Opportunity has no such field. Are those rooms needed to submit, and for which property types?
 21. Can a discarded draft be recovered? With "Start new listing," when is the old draft deleted?
 22. Why are some fields dimmed on a live listing, and how are they edited?
 23. What happens when two people click Submit on the same listing at once?

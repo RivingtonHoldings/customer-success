@@ -389,3 +389,6 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - Perchwell support for Stellar members (Tara, December 30, 2026): the chat box on the lower left of the screen, or support@perchwell.com.
 - Skip, fill in manually (Tara, December 30, 2026): opens the Add/Edit form with the address filled out.
 - Only one record can be selected for autofill (Tara, December 30, 2026).
+- SqFt Heated and SqFt Total are in square feet (Tara, December 30, 2026).
+- File 130 (December 30, 2026; Tara says Business Opportunity): searching "room" shows only a Space section (# of Restrooms, # of Hotel/Motel Rooms, # of Conference/Meeting Rooms), none required, and no Room Type field.
+- Residential Lease has the Room Type field; it is not required (Tara, December 30, 2026).
