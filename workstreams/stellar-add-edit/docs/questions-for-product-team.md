@@ -111,4 +111,4 @@ Tested December 29 on sandbox drafts. None showed an error.
 
 ## Support routing
 
-70. Which sold-data corrections can agents make themselves, and how do Stellar members reach Perchwell support?
+70. Which sold-data corrections can agents make themselves?

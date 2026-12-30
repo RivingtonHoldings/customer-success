@@ -56,7 +56,7 @@ A Couldn't submit message with a Retry link means your changes were not sent. Th
 1. Check the Progress panel for empty required fields and errors
 2. Click Retry
 
-If it fails again, contact Perchwell support with the listing address and a screenshot of the message.
+If it fails again, contact Perchwell support through the chat box on the lower left of the screen or at [support@perchwell.com](mailto:support@perchwell.com). Include the listing address and a screenshot of the message.
 
 ## Fix fields from the mobile app
 

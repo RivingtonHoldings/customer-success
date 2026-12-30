@@ -57,6 +57,6 @@ Check the listing distribution selections on your listing first, such as Show Pr
 
 ## Where do I get help with Perchwell?
 
-For questions about how Perchwell works, contact Perchwell support.
+For questions about how Perchwell works, contact Perchwell support through the chat box on the lower left of the screen, or email [support@perchwell.com](mailto:support@perchwell.com).
 
-[confirm: how Stellar members reach Perchwell support, and whether any Citrus County transition questions belong here]
+[confirm: whether any Citrus County transition questions belong here]

@@ -11,7 +11,8 @@ Sources: stellarmls.com Support Center and Reciprocal Listings pages (read Decem
 - [confirm] Which contacts Stellar wants published, and the time zone. Recheck numbers and hours before publishing.
 - [confirm] Which sold-data corrections agents make in Perchwell.
 - [confirm] Third-party site display contact.
-- [confirm] Perchwell support path for Stellar members, and Citrus County questions.
+- Resolved December 30, 2026: Stellar members reach Perchwell support through the chat box on the lower left or support@perchwell.com (Tara).
+- [confirm] Citrus County questions.
 - "Only Stellar MLS staff can edit or remove price and status history" is from Discovery, approved, describing today's system.
 - Stellar wants to stop keying reciprocal listings by hand; this section may change.
 - Listing distribution check for third-party sites is a first step only, not a confirmed fix.

@@ -385,3 +385,5 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - Reciprocal listings (https://www.stellarmls.com/reciprocal-listings): for non-Stellar members of participating associations, for a fee. Submit the request with a letter of good standing, typed listing entry form, photos (at least one front exterior, .jpg or .zip), Public and Realtor Remarks and driving directions; up to 48 business hours, then payment, then the listing is activated. No compensation mentions.
 - Discovery: only Stellar staff can edit or remove price and status history (Major Corrections). Reciprocal listings are keyed by Stellar staff today, and Stellar wants to change that.
 - Nothing found on Citrus County transition questions or on third-party site display.
+
+- Perchwell support for Stellar members (Tara, December 30, 2026): the chat box on the lower left of the screen, or support@perchwell.com.
