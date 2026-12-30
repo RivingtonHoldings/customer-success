@@ -39,7 +39,17 @@ Selling Office, Selling Team, Co Selling Agent, Co Selling Office, and Co Sellin
 
 ## Enter a buyer who has no agent
 
-[confirm: what to select in the Selling Agent field when the buyer has no agent or the buyer's agent belongs to another MLS]
+If the buyer has no agent, or the buyer's agent is not a member of Stellar MLS, select Non-Member Agent in the Selling Agent field.
+
+### Steps:
+
+1. Find the Agents and teams section under Status change details
+2. Click the Selling Agent field
+3. Type non-member in the search box
+4. Select Non-Member Agent from the list
+5. Click Submit in the upper right
+
+> Screenshot placeholder: Show the Selling Agent dropdown with non-member typed in the search box and Non-Member Agent listed | Alt text: The Selling Agent dropdown with non-member in the search box and Non-Member Agent in the list.
 
 ## Correct the selling agent after a listing closes
 

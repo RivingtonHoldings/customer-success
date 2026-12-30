@@ -29,7 +29,6 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 19. What does SqFt Total measure?
 20. The Room Type note names required room types, but the field is not marked required on Residential Lease, and Business Opportunity has no such field. Are those rooms needed to submit, and for which property types?
-21. Can a discarded draft be recovered? With "Start new listing," when is the old draft deleted?
 22. Why are some fields dimmed on a live listing, and how are they edited?
 23. What happens when two people click Submit on the same listing at once?
 
@@ -56,9 +55,8 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Selling agent and closing
 
-39. What goes in Selling Agent when the buyer has no agent or a non-member agent? (Asked before, still open)
 40. Do Selling Office and Selling Team affect reported credit?
-41. Does the form lock after 3 days, who corrects it then, and what if a closing falls through?
+41. Does the form lock after 3 days, who can correct it then, and how is a listing marked Sold or Leased by mistake fixed?
 42. Does a closed listing keep all photos for members?
 
 ## Photos, tours, and documents

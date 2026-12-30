@@ -2,13 +2,13 @@
 
 Draft: `workstreams/stellar-add-edit/drafts/2026-12-11-add-or-correct-the-selling-agent.md`
 Notion: https://app.notion.com/p/4228b9e014388137b345f55373febbb3
-Status: Draft, December 11, 2026. Not scored with the Fin-readiness scorecard. Three confirm markers are open.
+Status: Draft, December 11, 2026. Not scored with the Fin-readiness scorecard. Two confirm markers are open.
 
 Sources: Tara's P2 staging screenshots (files 66 to 71, from article 8), the team's answers of December 11, 2026, and `docs/p2-screenshot-facts.md`. No Baldwin article was used.
 
 ## Open items
 
-- [confirm] What to select in Selling Agent when the buyer is unrepresented or the buyer's agent belongs to another MLS. Tara asked the team whether the answer is Non-Member; no reply yet. Add the answer to the article once confirmed.
+- Resolved December 30, 2026: select Non-Member Agent when the buyer has no agent or a non-member agent (Tara, screenshot file 131).
 - [confirm] Whether the Edit Listing form locks after 3 days, and who can correct the selling agent then. The team believes editing a Sold listing is intended, except that Staff can override some of the usual status transitions. The reply did not say whether the form locks.
 - [confirm] Whether Selling Office and Selling Team affect how credit is reported. Not answered.
 - Product said selecting a Selling Agent will fill in the Selling Office and Selling Team in future ("in the works"). The article says they do not fill in today. Recheck after the P2 config settles.

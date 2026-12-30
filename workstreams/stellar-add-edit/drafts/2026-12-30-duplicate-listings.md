@@ -25,7 +25,9 @@ A duplicate means a listing for the same property and property type is already i
 
 ## How do I remove a duplicate listing?
 
-[confirm: how to delete a duplicate draft, and how to request removal of a submitted duplicate]
+If the duplicate is still a draft, click the trash icon on it above the listings table, then click OK. A discarded draft cannot be recovered.
+
+[confirm: how to request removal of a submitted duplicate]
 
 ## Which MLS number should I keep?
 

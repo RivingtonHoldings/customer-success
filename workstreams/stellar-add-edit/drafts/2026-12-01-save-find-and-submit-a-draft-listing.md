@@ -50,7 +50,7 @@ Discard a draft listing from the Listings page when you no longer need it.
 1. Click the trash icon on your draft listing, above the listings table
 2. Click OK in the message that asks "Discard this listing draft and its saved changes?"
 
-The draft listing and its saved changes are removed from the Listings page. [confirm: whether a discarded draft can be recovered]
+The draft listing and its saved changes are removed from the Listings page. A discarded draft listing cannot be recovered.
 
 > Screenshot placeholder: Show the confirmation message that asks "Discard this listing draft and its saved changes?" with Cancel and OK | Alt text: A confirmation message asking to discard the listing draft and its saved changes, with Cancel and OK buttons.
 
@@ -59,6 +59,6 @@ The draft listing and its saved changes are removed from the Listings page. [con
 Click New listing in the upper right of the Listings page to start another listing while a draft listing exists. The Existing draft window opens with two options:
 
 - Continue draft: Reopens your current draft listing on the Edit Listing tab.
-- Start new listing: Starts a new listing that replaces your current draft listing. [confirm: whether the current draft is deleted as soon as you click Start new listing or when you click Create listing, and whether it can be recovered]
+- Start new listing: Starts a new listing that replaces your current draft listing. The current draft is replaced once you finish the New Listing window.
 
 > Screenshot placeholder: Show the Existing draft window with the Start new listing and Continue draft buttons | Alt text: The Existing draft window saying a listing draft already exists, with Start new listing and Continue draft buttons.

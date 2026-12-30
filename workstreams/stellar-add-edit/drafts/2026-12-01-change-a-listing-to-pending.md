@@ -4,7 +4,7 @@
 
 **Description:** Change a listing to Pending in Perchwell and fill in the contract fields: contract date, closing date, contingencies, and backups.
 
-Use this article to change a listing to Pending, fill in the contract fields Pending asks for, set the contingency status, record whether backups are requested, and enter the expected closing date.
+Use this article to change a listing to Pending, fill in the contract fields Pending asks for, set the contingency status, record whether backups are requested, enter the expected closing date, and return a listing to Active when a sale is canceled.
 
 ## Change a listing to Pending
 
@@ -83,3 +83,13 @@ Closing details go in the Closing information section under Realtor. Searching f
 ## Change a Pending listing to another status
 
 A Pending listing can change to Active, Temporarily Off-Market, Withdrawn, Canceled, Sold, or Leased. [Which Listing Status Should I Use?](https://app.notion.com/p/4228b9e0143881118e46f82e6ecd1234) covers every status and how a listing moves between them.
+
+## What if a pending sale falls through?
+
+If a pending sale is canceled, change the listing back to Active within two days, not counting weekends and federal holidays.
+
+### Steps:
+
+1. Open the listing on the Edit Listing tab
+2. Select Active in the Listing status field
+3. Click Submit in the upper right

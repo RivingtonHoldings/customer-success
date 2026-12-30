@@ -101,7 +101,7 @@ Turn on Show required fields only in the Progress panel to hide every field that
 
 ## Change a listing after it closes
 
-Perchwell's status rules allow a Sold or Leased listing to change to Active, Temporarily Off-Market, Withdrawn, Pending, or Canceled within 3 days. A Sold listing cannot change to Leased, and a Leased listing cannot change to Sold, so check the status before you click Submit. [confirm: what to do if a closing falls through after the 3 days]
+Perchwell's status rules allow a Sold or Leased listing to change to Active, Temporarily Off-Market, Withdrawn, Pending, or Canceled within 3 days. A Sold listing cannot change to Leased, and a Leased listing cannot change to Sold, so check the status before you click Submit. [confirm: how to fix a listing marked Sold or Leased by mistake after the 3 days]
 
 ## What happens to photos after a listing closes
 

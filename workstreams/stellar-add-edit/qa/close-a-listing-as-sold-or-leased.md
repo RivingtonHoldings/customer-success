@@ -8,7 +8,7 @@ Sources: Tara's P2 staging screenshots (files 66 to 71), the Status Rules tab of
 
 ## Open items
 
-- [confirm] What a member does if a closing falls through after the 3 days. The matrix allows changes from Sold or Leased only within 3 days.
+- [confirm] How to fix a listing marked Sold or Leased by mistake after the 3 days. The window comes from the Discovery status matrix; no 3-day rule found in Stellar's published rules (searched December 30, 2026).
 - Resolved December 11 (Tara, file 75): an Active sale listing set straight to Sold has Contract Date and Expected Closing Date empty and required. Seller Paid Buyer Costs accepts 0. The 15 Sold Terms options are listed (files 72 to 74). Sold and Leased work the same in the mobile app (Tara).
 - Product said a Sold status will need more fields, not built. Recheck after the P2 config settles.
 - Photos after closing: answered from the Discovery Outcomes Document row 11 (Closed status transition); the article carries one [confirm] on what members see inside Perchwell. Not in the article: concessions and financing beyond the Seller Paid Buyer Costs and Sold Terms fields.

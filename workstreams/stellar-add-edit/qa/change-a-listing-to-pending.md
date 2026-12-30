@@ -29,3 +29,5 @@ Sources: Tara's P2 staging screenshots of an Active listing switched to Pending 
 4. How do I mark that I want backup offers?
 5. What is the expected closing date for?
 6. Can I change a Coming Soon listing straight to Pending?
+
+December 30, 2026: added the canceled pending sale section from Stellar Rule 06.09 (https://rules.stellarmls.com/article/article-0609-reporting-cancellation-of-pending-and-contingent-pending-sales): reinstate to Active within two days, excluding weekends and federally recognized holidays.
