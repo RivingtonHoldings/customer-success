@@ -351,3 +351,13 @@ None of the Discovery or rules items below is confirmed Perchwell behavior.
 - Retest (Tara, December 29, 2026): a new listing without autofill filled Delayed Distribution Date 5 days out again. Perchwell sets the date; it was not copied. Status used in the retest not stated.
 - File 122 (December 29, 2026): with required fields empty the Progress panel reads "Required fields: 2" with a Jump to next link below it and the Show required fields only toggle. An empty required field (Floors in Unit/Home) shows "Please fill out this field." in red. Submit is dimmed and the header reads Changes not submitted.
 - Tara confirmed (December 30, 2026): Jump to next takes you to the next empty field.
+
+## Article 22 research: duplicate listings (December 30, 2026)
+
+No Perchwell duplicate warning or removal option has been seen.
+
+- Stellar rule 04.07: one listing per Tax ID number per property type classification, except multiple units in one building for Commercial. No second entry under a different bedroom count, subdivision, city, county, zip, or property style. A property can be listed in more than one property type classification where appropriate. Reporting: all duplicate listings are maintained concurrently; on sale, report the closing on only one MLS number and withdraw the others, or an automatic Level I fine applies.
+- Stellar rule 04.15: a listing cannot be inactivated and reactivated to look new. A new listing number is valid only for a new listing agreement with a new office, or with the same brokerage dated at least 30 days after the prior agreement expired or was withdrawn. CDOM resets after 60 days off market.
+- Discovery (Matrix today, open): re-entering a listing under the same office within 30 days is a hard block popup on submit.
+- Discovery: nothing found on removing or deleting a duplicate listing.
+- Sandbox duplicate test (Tara, December 30, 2026): nothing happened, no warning. Whether the second listing submitted, and whether a draft can be deleted, are not yet confirmed.

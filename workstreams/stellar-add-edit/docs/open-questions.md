@@ -116,6 +116,11 @@ Tested December 29 on sandbox drafts. None showed an error.
 63. Why is there no error for an Expiration Date in the past? (Validation errors)
 64. Besides "Please fill out this field," what error messages do members see, and how do they get from the Errors count to the field? (Validation errors)
 
+### Duplicate listings
+
+65. Should Perchwell warn or block when a duplicate is entered? A December 30 sandbox test showed no warning, and Matrix blocks re-entry within 30 days. (Duplicate listings)
+66. How does an agent get a duplicate removed, and which MLS number should they keep? (Duplicate listings)
+
 ## For Stellar
 
 1. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending? (Listing status)
