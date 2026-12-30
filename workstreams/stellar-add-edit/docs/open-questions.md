@@ -121,6 +121,12 @@ Tested December 29 on sandbox drafts. None showed an error.
 65. Should Perchwell warn or block when a duplicate is entered? A December 30 sandbox test showed no warning, and Matrix blocks re-entry within 30 days. (Duplicate listings)
 66. How does an agent get a duplicate removed, and which MLS number should they keep? (Duplicate listings)
 
+### Open houses
+
+67. Should an open house show on the listing details page? A December 30 sandbox open house did not. Where else do members and the public see it? (Open houses)
+68. What does each open house type mean, especially Appointment, who can see Broker open houses, and does Virtual need a link? (Open houses)
+69. Can open houses be added to a listing in any status, including Coming Soon? Does a canceled open house stay listed as Canceled, and can it be restored? (Open houses)
+
 ## For Stellar
 
 1. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending? (Listing status)

@@ -361,3 +361,14 @@ No Perchwell duplicate warning or removal option has been seen.
 - Discovery (Matrix today, open): re-entering a listing under the same office within 30 days is a hard block popup on submit.
 - Discovery: nothing found on removing or deleting a duplicate listing.
 - Sandbox duplicate test (Tara, December 30, 2026): nothing happened, no warning. Whether the second listing submitted, and whether a draft can be deleted, are not yet confirmed.
+
+## Article 23 research: open houses (December 30, 2026)
+
+No Perchwell open house form has been seen.
+
+- Stellar rule 04.06 and Fine Matrix: no open house information in Public Remarks, and none in Driving Directions; warning with 3 business days, then fines from $50.
+- Discovery Outcomes Document (Decision Log, Requirements Identified, Add/Edit Field Rules, Systems & Integrations): no open house entries.
+- Matrix course notes (pp. 38-39, Matrix-era): open houses are added from Modify Listing through an Open House link. Types: Office Only, MLS Wide, Public, Virtual. Fields: date, start time, end time, remarks, and a Yes/No to make it active or save it for later. A More link adds several at once, then Submit Listing.
+- Files 123, 124 (December 30, 2026): New open house on the Listings page opens a "Create Open House" window: Select listing (required), Date (required), Start time (required), End time (required), Type (required: Public, Broker, Appointment, Virtual), Showing Agent (required, defaults to the signed-in member, "(You)"), Open House Remarks. Note: "All open house times are local to the listing. Open house remarks may be visible to the public." Buttons: Create multiple, Create open house (dimmed until required fields are filled), and an X. No active or save-for-later option is shown.
+- Files 125 to 127 (December 30, 2026): after Create open house a message reads "1 open house created for <address>". The calendar icon under Actions on a Listings row now opens a menu: Create new open house, View open houses. View open houses opens "Open houses for <address>" (URL ends /open-houses) with a New open house button, a Search box, filter and gear icons, and columns Date, Start, End, Type, Status (Active), Remarks, Created, Actions (pencil and trash icons). Tara does not see the open house on the listing details page.
+- Files 128, 129 (December 30, 2026): the pencil opens "Edit Open House" (Date, Start time, End time, Type, Showing Agent, Open House Remarks, same note, Save changes; no listing field, no Create multiple). The trash icon opens "Cancel open house?" with "The open house on <date> will be marked as canceled." and buttons Cancel open house and Keep open house. After Cancel open house no message appears (Tara).
