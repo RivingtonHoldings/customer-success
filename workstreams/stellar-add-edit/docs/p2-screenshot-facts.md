@@ -337,3 +337,17 @@ Discovery entries describe Matrix and planning, not confirmed Perchwell behavior
   - Autofill also filled List Price, Listing Contract Date, and Expiration Date from the old record (Tara, December 29, 2026). She plans to ask the team whether that is intended.
 
 - Copy option and public records (Tara, December 29, 2026): there is no Copy or Duplicate option today; an actions menu with duplicate is believed to be in development. A colleague confirms no public record or other non-MLS data source is supported yet; they are planned after Stellar resolves its public record provider relationship. Tara wants to confirm with Stellar which fields should not copy over.
+
+## Article 21 research: validation errors and required fields (December 29, 2026)
+
+None of the Discovery or rules items below is confirmed Perchwell behavior.
+
+- Stellar rules: 04.26 (all listings must be complete and accurate; fine schedule in Article 11), 05.09 (use the current data entry form and complete all required fields), 05.01 (enter within five business days), 11.04 (violations are notified, fines; uncorrected for 30 days means suspension).
+- Discovery, Matrix today: Coming Soon with Office Exclusive, Temporary Office Exclusive, or Delayed Distribution shows a validation error. Mismatched county, city, and zip is a validation error (Autofill from City Dictionary, or Out of area, avoids it). Some counties (example: Charlotte) validate the Tax ID format (open). A Volusia County Geolocation that does not match the address is a validation error (open). Re-entering a listing under the same office within 30 days is a hard block (open). There is no street address validation.
+- Discovery, FHA words: Perchwell plans a submit check on listing descriptions; today's version is a warning the agent can override, and Stellar wants hard stops for some words (open).
+- Matrix course notes (Matrix-era): a Validate button checks the whole form for missing required fields and warnings; Submit Listing leads to Input Succeeded or Input Warning; required fields are highlighted yellow and some become required from other answers. Perchwell P2 has no Validate button seen.
+- Sandbox tests (file 121, Tara, December 29, 2026). No error appeared for: Coming Soon draft with Office Exclusive on; a city that does not match the county and zip (the listing submitted); random letters as Tax ID with Charlotte County; an Expiration Date in the past. Tara is raising these with the team.
+- Coming Soon draft with Delayed Distribution set to Yes: Delayed Distribution Date filled itself (1/3/2027, five days after the test date) and was not editable. Progress read "All required fields complete" with no error count, and Submit was active.
+- Retest (Tara, December 29, 2026): a new listing without autofill filled Delayed Distribution Date 5 days out again. Perchwell sets the date; it was not copied. Status used in the retest not stated.
+- File 122 (December 29, 2026): with required fields empty the Progress panel reads "Required fields: 2" with a Jump to next link below it and the Show required fields only toggle. An empty required field (Floors in Unit/Home) shows "Please fill out this field." in red. Submit is dimmed and the header reads Changes not submitted.
+- Tara confirmed (December 30, 2026): Jump to next takes you to the next empty field.

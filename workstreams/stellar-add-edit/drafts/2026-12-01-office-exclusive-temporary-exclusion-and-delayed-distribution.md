@@ -49,19 +49,18 @@ If the date passes without a new one, the listing becomes a standard Office Excl
 
 ## Set Delayed Distribution
 
-Click Yes next to Delayed Distribution under Listing distribution in Syndication settings, then enter the date in the Delayed Distribution Date field.
+Click Yes next to Delayed Distribution under Listing distribution in Syndication settings, and Perchwell sets the date for you.
 
 ### Steps:
 
 1. Click Listing distribution under Syndication settings in the Index
 2. Click Yes next to Delayed Distribution
-3. Enter the date in the Delayed Distribution Date field
 
-Perchwell autosaves the date, and Delayed Distribution Date is required once you click Yes. While Delayed Distribution is on, Stellar MLS members see the listing but outside sites do not, for up to 5 calendar days.
+Perchwell fills the Delayed Distribution Date field with the date 5 days out, and you cannot edit it. While Delayed Distribution is on, Stellar MLS members see the listing but outside sites do not, for up to 5 calendar days.
 
 Click No next to Delayed Distribution to send a listing out early. Once the 5 days end, Delayed Distribution cannot be turned back on.
 
-[confirm: whether a member enters the Delayed Distribution Date or Perchwell sets it, because Stellar says the date is set when the listing becomes Active and a member cannot edit it]
+[confirm: whether the Delayed Distribution Date is recalculated when a draft or Coming Soon listing becomes Active]
 
 [confirm: which property types show Delayed Distribution, and whether an office setting in the Broker Portal controls whether it is available]
 

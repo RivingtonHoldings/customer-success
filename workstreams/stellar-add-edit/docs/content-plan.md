@@ -71,7 +71,7 @@ Matrix behaviors to confirm before relying on them: the Coming Soon re-entry wor
 | 18 | Address, map pin, tax ID, and county-based lists | 18, 27 (2.7%) | Steps + FAQ | P2 | Medium |
 | 19 | Remarks, fees, and amenities | 22, 32 (1.6%) | FAQ | P3 | High |
 | 20 | Copy Listing Information With Autofill | 13 (2.8%) | Steps | P2 | Medium |
-| 21 | Fix validation errors and required fields | 24 (0.7%) | Troubleshooting | P2 | Medium |
+| 21 | Fix Validation Errors and Required Fields | 24 (0.7%) | Troubleshooting | P2 | Medium |
 | 22 | Duplicate listings | 28 (0.6%) | FAQ | P3 | Low |
 | 23 | Add and delete open houses | 31 (0.5%) | Steps | P3 | High |
 | 24 | What Stellar MLS support handles, and how to reach them | 9, 14, 29, 36, 37 (about 7.5%) | Routing FAQ | P1 | Low by design |

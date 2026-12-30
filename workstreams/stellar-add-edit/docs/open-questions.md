@@ -62,6 +62,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 35. Do these requirements apply the same way in Perchwell? (Office Exclusive)
 36. What does Yes on both Office Exclusive fields mean? (Office Exclusive)
 37. Who sets the Delayed Distribution Date? Which property types show it, and does a Broker Portal setting control it? (Office Exclusive)
+    - Seen December 29: on a Coming Soon draft, turning on Delayed Distribution filled the date 5 days out (1/3/2027) and it could not be edited. A new listing without autofill did the same, so only the property type and Broker Portal parts still need asking.
 38. How is a listing released to full MLS entry? What happens when these options change on a live listing? (Office Exclusive)
 
 ### Selling agent and closing
@@ -104,6 +105,16 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 58. Autofill from an earlier listing fills List Price, Listing Contract Date, and Expiration Date. Is that intended? Photos, floor plans, and documents do not carry over. Is that expected? (Copy a listing)
 59. Does autofill replace values already entered, and should it be used on a submitted listing? Which fields carry between sale and rental records? (Copy a listing)
+
+### Validation errors
+
+Tested December 29 on sandbox drafts. None showed an error.
+
+60. Why is there no error when Office Exclusive or Delayed Distribution is turned on for a Coming Soon listing? Matrix blocks this. (Validation errors)
+61. Why can a listing be submitted when the city does not match the county and zip? (Validation errors)
+62. Should a Tax ID in the wrong county format show an error, for example in Charlotte County? The team has said Perchwell does not check the format today. (Validation errors)
+63. Why is there no error for an Expiration Date in the past? (Validation errors)
+64. Besides "Please fill out this field," what error messages do members see, and how do they get from the Errors count to the field? (Validation errors)
 
 ## For Stellar
 
