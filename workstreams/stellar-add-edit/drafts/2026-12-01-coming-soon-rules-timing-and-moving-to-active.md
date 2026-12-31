@@ -26,7 +26,7 @@ Perchwell changes the listing from Coming Soon to Active on the 15th calendar da
 
 ## Change a Coming Soon listing to Active early
 
-Select Active in the Listing status field on the Edit Listing tab to move a Coming Soon listing to Active before the 14 days end. Active is the only other option in that field. [confirm: whether the status changes when you select Active or when you click Submit]
+Select Active in the Listing status field on the Edit Listing tab to move a Coming Soon listing to Active before the 14 days end. Active is the only other option in that field. The status changes when you click Submit.
 
 A listing that is Active cannot change back to Coming Soon, so select Active only when the listing is ready to go on the market.
 

@@ -32,3 +32,5 @@ Sources: Tara's P2 staging screenshots of a Coming Soon draft (files 51 and 52),
 4. How do I move a Coming Soon listing to Active early?
 5. Can I change an Active listing back to Coming Soon?
 6. Do days on market count while a listing is Coming Soon?
+
+December 31, 2026 (Tara): the status changes on Submit, not when Active is selected.

@@ -36,7 +36,6 @@ As of December 31, 2026. Numbers match our full question list, so answers can be
 
 24. Where does the Expected Closing Date show, and is it sent to other sites? Same for Backups Requested. Is that field the way to record a backup offer?
 25. Do the 14 Coming Soon days count from creating or submitting? Where is the end date, what time does the change happen, and is there a reminder?
-26. Does the status change on selecting Active, or on Submit?
 27. Does Coming Soon need a photo or document before submitting, and does anything need re-entering afterward?
 28. Is the status label "Withdrawn" or "Withdrawn Conditional"?
 29. What happens on the Conditions Expiration Date? Does Perchwell cancel the listing?
