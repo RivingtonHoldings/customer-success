@@ -74,7 +74,7 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 52. When the map search has no matching address, the screen offers only other places and no way to place the pin by hand. Is this a product gap?
 53. Will Subdivision/Condo Name become a list? (Asked before, still open)
-54. Will Tax ID be limited to one parcel number or check county formats? (Asked before, still open)
+54. The Tax ID field accepts more than one parcel number. Should it be limited to one?
 55. Where does the address still show when it is hidden online?
 56. What are the character limits for Public and Realtor Only Remarks? Is Public still 3,500?
 57. Where is the HOA fee payment frequency entered?

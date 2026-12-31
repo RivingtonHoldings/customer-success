@@ -28,3 +28,5 @@ Sources: Tara's P2 staging screenshots (files 93 to 100, Residential Lease listi
 4. How do I hide the address?
 5. What if my subdivision or school is not in the list?
 6. Why can't I find my school in the dropdown?
+
+December 31, 2026 (Tara): there is no Tax ID format check, and other platforms do not appear to check either. The article does not mention it. Number 54 stays open only on limiting the field to one parcel number.

@@ -74,7 +74,7 @@ The Tax ID (Parcel Number) field is in the Land & Tax section, under Pool/Exteri
 
 Enter the correct Tax ID number in the county's format. Only one listing per Tax ID is accepted in each property type classification. The exception is a Commercial listing for multiple units in the same building.
 
-[confirm: whether the field will be limited to one parcel number or check each county's format]
+[confirm: whether the Tax ID field will be limited to one parcel number]
 
 > Screenshot placeholder: Show the Land & Tax section with the Tax ID field | Alt text: The Land & Tax section with the required Tax ID (Parcel Number), Year Built, and Legal Subdivision Name fields.
 

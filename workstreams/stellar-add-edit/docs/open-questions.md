@@ -95,7 +95,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 52. When the map search has no matching address, the screen offers only other places and no way to place the pin by hand. Is this a product gap? (Address)
     - Matrix course notes: agents can drag the pin on the map (p. 12).
 53. Will Subdivision/Condo Name become a list? (Address) Asked
-54. Will Tax ID be limited to one parcel number or check county formats? (Address) Asked
+54. The Tax ID field accepts more than one parcel number. Should it be limited to one? (Address)
 55. Where does the address still show when it is hidden online? (Address)
 56. What are the character limits for Public and Realtor Only Remarks? Is Public still 3,500? (Remarks)
 57. Where is the HOA fee payment frequency entered? (Remarks)
