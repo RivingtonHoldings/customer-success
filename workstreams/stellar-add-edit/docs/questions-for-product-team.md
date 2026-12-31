@@ -21,7 +21,7 @@ As of December 31, 2026. Numbers match our full question list, so answers can be
 12. With a team on a listing, does the list agent get no individual production credit, and does the co-list agent split credit 50/50 with the team?
 13. Why might a team member not see a lead's listing in Manage Listings?
 14. Can anyone change the List Agent on an existing listing? The field was dimmed with "Record search is not available yet." (Asked before, still open)
-15. Where is a co-listing agent added, can they be from another office, and what does that office see? (Asked before, still open)
+15. Can a co-listing agent be from another office, and what does that office see?
 16. When an agent changes offices, do their listings move with them or stay with the old office, and how is a listing moved? (Asked before, still open)
 17. Do the agent pickers follow the roster setting, and who can change it? (Asked before, still open)
 

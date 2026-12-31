@@ -8,13 +8,26 @@ Use this article to change the listing agent, add or change a co-listing agent, 
 
 ## Change the listing agent
 
-The List Agent field is in the Agent / Office Information section of the Edit Listing tab. [confirm: whether a member can change the List Agent on an existing listing in P2, who can do it, and how, since the field was dimmed with the note "Record search is not available yet" on the staging form]
+The List Agent field is in the Agent / office information section of the Edit Listing tab. [confirm: whether a member can change the List Agent on an existing listing in P2, who can do it, and how, since the field was dimmed with the note "Record search is not available yet" on the staging form]
 
 Stellar MLS support may handle this change. [What Stellar MLS Support Handles, and How to Reach Them](https://app.notion.com/p/4228b9e014388141a3d1dff1bfa228cc) lists the support contacts.
 
 ## Add or change a co-listing agent
 
-[confirm: where a member adds or changes a co-listing agent on the form, and whether a signed form is needed]
+The Co List Agent, Co List Office, and Co List Team fields are in the Agent / office information section of the Edit Listing tab, below the listing agent's fields. None of them is required.
+
+### Steps:
+
+1. Open the listing on the Edit Listing tab
+2. Click Agent / office information in the left navigation
+3. Click the Co List Agent field, then select the agent
+4. *(Optional)* Click the Co List Office field, then select the office
+5. *(Optional)* Click the Co List Team field, then select the team
+6. Click Submit in the upper right
+
+[confirm: whether a signed form is needed, and whether these fields can be changed on a submitted listing]
+
+> Screenshot placeholder: Show the Agent / office information section with the List Agent and Co List Agent fields | Alt text: The Agent / office information section with List Agent, List Office, List Team, Co List Agent, Co List Office, and Co List Team fields.
 
 ## Add a co-listing agent from another office
 

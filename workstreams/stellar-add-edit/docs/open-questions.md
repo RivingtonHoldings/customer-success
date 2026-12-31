@@ -26,7 +26,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 12. Does P2 assign production credit the way the draft says? (Teams)
 13. Why might a team member not see a lead's listing in Manage Listings? (Teams)
 14. Can anyone change the List Agent on an existing listing? The field was dimmed with "Record search is not available yet." (Transfer) Asked
-15. Where is a co-listing agent added, can they be from another office, and what does that office see? (Transfer) Asked
+15. Can a co-listing agent be from another office, and what does that office see? (Agents)
     - Matrix course notes: the form has List Agent 2 and List Team ID fields (p. 18).
 16. Does P2 behave as described when an agent changes offices, and how does the listing move? (Transfer) Asked
 17. Do the agent pickers follow the roster setting, and who can change it? (Transfer) Asked

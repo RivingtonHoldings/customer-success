@@ -401,3 +401,4 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - File 132 (December 30, 2026): searching a non-matching address from the map pin icon still lists unrelated or near results (for example a different street, a city, a place abroad). No option to place the pin by hand is visible.
 - Dragging the pin moves the whole map, not the pin (Tara, December 30, 2026). No way found to place the pin by hand.
 - Expected behavior (Tara, December 31, 2026): autofill fills List Price, Listing Contract Date, and Expiration Date, and does not copy photos, floor plans, or documents.
+- File 133 (December 31, 2026 sandbox, Tara): Agent / office information holds List Agent (required), List Office, List Team, Co List Agent, Co List Office, Co List Team. Co list fields are not required.
