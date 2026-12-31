@@ -133,16 +133,16 @@ Tested December 29 on sandbox drafts. None showed an error.
 
 ## For Stellar
 
-1. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending? (Listing status)
-2. How long is an Expired listing locked, does it depend on account level, and what does a member do afterward? (Listing status, Reactivate)
-3. Who changes a member's access level, the broker or Stellar, and how long until Perchwell updates? (Access)
+71. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending? (Listing status)
+72. How long is an Expired listing locked, does it depend on account level, and what does a member do afterward? (Listing status, Reactivate)
+73. Who changes a member's access level, the broker or Stellar, and how long until Perchwell updates? (Access)
     - Matrix course notes: the broker, not Stellar, turns on add/edit access after the Adding and Editing Listings course; check with the broker if it is not active in 2 business days (pp. 2, 43).
-4. ~~Is there a time limit on Temporarily Off-Market?~~ Answered: it expires on the Expiration Date unless reactivated (course notes p. 40). No need to ask. (Withdraw)
-5. Is a signed form needed to add a co-listing agent or transfer a listing, where is it sent, and how long does it take? (Transfer)
-6. Is a new signed form needed to change an exclusion date, and does the exclusion end on that date or the next day? (Office Exclusive)
-7. Can Office Exclusive options be combined with Coming Soon? (Coming Soon)
-8. What goes in Tax ID when the county has not assigned one? (Address) Asked
-9. How does a member request a missing development, subdivision, or school? (Address)
-10. Which fields does Stellar not want copied over from an earlier listing? (Copy a listing)
-11. Which support contacts should the help article list, and what time zone are the hours in? (Stellar support)
-12. Who should agents contact when a third-party site shows a listing incorrectly, and are there Citrus County transition questions to cover? (Stellar support)
+- ~~Is there a time limit on Temporarily Off-Market?~~ Answered: it expires on the Expiration Date unless reactivated (course notes p. 40). No need to ask. (Withdraw)
+74. Is a signed form needed to add a co-listing agent or transfer a listing, where is it sent, and how long does it take? (Transfer)
+75. Is a new signed form needed to change an exclusion date, and does the exclusion end on that date or the next day? (Office Exclusive)
+76. Can Office Exclusive options be combined with Coming Soon? (Coming Soon)
+77. What goes in Tax ID when the county has not assigned one? (Address) Asked
+78. How does a member request a missing development, subdivision, or school? (Address)
+79. Which fields does Stellar not want copied over from an earlier listing? (Copy a listing)
+80. Which support contacts should the help article list, and what time zone are the hours in? (Stellar support)
+81. Who should agents contact when a third-party site shows a listing incorrectly, and are there Citrus County transition questions to cover? (Stellar support)

@@ -1,6 +1,6 @@
-# Stellar Add/Edit questions for the product team
+# Stellar Add/Edit open questions
 
-As of December 30, 2026. Numbers match our full question list, so answers can be sent back by number.
+As of December 31, 2026. Numbers match our full question list, so answers can be sent back by number.
 
 ## Access, roles, and broker approval
 
@@ -107,3 +107,19 @@ Tested December 29 on sandbox drafts. None showed an error.
 ## Support routing
 
 70. Which sold-data corrections can agents make themselves?
+
+## Questions for Stellar
+
+These were meant for Stellar MLS. Please answer any you know.
+
+71. What is Stellar's member-facing definition of each status, including Temporarily Off-Market, Withdrawn, and Pending?
+72. How long is an Expired listing locked, does it depend on account level, and what does a member do afterward?
+73. Who changes a member's access level, the broker or Stellar, and how long until Perchwell updates?
+74. Is a signed form needed to add a co-listing agent or transfer a listing, where is it sent, and how long does it take?
+75. Is a new signed form needed to change an exclusion date, and does the exclusion end on that date or the next day?
+76. Can Office Exclusive options be combined with Coming Soon?
+77. What goes in Tax ID when the county has not assigned one?
+78. How does a member request a missing development, subdivision, or school?
+79. Which fields does Stellar not want copied over from an earlier listing?
+80. Which support contacts should the help article list, and what time zone are the hours in?
+81. Who should agents contact when a third-party site shows a listing incorrectly, and are there Citrus County transition questions to cover?
