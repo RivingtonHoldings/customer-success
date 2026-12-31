@@ -400,3 +400,4 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - Selecting a map search result changes only the pin, not the street, city, state, or zip fields (Tara, December 30, 2026).
 - File 132 (December 30, 2026): searching a non-matching address from the map pin icon still lists unrelated or near results (for example a different street, a city, a place abroad). No option to place the pin by hand is visible.
 - Dragging the pin moves the whole map, not the pin (Tara, December 30, 2026). No way found to place the pin by hand.
+- Expected behavior (Tara, December 31, 2026): autofill fills List Price, Listing Contract Date, and Expiration Date, and does not copy photos, floor plans, or documents.

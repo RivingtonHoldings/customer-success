@@ -11,8 +11,7 @@ Sources: Tara's P2 staging screenshots (files 93 and 114 to 120) and answers Dec
 - [confirm] Which fields Stellar does not want copied. The Discovery Decision Log lists this as still to be identified.
 - [confirm] Whether autofill replaces entered values, and whether it is safe on a submitted listing. From listing is available on a submitted listing.
 - [confirm] Which fields carry between sale and rental records. Both types were seen in one list; the result of crossing them was not tested.
-- List Price, Listing Contract Date, and Expiration Date carry over. Tara is asking the team whether that is intended; update the article if it changes.
-- Photos, floor plans, and documents did not carry over in one test. Whether the source was the member's own listing is not confirmed.
+- Resolved December 31, 2026 (Tara): expected behavior. List Price, Listing Contract Date, and Expiration Date carry over; photos, floor plans, and documents do not.
 - "Codes" under Showing details refers to showing codes in ShowingTime Secure Remarks.
 - Update when the actions menu with Duplicate ships. It is not mentioned in the article.
 - Public records: add to the article when Perchwell supports them.

@@ -81,7 +81,6 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Autofill
 
-58. Autofill from an earlier listing fills List Price, Listing Contract Date, and Expiration Date. Is that intended? Photos, floor plans, and documents do not carry over. Is that expected?
 59. Does autofill replace values already entered, and should it be used on a submitted listing? Which fields carry between sale and rental records?
 
 ## Validation errors
