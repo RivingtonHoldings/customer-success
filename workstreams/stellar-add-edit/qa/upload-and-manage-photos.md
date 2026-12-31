@@ -37,3 +37,5 @@ Sources: Tara's P2 staging screenshots (files 79 to 83, from an Active residenti
 7. What happens to my photos after the listing sells?
 
 December 30, 2026 (Tara): a deleted photo cannot be recovered. The primary photo name and last photo questions were dropped. "Primary photo" in the closing section now reads "first photo".
+
+December 30, 2026 (Tara): the caption box is the photo description. Perchwell does not add the virtual staging sentence to Public Remarks; whether that is a product gap is with the team.

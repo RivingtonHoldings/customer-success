@@ -77,7 +77,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 43. ~~Can a removed photo be restored?~~ Answered: no. The primary photo and last photo parts were dropped as not needed. (Photos)
     - Matrix course notes: it is called the primary photo (p. 29).
-44. Does Perchwell add the virtual staging sentence to Public Remarks, as Matrix does? (Photos)
+44. Perchwell does not add "One or more photo(s) was virtually staged." to Public Remarks, as Matrix does. Is this a product gap? (Photos)
     - Matrix course notes: each photo has a description box with up to 1,024 characters, and Matrix adds the staging sentence itself (pp. 27 to 29).
 45. Which image types are accepted, what is the photo limit, and what error shows for a bad file? (Photos)
     - Matrix course notes: up to 100 photos, with 1600x1200 pixels recommended (pp. 27, 28).
@@ -92,7 +92,7 @@ As of December 29, 2026. Built from the confirm markers in every draft. "Asked" 
 
 ### Address, parcels, remarks, and fees
 
-52. Does picking a map search result change the address fields, and how is a pin corrected if no result fits? (Address) Asked
+52. When the map search has no matching address, the screen offers only other places and no way to place the pin by hand. Is this a product gap? (Address)
     - Matrix course notes: agents can drag the pin on the map (p. 12).
 53. Will Subdivision/Condo Name become a list? (Address) Asked
 54. Will Tax ID be limited to one parcel number or check county formats? (Address) Asked

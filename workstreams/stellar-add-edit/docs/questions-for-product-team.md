@@ -61,7 +61,7 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Photos, tours, and documents
 
-44. Does Perchwell add the virtual staging sentence to Public Remarks, as Matrix does?
+44. Perchwell does not add "One or more photo(s) was virtually staged." to Public Remarks, as Matrix does. Is this a product gap?
 45. Which image types are accepted, what is the photo limit, and what error shows for a bad file?
 46. Does a new listing stay Incomplete until a front exterior photo is first, and is it purged after 30 days?
 47. Who sees Web Link 1 and 2?
@@ -72,7 +72,7 @@ As of December 30, 2026. Numbers match our full question list, so answers can be
 
 ## Address, parcels, remarks, and fees
 
-52. Does picking a map search result change the address fields, and how is a pin corrected if no result fits? (Asked before, still open)
+52. When the map search has no matching address, the screen offers only other places and no way to place the pin by hand. Is this a product gap?
 53. Will Subdivision/Condo Name become a list? (Asked before, still open)
 54. Will Tax ID be limited to one parcel number or check county formats? (Asked before, still open)
 55. Where does the address still show when it is hidden online?

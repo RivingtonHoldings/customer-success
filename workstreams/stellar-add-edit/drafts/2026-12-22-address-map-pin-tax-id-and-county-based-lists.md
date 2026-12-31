@@ -36,7 +36,9 @@ The map pin sits under Map Location in the Address section, with a line that rea
 
 The property's location on the MLS map must be correct. Add the location if it is missing.
 
-[confirm: whether selecting a search result also changes the address fields, and how a member corrects a pin when no search result is in the right place]
+Selecting a search result moves only the pin. The address fields, such as Street Number, City, State, and Zip, stay the same.
+
+[confirm: how a member corrects a pin when no search result is in the right place]
 
 > Screenshot placeholder: Show the address search box open on the map with matching results | Alt text: The address search box on the listing map, opened from the pin icon, with a list of matching addresses below it.
 

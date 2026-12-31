@@ -396,3 +396,7 @@ Public organization contacts, from https://www.stellarmls.com/about/support. Ste
 - File 131 (December 30, 2026): typing "non-member" in the Selling Agent search box lists Non-Member Agent. Tara gave this as the answer for a buyer with no agent or a non-member agent. The listing header shows Submitted and MLS #, and the Autofill panel has a From listing button.
 - A deleted photo cannot be recovered (Tara, December 30, 2026).
 - The photo caption box is the photo description field (Tara, December 30, 2026).
+- Perchwell does not add the virtual staging sentence to Public Remarks (Tara, December 30, 2026).
+- Selecting a map search result changes only the pin, not the street, city, state, or zip fields (Tara, December 30, 2026).
+- File 132 (December 30, 2026): searching a non-matching address from the map pin icon still lists unrelated or near results (for example a different street, a city, a place abroad). No option to place the pin by hand is visible.
+- Dragging the pin moves the whole map, not the pin (Tara, December 30, 2026). No way found to place the pin by hand.
